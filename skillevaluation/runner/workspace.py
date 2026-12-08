@@ -104,35 +104,44 @@ def prepare_workspace(
 
     # Scrubbed env, built once — secrets never reach setup steps. HOME/TMPDIR point INTO
     # the workspace so a $HOME-relative read can't escape to the real home directory.
+    import shutil
+    from .validators import _PREEXEC, _build_invocation
+
     safe_env = {k: os.environ[k] for k in _SAFE_ENV_KEYS if k in os.environ}
     safe_env["HOME"] = str(workspace_resolved)
     safe_env["TMPDIR"] = str(workspace_resolved)
-    for cmd in setup_steps:
-        try:
-            proc = subprocess.run(
-                cmd,
-                shell=True,
-                cwd=str(workspace),
-                capture_output=True,
-                timeout=timeout_s,
-                check=False,
-                env=safe_env,
-            )
-        except subprocess.TimeoutExpired:
-            if strict:
-                raise SetupStepError(cmd, f"timed out after {timeout_s}s") from None
-            logger.warning("setup step timed out: %s", cmd)
-            continue
-        except Exception as exc:
-            if strict:
-                raise SetupStepError(cmd, str(exc)) from exc
-            logger.warning("setup step failed to spawn: %s", cmd, exc_info=True)
-            continue
+    try:
+        for cmd in setup_steps:
+            inv_args, use_shell = _build_invocation(cmd)
+            try:
+                proc = subprocess.run(
+                    inv_args,
+                    shell=use_shell,
+                    cwd=str(workspace),
+                    capture_output=True,
+                    timeout=timeout_s,
+                    check=False,
+                    env=safe_env,
+                    preexec_fn=_PREEXEC,
+                )
+            except subprocess.TimeoutExpired:
+                if strict:
+                    raise SetupStepError(cmd, f"timed out after {timeout_s}s") from None
+                logger.warning("setup step timed out: %s", cmd)
+                continue
+            except Exception as exc:
+                if strict:
+                    raise SetupStepError(cmd, str(exc)) from exc
+                logger.warning("setup step failed to spawn: %s", cmd, exc_info=True)
+                continue
 
-        if proc.returncode != 0:
-            stderr = proc.stderr.decode("utf-8", errors="replace")[:300]
-            if strict:
-                raise SetupStepError(cmd, f"exit {proc.returncode}: {stderr}")
-            logger.warning("setup step exited %s: %s", proc.returncode, cmd)
+            if proc.returncode != 0:
+                stderr = proc.stderr.decode("utf-8", errors="replace")[:300]
+                if strict:
+                    raise SetupStepError(cmd, f"exit {proc.returncode}: {stderr}")
+                logger.warning("setup step exited %s: %s", proc.returncode, cmd)
+    except Exception:
+        shutil.rmtree(workspace, ignore_errors=True)
+        raise
 
     return workspace

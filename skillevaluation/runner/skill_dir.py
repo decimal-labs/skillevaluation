@@ -64,6 +64,23 @@ def split_frontmatter(text: str) -> tuple[dict[str, Any], str]:
     return meta, parts[2].lstrip("\n")
 
 
+def _safe_skill_name(name: str) -> str:
+    """Validate that a skill name is a single safe path segment."""
+    if (
+        not name
+        or name in (".", "..")
+        or "\x00" in name
+        or "/" in name
+        or "\\" in name
+        or any(ord(ch) < 32 or ord(ch) == 127 for ch in name)
+        or Path(name).is_absolute()
+    ):
+        raise SkillDirError(
+            f"unsafe skill name {name!r}: must be a single path segment without separators or control characters"
+        )
+    return name
+
+
 def load_skill_dir(path: str | Path) -> LoadedSkill:
     """Load and validate a skill directory.
 
@@ -82,7 +99,7 @@ def load_skill_dir(path: str | Path) -> LoadedSkill:
     if not body.strip():
         raise SkillDirError(f"{skill_md} has an empty body")
 
-    name = str(frontmatter.get("name") or "").strip() or base.name
+    name = _safe_skill_name(str(frontmatter.get("name") or "").strip() or base.name)
 
     eval_yaml = base / "eval.yaml"
     if not eval_yaml.is_file():

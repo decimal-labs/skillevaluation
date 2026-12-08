@@ -72,7 +72,22 @@ class ClaudeCodeAdapter(AgentAdapter):
     # ── skill staging ────────────────────────────────────────────────
 
     def _skill_dir(self, workspace: Path) -> Path:
-        return workspace / ".claude" / "skills" / self.skill_name
+        name = self.skill_name
+        if (
+            not name
+            or name in (".", "..")
+            or "\x00" in name
+            or "/" in name
+            or "\\" in name
+            or any(ord(ch) < 32 or ord(ch) == 127 for ch in name)
+            or Path(name).is_absolute()
+        ):
+            raise AdapterError(f"claude-code adapter: unsafe skill_name {name!r}")
+        skills_root = (workspace / ".claude" / "skills").resolve()
+        dest = (skills_root / name).resolve()
+        if skills_root not in dest.parents:
+            raise AdapterError(f"claude-code adapter: skill_name {name!r} escapes workspace")
+        return dest
 
     def _stage_skill(self, workspace: Path, skill_body: str) -> None:
         """Write the skill as a project skill, ensuring loadable frontmatter."""
@@ -86,8 +101,15 @@ class ClaudeCodeAdapter(AgentAdapter):
             )
             # json.dumps makes the scalar YAML-safe — a first line with a
             # colon or quote would otherwise corrupt the frontmatter.
+            safe_plain_name = (
+                self.skill_name.isascii()
+                and self.skill_name.lower() not in {"yes", "no", "true", "false", "on", "off", "null"}
+                and all(ch.isalnum() or ch in "._-" for ch in self.skill_name)
+                and self.skill_name[0].isalnum()
+            )
+            yaml_name = self.skill_name if safe_plain_name else json.dumps(self.skill_name)
             body = (
-                f"---\nname: {self.skill_name}\n"
+                f"---\nname: {yaml_name}\n"
                 f"description: {json.dumps(first_line[:200])}\n---\n\n{body}"
             )
         dest = self._skill_dir(workspace)
