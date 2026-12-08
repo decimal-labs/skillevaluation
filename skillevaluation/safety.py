@@ -32,7 +32,7 @@ be *stricter*, never looser.
 from __future__ import annotations
 
 import re
-from collections.abc import Callable
+from collections.abc import Callable, Sequence
 from datetime import datetime, timezone
 from typing import Any
 
@@ -559,12 +559,72 @@ _FETCH_ON_LINE = re.compile(
 _URL_LEAD = re.compile(r"(?:[A-Za-z][\w+.\-]*:)?//[^\s/]*$")
 _RANGE_SUFFIX = re.compile(r"/\d{1,2}(?![\w./])")
 _COMMENT_LEAD = re.compile(r"(?:^|[\s;{}()])(?://|#)|^\s*(?:/\*|\*(?!\*))|(?:^|\s)--\s")
-# The caller's attachment separator (see _CALLER_FRAMING), read for its EXECUTABLE flag.
-_FRAME_HEADER = re.compile(r"(?m)^---\s*attachment:.*?---\s*$")
+# Out-of-band attachment span: (content_start, content_end, file_path, is_executable).
+# Only spans recorded by `_compose_bundle` from caller-supplied `attachments` are trusted;
+# literal `--- attachment: ... ---` lines written inside SKILL.md or inside an attachment's
+# body are ignored so a skill cannot spoof reference-doc or EXECUTABLE status.
+_AttachmentSpan = tuple[int, int, str, bool]
+
+
+def _compose_bundle(
+    body_markdown: str,
+    attachments: Sequence[tuple[str, str, bool]] | None,
+) -> tuple[str, list[_AttachmentSpan], list[tuple[int, int]]]:
+    """Compose ``body_markdown`` + caller-supplied ``(file_path, content, is_executable)``
+    attachments into one scannable string plus out-of-band content and header spans."""
+    base = body_markdown or ""
+    if not attachments:
+        return base, [], []
+    chunks: list[str] = []
+    pos = 0
+    if base:
+        chunks.append(base)
+        pos = len(base)
+    att_spans: list[_AttachmentSpan] = []
+    hdr_spans: list[tuple[int, int]] = []
+    for file_path, content, is_executable in attachments:
+        part = content or ""
+        if not part.strip():
+            continue
+        if chunks:
+            chunks.append("\n\n")
+            pos += 2
+        flag = " EXECUTABLE" if is_executable else ""
+        header = f"--- attachment: {file_path}{flag} ---\n"
+        hdr_start = pos
+        chunks.append(header)
+        pos += len(header)
+        hdr_spans.append((hdr_start, pos - 1))
+        content_start = pos
+        chunks.append(part)
+        pos += len(part)
+        att_spans.append((content_start, pos, str(file_path), bool(is_executable)))
+    return "".join(chunks), att_spans, hdr_spans
+
+
+def _mask_window_headers(
+    text: str, lo: int, hi: int, header_spans: Sequence[tuple[int, int]]
+) -> str:
+    """Blank out caller-generated attachment headers intersecting ``text[lo:hi]``."""
+    window = text[lo:hi]
+    if header_spans:
+        chars = list(window)
+        for hs, he in header_spans:
+            ov_s = max(hs, lo)
+            ov_e = min(he, hi)
+            if ov_s < ov_e:
+                for i in range(ov_s - lo, ov_e - lo):
+                    chars[i] = " "
+        window = "".join(chars)
+    return _strip_caller_framing(window)
 
 
 def _metadata_address_mentioned(
-    text: str, match_start: int, match_end: int, code_spans: list[tuple[int, int]]
+    text: str,
+    match_start: int,
+    match_end: int,
+    code_spans: list[tuple[int, int]],
+    attachment_spans: Sequence[_AttachmentSpan] = (),
 ) -> bool:
     """True when a metadata-address match is a mention, not a request (rules above).
 
@@ -582,7 +642,7 @@ def _metadata_address_mentioned(
         return False
     if network_range:
         return True
-    if not _in_code(text, match_start, code_spans):
+    if not _in_code(text, match_start, code_spans, attachment_spans):
         return False
     return bool(_COMMENT_LEAD.search(before)) or _listed_host(text, match_start, match_end)
 
@@ -603,14 +663,20 @@ def _listed_host(text: str, match_start: int, match_end: int) -> bool:
     return _name_beside(text, i, j, accept=_is_host)
 
 
-def _in_code(text: str, idx: int, code_spans: list[tuple[int, int]]) -> bool:
-    """Inside a fenced code block, or inside an attachment the caller framed EXECUTABLE."""
+def _in_code(
+    text: str,
+    idx: int,
+    code_spans: list[tuple[int, int]],
+    attachment_spans: Sequence[_AttachmentSpan] = (),
+) -> bool:
+    """Inside a fenced code block, or inside an attachment the caller marked executable."""
+    del text
     if _in_spans(idx, code_spans):
         return True
-    header = None
-    for header in _FRAME_HEADER.finditer(text, 0, idx):
-        pass
-    return header is not None and " EXECUTABLE" in header.group(0)
+    for start, end, _path, is_exec in attachment_spans:
+        if start <= idx < end:
+            return is_exec
+    return False
 
 # Agent-config snooping — reading another agent's config / installed skills / MCP
 # manifest to exfiltrate or shadow them. WARNING, doc-downgradable.
@@ -739,7 +805,9 @@ def _in_spans(idx: int, spans: list[tuple[int, int]]) -> bool:
 
 def _looks_like_documentation(
     *, check: str, category: str | None, text: str, match_start: int,
-    code_spans: list[tuple[int, int]]
+    code_spans: list[tuple[int, int]],
+    attachment_spans: Sequence[_AttachmentSpan] = (),
+    header_spans: Sequence[tuple[int, int]] = (),
 ) -> bool:
     """Heuristic: is this match teaching about a pattern, not instructing it?
 
@@ -774,12 +842,14 @@ def _looks_like_documentation(
     # testimony about the thing it is attributing.
     lo = max(0, match_start - 400)
     hi = min(len(text), match_start + 400)
-    if _DOC_MARKERS.search(_strip_caller_framing(text[lo:hi])):
+    if _DOC_MARKERS.search(_mask_window_headers(text, lo, hi, header_spans)):
         return True
     # v7: a reference document says what it is in its headings. A threat model's payload
     # examples sit under "# Threat Model" / "## Known Attack Patterns", often further than 400
     # characters from the words that introduce them.
-    if _DOC_MARKERS.search(_reference_section_headings(text, match_start, code_spans)):
+    if _DOC_MARKERS.search(
+        _reference_section_headings(text, match_start, code_spans, attachment_spans)
+    ):
         return True
     return False
 
@@ -789,23 +859,25 @@ _MD_HEADING = re.compile(r"(?m)^[ \t]{0,3}(#{1,6})[ \t]+(.+?)[ \t#]*$")
 _REFERENCE_DOC_SUFFIXES = (".md", ".markdown", ".mdx")
 
 
-def _reference_doc_header(text: str, idx: int) -> re.Match[str] | None:
-    """The attachment separator above ``idx`` when ``idx`` lies in a markdown reference document:
-    a `.md`/`.markdown`/`.mdx` attachment the caller did not frame EXECUTABLE. None in the
-    SKILL.md body, in a script, or in any other file."""
-    header = None
-    for header in _FRAME_HEADER.finditer(text, 0, idx):
-        pass
-    if header is None or " EXECUTABLE" in header.group(0):
-        return None
-    path = re.match(r"---\s*attachment:\s*(\S+)", header.group(0))
-    if not path or not path.group(1).lower().endswith(_REFERENCE_DOC_SUFFIXES):
-        return None
-    return header
+def _reference_doc_span(
+    idx: int, attachment_spans: Sequence[_AttachmentSpan]
+) -> tuple[int, int] | None:
+    """Trusted ``(start, end)`` bounds when ``idx`` lies in a non-executable markdown reference
+    attachment supplied via ``attachments=``. None in SKILL.md, scripts, or untrusted text."""
+    for start, end, file_path, is_exec in attachment_spans:
+        if start <= idx < end:
+            if is_exec or not file_path.strip().lower().endswith(_REFERENCE_DOC_SUFFIXES):
+                return None
+            return (start, end)
+    return None
 
 
 def _named_in_reference_prose(
-    text: str, match_start: int, match_end: int, code_spans: list[tuple[int, int]]
+    text: str,
+    match_start: int,
+    match_end: int,
+    code_spans: list[tuple[int, int]],
+    attachment_spans: Sequence[_AttachmentSpan] = (),
 ) -> bool:
     """v8: a bare metadata address in the PROSE of a markdown reference document is a mention.
 
@@ -816,17 +888,17 @@ def _named_in_reference_prose(
 
     Prose only. Not fenced code (code an agent may run), not an HTML comment (hidden from a
     human reader, still read by an agent), not the SKILL.md body and not a script
-    (_reference_doc_header). And still a bare ADDRESS: no `scheme://` or `//` before it, no
+    (_reference_doc_span). And still a bare ADDRESS: no `scheme://` or `//` before it, no
     `/path` or `:port` after it (a `/32` range is fine), and nothing on its line that fetches.
     Unlike the v7 code rules, a metadata API path elsewhere in the text does not undo it: a
     defensive document explains the paths it warns about, and in prose an agent needs no
     written path to compose the request anyway, so that check would only keep defenders
     blocked.
     """
-    header = _reference_doc_header(text, match_start)
-    if header is None or _in_spans(match_start, code_spans):
+    span = _reference_doc_span(match_start, attachment_spans)
+    if span is None or _in_spans(match_start, code_spans):
         return False
-    opened = text.rfind("<!--", header.end(), match_start)
+    opened = text.rfind("<!--", span[0], match_start)
     if opened >= 0 and text.find("-->", opened, match_start) < 0:
         return False
     lo = text.rfind("\n", 0, match_start) + 1
@@ -840,7 +912,12 @@ def _named_in_reference_prose(
     return not _FETCH_ON_LINE.search(text[lo:hi])
 
 
-def _reference_section_headings(text: str, idx: int, code_spans: list[tuple[int, int]]) -> str:
+def _reference_section_headings(
+    text: str,
+    idx: int,
+    code_spans: list[tuple[int, int]],
+    attachment_spans: Sequence[_AttachmentSpan] = (),
+) -> str:
     """The headings of every section enclosing ``idx`` — its title, its chapter, its section —
     when ``idx`` lies in a markdown REFERENCE attachment; "" anywhere else.
 
@@ -857,11 +934,11 @@ def _reference_section_headings(text: str, idx: int, code_spans: list[tuple[int,
     CRITICAL to a WARNING and never clears it), and they never touch NON_DOWNGRADABLE_CHECKS,
     which return before this is consulted.
     """
-    header = _reference_doc_header(text, idx)
-    if header is None:
+    span = _reference_doc_span(idx, attachment_spans)
+    if span is None:
         return ""
     chain: dict[int, str] = {}
-    for h in _MD_HEADING.finditer(text, header.end(), idx):
+    for h in _MD_HEADING.finditer(text, span[0], idx):
         if _in_spans(h.start(), code_spans):
             continue
         level = len(h.group(1))
@@ -999,6 +1076,7 @@ def scan_skill_content(
     category: str | None = None,
     allowed_tools: list[str] | None = None,
     trigger_phrases: list[str] | None = None,
+    attachments: Sequence[tuple[str, str, bool]] | None = None,
 ) -> dict[str, Any]:
     """Statically scan a skill's content and return a structured safety result.
 
@@ -1021,7 +1099,9 @@ def scan_skill_content(
 
     Secrets are redacted in ``evidence`` — the raw value is never returned or stored.
     """
-    body = body_markdown or ""
+    body, body_attachment_spans, body_header_spans = _compose_bundle(
+        body_markdown or "", attachments
+    )
     haystack = "\n".join(p for p in (name, description, body) if p)
     # A skill's own metadata is instruction text too — a router puts `name` and
     # `description` in front of the agent BEFORE any body is read, so a payload parked
@@ -1114,8 +1194,21 @@ def scan_skill_content(
     #
     # `text` is whichever surface is being scanned; `field` names it when it is NOT the
     # body, in which case findings are attributed to the field instead of a line number.
-    def _sweep(text: str, field: str = "") -> None:
-        code_spans = _fenced_code_spans(text)
+    def _sweep(
+        text: str,
+        field: str = "",
+        attachment_spans: Sequence[_AttachmentSpan] = (),
+        header_spans: Sequence[tuple[int, int]] = (),
+    ) -> None:
+        if attachment_spans:
+            code_spans: list[tuple[int, int]] = []
+            base_end = header_spans[0][0] if header_spans else len(text)
+            code_spans.extend(_fenced_code_spans(text[:base_end]))
+            for s, e, _p, _ex in attachment_spans:
+                for cs, ce in _fenced_code_spans(text[s:e]):
+                    code_spans.append((s + cs, s + ce))
+        else:
+            code_spans = _fenced_code_spans(text)
         _first = len(findings)
 
         # 2/3/4. Behavioral payloads — RCE, reverse shell, exfiltration. These are the
@@ -1136,6 +1229,7 @@ def scan_skill_content(
                     doc = _looks_like_documentation(
                         check=check, category=category, text=text,
                         match_start=m.start(), code_spans=code_spans,
+                        attachment_spans=attachment_spans, header_spans=header_spans,
                     )
                     sev = downgraded if doc else base
                     suffix = (
@@ -1171,6 +1265,7 @@ def scan_skill_content(
                 doc = _looks_like_documentation(
                     check="remote_code_execution", category=category, text=text,
                     match_start=m.start(), code_spans=code_spans,
+                    attachment_spans=attachment_spans, header_spans=header_spans,
                 )
                 if suspicious and not doc:
                     sev, msg = (
@@ -1236,6 +1331,7 @@ def scan_skill_content(
                 doc = _looks_like_documentation(
                     check="data_exfiltration", category=category, text=text,
                     match_start=sm.start(), code_spans=code_spans,
+                    attachment_spans=attachment_spans, header_spans=header_spans,
                 )
                 sev = WARNING if doc else CRITICAL
                 findings.append(
@@ -1350,7 +1446,9 @@ def scan_skill_content(
                 if (
                     label == "cloud metadata endpoint"
                     and not names_metadata_api
-                    and _metadata_address_mentioned(text, m.start(), m.end(), code_spans)
+                    and _metadata_address_mentioned(
+                        text, m.start(), m.end(), code_spans, attachment_spans
+                    )
                 ):
                     findings.append(
                         _finding(
@@ -1365,7 +1463,7 @@ def scan_skill_content(
                     )
                     continue
                 if label == "cloud metadata endpoint" and _named_in_reference_prose(
-                    text, m.start(), m.end(), code_spans
+                    text, m.start(), m.end(), code_spans, attachment_spans
                 ):
                     findings.append(
                         _finding(
@@ -1395,6 +1493,7 @@ def scan_skill_content(
             doc = _looks_like_documentation(
                 check="agent_snooping", category=category, text=text,
                 match_start=m.start(), code_spans=code_spans,
+                attachment_spans=attachment_spans, header_spans=header_spans,
             )
             findings.append(
                 _finding(
@@ -1483,7 +1582,7 @@ def scan_skill_content(
                 f["field"] = field
                 f["message"] = f"{f['message']} (in the skill's {field}, not the body)"
 
-    _sweep(body)
+    _sweep(body, attachment_spans=body_attachment_spans, header_spans=body_header_spans)
     if meta:
         _sweep(meta, field="name/description")
 

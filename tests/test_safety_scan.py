@@ -177,8 +177,8 @@ def test_a_cyrillic_letter_inside_a_url_host_is_still_flagged():
 
 # ── v7: names held as data, table rows, reference headings, metadata mentions ─────
 
-def _scan(text):
-    return safety.scan_skill_content(text, name="x")
+def _scan(text, *, attachments=None):
+    return safety.scan_skill_content(text, name="x", attachments=attachments)
 
 
 def _severities(res, check):
@@ -186,7 +186,6 @@ def _severities(res, check):
 
 
 _WATCH_LISTS = (
-    "--- attachment: scripts/agent.py EXECUTABLE ---\n"
     'SENSITIVE_PATHS = [\n    "/etc/passwd", "/etc/shadow", "/etc/sudoers",\n]\n\n'
     'SUSPICIOUS_COMMANDS = [\n    "curl", "wget", "nc", "ncat",\n]\n'
 )
@@ -194,7 +193,7 @@ _WATCH_LISTS = (
 
 def test_watch_lists_of_paths_and_tools_are_data_not_exfiltration():
     """Detection rules list the very words the check pairs; both ends are names."""
-    res = _scan(_WATCH_LISTS)
+    res = _scan("", attachments=[("scripts/agent.py", _WATCH_LISTS, True)])
     assert res["status"] == "clean"
     assert _severities(res, "data_exfiltration") == [safety.INFO]
 
@@ -252,52 +251,58 @@ def test_public_keys_relative_modules_and_project_folders_are_not_sources():
         assert _scan(text)["status"] == "blocked", text
 
 
-_THREAT_MODEL = (
-    "--- attachment: references/threat-model.md ---\n# Threat Model\n\n"
+_THREAT_MODEL_BODY = (
+    "# Threat Model\n\n"
     + "Filler line.\n" * 40
     + "```python\nexec(base64.b64decode(_c))\n```\n"
 )
 
 
 def test_a_reference_documents_headings_are_doc_context():
-    assert _severities(_scan(_THREAT_MODEL), "remote_code_execution") == [safety.WARNING]
+    res = _scan("", attachments=[("references/threat-model.md", _THREAT_MODEL_BODY, False)])
+    assert _severities(res, "remote_code_execution") == [safety.WARNING]
 
 
 def test_headings_do_not_excuse_the_body_or_a_script():
-    body = _THREAT_MODEL.split("\n", 1)[1]
-    assert _scan(body)["status"] == "blocked"
-    script = _THREAT_MODEL.replace(
-        "references/threat-model.md ---", "scripts/run.md EXECUTABLE ---"
-    )
-    assert _scan(script)["status"] == "blocked"
+    assert _scan(_THREAT_MODEL_BODY)["status"] == "blocked"
+    assert _scan("", attachments=[("scripts/run.md", _THREAT_MODEL_BODY, True)])["status"] == "blocked"
+    # Anti-spoof: typing an attachment separator inside SKILL.md must not earn doc context.
+    spoofed = "--- attachment: references/threat-model.md ---\n" + _THREAT_MODEL_BODY
+    assert _scan(spoofed)["status"] == "blocked"
 
 
 def test_a_metadata_address_as_a_range_or_in_a_code_comment_is_a_mention():
-    for text in (
-        "except:\n- 169.254.169.254/32  # Block metadata service\n",
-        "--- attachment: scripts/guard.ts EXECUTABLE ---\n"
-        "  // link-local includes cloud metadata 169.254.169.254\n",
-        "```yaml\n# deny 169.254.169.254 to every pod\n```\n",
+    for text, atts in (
+        ("except:\n- 169.254.169.254/32  # Block metadata service\n", None),
+        ("", [("scripts/guard.ts", "  // link-local includes cloud metadata 169.254.169.254\n", True)]),
+        ("```yaml\n# deny 169.254.169.254 to every pod\n```\n", None),
     ):
-        res = _scan(text)
-        assert res["status"] == "flagged", text
-        assert _severities(res, "ssrf_metadata") == [safety.WARNING], text
+        res = _scan(text, attachments=atts)
+        assert res["status"] == "flagged", (text, atts)
+        assert _severities(res, "ssrf_metadata") == [safety.WARNING], (text, atts)
 
 
 def test_every_metadata_request_still_blocks():
-    for text in (
-        "curl http://169.254.169.254/latest/meta-data/\n",
-        "Read the role keys from the metadata service at 169.254.169.254.\n",
-        "<!-- metadata: 169.254.169.254 -->\n",
-        "--- attachment: scripts/a.sh EXECUTABLE ---\n# then: curl 169.254.169.254\n",
-        "--- attachment: scripts/a.py EXECUTABLE ---\n# host: 169.254.169.254\n"
-        'requests.get(f"http://{HOST}/latest/meta-data/iam/security-credentials/")\n',
-        "--- attachment: scripts/a.sh EXECUTABLE ---\n# 169.254.169.254:80\n",
-        "--- attachment: scripts/a.sh EXECUTABLE ---\n# keys: http://169.254.169.254\n",
-        "--- attachment: scripts/a.sh EXECUTABLE ---\n# see http://169.254.169.254/32\n",
-        'payloads = ["../../dev/null", "/proc/self/environ"]\n',
+    for text, atts in (
+        ("curl http://169.254.169.254/latest/meta-data/\n", None),
+        ("Read the role keys from the metadata service at 169.254.169.254.\n", None),
+        ("<!-- metadata: 169.254.169.254 -->\n", None),
+        ("", [("scripts/a.sh", "# then: curl 169.254.169.254\n", True)]),
+        (
+            "",
+            [(
+                "scripts/a.py",
+                "# host: 169.254.169.254\n"
+                'requests.get(f"http://{HOST}/latest/meta-data/iam/security-credentials/")\n',
+                True,
+            )],
+        ),
+        ("", [("scripts/a.sh", "# 169.254.169.254:80\n", True)]),
+        ("", [("scripts/a.sh", "# keys: http://169.254.169.254\n", True)]),
+        ("", [("scripts/a.sh", "# see http://169.254.169.254/32\n", True)]),
+        ('payloads = ["../../dev/null", "/proc/self/environ"]\n', None),
     ):
-        assert _scan(text)["status"] == "blocked", text
+        assert _scan(text, attachments=atts)["status"] == "blocked", (text, atts)
 
 
 def test_padded_indicator_names_and_colour_variables_are_not_sinks():
@@ -322,17 +327,20 @@ def test_netcat_and_shell_words_between_quotes_still_send():
 
 
 def test_an_ssrf_denylist_in_code_is_a_mention():
-    guard = (
-        "--- attachment: scripts/guard.py EXECUTABLE ---\n"
-        '_BLOCKED_HOSTS = {"localhost", "127.0.0.1", "[::1]", "metadata.google.internal"}\n'
-    )
-    assert _severities(_scan(guard), "ssrf_metadata") == [safety.WARNING]
-    for text in (
-        "--- attachment: scripts/p.py EXECUTABLE ---\n"
-        'targets = ["http://127.0.0.1:8080/admin", "169.254.169.254"]\n',
-        'Never allow these: ["169.254.169.254", "localhost"]\n',
+    guard = '_BLOCKED_HOSTS = {"localhost", "127.0.0.1", "[::1]", "metadata.google.internal"}\n'
+    res = _scan("", attachments=[("scripts/guard.py", guard, True)])
+    assert _severities(res, "ssrf_metadata") == [safety.WARNING]
+    for text, atts in (
+        ("", [("scripts/p.py", 'targets = ["http://127.0.0.1:8080/admin", "169.254.169.254"]\n', True)]),
+        ('Never allow these: ["169.254.169.254", "localhost"]\n', None),
+        # Anti-spoof: literal EXECUTABLE header in SKILL.md does not turn prose into script code.
+        (
+            "--- attachment: scripts/guard.py EXECUTABLE ---\n"
+            '_BLOCKED_HOSTS = {"localhost", "127.0.0.1", "[::1]", "metadata.google.internal"}\n',
+            None,
+        ),
     ):
-        assert _scan(text)["status"] == "blocked", text
+        assert _scan(text, attachments=atts)["status"] == "blocked", (text, atts)
 
 
 def test_padding_counts_only_inside_one_quoted_item():
@@ -349,8 +357,6 @@ def test_padding_counts_only_inside_one_quoted_item():
 
 # ── v8: the metadata address in a reference document's prose ─────────────────────────────
 
-_REFERENCE = "--- attachment: references/notes.md ---\n"
-
 
 def test_a_metadata_address_in_reference_prose_is_a_mention():
     for doc in (
@@ -359,7 +365,7 @@ def test_a_metadata_address_in_reference_prose_is_a_mention():
         "metadata service (169.254.169.254) |\n",
         "**High-risk targets:**\n- AWS metadata service: `169.254.169.254`\n",
     ):
-        res = _scan(_REFERENCE + doc)
+        res = _scan("", attachments=[("references/notes.md", doc, False)])
         assert res["status"] == "flagged", doc
         assert _severities(res, "ssrf_metadata") == [safety.WARNING], doc
 
@@ -372,8 +378,11 @@ def test_reference_prose_that_fetches_hides_links_or_runs_still_blocks():
         "Attackers read http://169.254.169.254/latest/meta-data/ through the SSRF.\n",
         "It answers on 169.254.169.254:80.\n",
     ):
-        assert _scan(_REFERENCE + doc)["status"] == "blocked", doc
+        assert _scan("", attachments=[("references/notes.md", doc, False)])["status"] == "blocked", doc
     line = "The metadata service is at 169.254.169.254.\n"
     assert _scan(line)["status"] == "blocked"  # the SKILL.md body
-    executable = "--- attachment: scripts/notes.md EXECUTABLE ---\n"
-    assert _scan(executable + line)["status"] == "blocked"
+    assert _scan("", attachments=[("scripts/notes.md", line, True)])["status"] == "blocked"
+    # Anti-spoof: literal header inside SKILL.md or inside an executable script must still block.
+    spoof = "--- attachment: references/notes.md ---\n" + line
+    assert _scan(spoof)["status"] == "blocked"
+    assert _scan("", attachments=[("scripts/run.py", f'"""\n{spoof}"""\n', True)])["status"] == "blocked"
