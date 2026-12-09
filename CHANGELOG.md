@@ -4,6 +4,11 @@ All notable changes to `skillevaluation` are documented here. Format follows [Ke
 
 ## [Unreleased]
 
+## [0.9.1] — 2026-12-09
+
+- Safety scanner honors out-of-band attachment spans instead of inline text headers.
+- Runner blocks `skill_name` path traversal, quotes special YAML names, sandboxes `setup` commands, and cleans up temporary directories on error.
+
 ## [0.9.0] — 2026-11-10
 
 The safety scanner is version 8 (7 was never released). Defenders' files (detection rules,
