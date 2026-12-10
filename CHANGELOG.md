@@ -4,6 +4,8 @@ All notable changes to `skillevaluation` are documented here. Format follows [Ke
 
 ## [Unreleased]
 
+## [0.9.2] — 2026-12-10
+
 - The summary says plainly when a skill changed nothing. When every case passed both with and
   without the skill, a line under the verdict reads "No gain — every case also passed without
   the skill, so the model already does this", with the extra tokens the skill cost. Before, the
