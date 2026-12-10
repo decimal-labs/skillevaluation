@@ -25,7 +25,7 @@ from pathlib import Path
 from typing import Any
 
 from skillevaluation import __version__
-from skillevaluation.aggregation import DeltaResult
+from skillevaluation.aggregation import DeltaResult, RunAggregate
 from skillevaluation.parser import EvalYamlParseError, is_trigger_only_case
 
 from .adapters.base import AdapterError, AgentAdapter
@@ -233,6 +233,29 @@ def _fmt_delta_row(label: str, delta: DeltaResult | None) -> str:
     )
 
 
+def _no_gain_note(agg: RunAggregate) -> list[str]:
+    """Say plainly when every case passed both with and without the skill.
+
+    The verdict only says every case passed WITH the skill, so a skill the model doesn't need
+    reads "Verdict: PASS" beside "+0 pts", and nothing on screen says it changed nothing. Measured
+    2026-12-10: a Semantic Versioning skill passed 100% both ways while adding 92% tokens.
+
+    Keyed off the pass rates, which are means over every run, not off the per-case rows, which
+    show only the first run when ``--runs`` is above 1.
+    """
+    pr = agg.pass_rate
+    with_rate, without_rate = pr.get("with_skill"), pr.get("without_skill")
+    if agg.error_dominated or with_rate is None or without_rate is None:
+        return []
+    if with_rate < 1.0 or without_rate < 1.0:
+        return []
+    lines = ["  ⚠ No gain — every case also passed without the skill, so the model already does this."]
+    tokens_pct = agg.tokens.delta_pct if agg.tokens is not None else None
+    if tokens_pct is not None and tokens_pct > 0:
+        lines.append(f"    Loading the skill only adds tokens ({tokens_pct:+.1f}%).")
+    return lines + [""]
+
+
 def render_table(result: SuiteRunResult) -> str:
     """The human delta table. Plain text, list-UI friendly."""
     agg = result.aggregate
@@ -309,6 +332,7 @@ def render_table(result: SuiteRunResult) -> str:
         disclosure += f" · trigger-only A/B-excluded {result.cases_skipped_trigger_only}"
     lines += ["", disclosure]
     lines += ["", f"  Verdict: {result.verdict.upper()}", ""]
+    lines += _no_gain_note(agg)
     if agg.error_dominated:
         lines += [
             f"  ⚠ error-dominated run — {agg.errors}/{agg.total_cases} case(s) errored "

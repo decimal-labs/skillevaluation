@@ -4,6 +4,13 @@ All notable changes to `skillevaluation` are documented here. Format follows [Ke
 
 ## [Unreleased]
 
+- The summary says plainly when a skill changed nothing. When every case passed both with and
+  without the skill, a line under the verdict reads "No gain — every case also passed without
+  the skill, so the model already does this", with the extra tokens the skill cost. Before, the
+  table ended on "Verdict: PASS" beside "+0 pts": the verdict only means every case passed with
+  the skill, so a skill the model doesn't need looked like a success. The verdict and
+  `results.json` are unchanged.
+
 ## [0.9.1] — 2026-12-09
 
 - Safety scanner honors out-of-band attachment spans instead of inline text headers.

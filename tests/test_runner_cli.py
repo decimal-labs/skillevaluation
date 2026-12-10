@@ -467,3 +467,64 @@ def test_scan_ignores_a_non_string_category(tmp_path, capsys):
     d = _scan_dir(tmp_path, "wipe-odd", "category: [security]\n")
     code, res = _scan_json(capsys, d)
     assert code == 1 and res["status"] == "flagged"
+
+
+# ── "No gain": every case passed with AND without the skill ──────────
+# The verdict only says every case passed WITH the skill, so a skill the model doesn't need read
+# "Verdict: PASS" beside "+0 pts" with nothing saying it changed nothing (2026-12-10: a SemVer
+# skill, 100% both ways, +92% tokens).
+
+
+def _table(with_rate, without_rate, *, tokens_pct=92.0, error_dominated=False, verdict="pass"):
+    from skillevaluation.aggregation import DeltaResult, RunAggregate
+    from skillevaluation.runner.cli import render_table
+    from skillevaluation.runner.orchestrator import SuiteRunResult
+
+    delta = None if error_dominated else round((with_rate - without_rate) * 100, 1)
+    tokens = None if tokens_pct is None else DeltaResult(
+        with_skill_avg=1047.0, without_skill_avg=545.0, delta_pct=tokens_pct)
+    aggregate = RunAggregate(
+        pass_rate={"with_skill": with_rate, "without_skill": without_rate, "delta_pts": delta},
+        tokens=tokens, error_dominated=error_dominated, total_cases=33, cases_aggregated=33,
+    )
+    return render_table(SuiteRunResult(
+        skill_name="semver-bump", cases=[], aggregate=aggregate, verdict=verdict,
+        runner_info={"adapter_identity": "llm:claude-haiku-5-5", "judge": "llm:claude-haiku-5-5"},
+        started_at="2026-12-10T00:00:00Z", completed_at="2026-12-10T00:04:00Z", runs=3,
+    ))
+
+
+def test_table_says_no_gain_when_every_case_passed_both_ways():
+    out = _table(1.0, 1.0)
+    assert "Verdict: PASS" in out
+    assert "No gain — every case also passed without the skill, so the model already does this." in out
+    assert "Loading the skill only adds tokens (+92.0%)." in out
+    # It follows the verdict it qualifies.
+    assert out.index("Verdict: PASS") < out.index("No gain")
+
+
+def test_no_gain_line_names_no_token_cost_when_the_skill_adds_none():
+    out = _table(1.0, 1.0, tokens_pct=-12.5)
+    assert "No gain" in out
+    assert "only adds tokens" not in out
+    assert "No gain" in _table(1.0, 1.0, tokens_pct=None)
+
+
+@pytest.mark.parametrize(
+    "with_rate,without_rate,verdict",
+    [
+        (1.0, 0.53, "pass"),   # the skill helped: a real gain, nothing to add
+        (1.0, 0.97, "pass"),   # one case in 30 flipped: still a measured gain
+        (0.8, 0.8, "mixed"),   # cases fail both ways: the verdict already isn't PASS
+        (0.9, 1.0, "mixed"),   # the skill made things worse
+    ],
+)
+def test_no_gain_line_only_when_both_sides_passed_everything(with_rate, without_rate, verdict):
+    assert "No gain" not in _table(with_rate, without_rate, verdict=verdict)
+
+
+def test_no_gain_line_absent_on_an_error_dominated_run():
+    # More than a quarter errored: the run measured nothing, so it can't claim the model knows it.
+    out = _table(1.0, 1.0, error_dominated=True, verdict="error")
+    assert "No gain" not in out
+    assert "error-dominated run" in out
