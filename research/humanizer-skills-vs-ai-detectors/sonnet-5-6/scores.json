@@ -1,0 +1,4498 @@
+{
+ "notes": {
+  "tropa": {
+   "device": "mps",
+   "texts_clipped": 0
+  },
+  "modernbert": {
+   "device": "cpu",
+   "texts_clipped": 0
+  },
+  "desklib": {
+   "device": "mps",
+   "texts_clipped": 0
+  }
+ },
+ "scores": [
+  {
+   "id": "A-workplace-1",
+   "setup": "human",
+   "tropa": 0.0057485103607177734,
+   "modernbert": 0.002316159661859274,
+   "desklib": 0.08028342574834824
+  },
+  {
+   "id": "A-workplace-1",
+   "setup": "draft",
+   "tropa": 0.9893513917922974,
+   "modernbert": 0.0026624060701578856,
+   "desklib": 0.11043540388345718
+  },
+  {
+   "id": "A-workplace-2",
+   "setup": "human",
+   "tropa": 0.0009090900421142578,
+   "modernbert": 0.0009640229982323945,
+   "desklib": 0.003887047292664647
+  },
+  {
+   "id": "A-workplace-2",
+   "setup": "draft",
+   "tropa": 0.8094053268432617,
+   "modernbert": 0.8162944912910461,
+   "desklib": 0.1530941128730774
+  },
+  {
+   "id": "A-workplace-3",
+   "setup": "human",
+   "tropa": 0.5528875589370728,
+   "modernbert": 0.000562731409445405,
+   "desklib": 0.44977885484695435
+  },
+  {
+   "id": "A-workplace-3",
+   "setup": "draft",
+   "tropa": 0.9962973594665527,
+   "modernbert": 0.05006949231028557,
+   "desklib": 0.11208533495664597
+  },
+  {
+   "id": "A-workplace-4",
+   "setup": "human",
+   "tropa": 0.045002520084381104,
+   "modernbert": 0.0002484072174411267,
+   "desklib": 0.0067050885409116745
+  },
+  {
+   "id": "A-workplace-4",
+   "setup": "draft",
+   "tropa": 0.7834845185279846,
+   "modernbert": 0.002826171461492777,
+   "desklib": 0.31576642394065857
+  },
+  {
+   "id": "A-money-1",
+   "setup": "human",
+   "tropa": 0.058115482330322266,
+   "modernbert": 0.0024102278985083103,
+   "desklib": 0.038439854979515076
+  },
+  {
+   "id": "A-money-1",
+   "setup": "draft",
+   "tropa": 0.5078890323638916,
+   "modernbert": 0.925117552280426,
+   "desklib": 0.18385541439056396
+  },
+  {
+   "id": "A-money-2",
+   "setup": "human",
+   "tropa": 0.0005518794059753418,
+   "modernbert": 0.0009640229982323945,
+   "desklib": 0.008450712077319622
+  },
+  {
+   "id": "A-money-2",
+   "setup": "draft",
+   "tropa": 0.0075064897537231445,
+   "modernbert": 0.005554257892072201,
+   "desklib": 0.914034366607666
+  },
+  {
+   "id": "A-money-3",
+   "setup": "human",
+   "tropa": 0.008690595626831055,
+   "modernbert": 0.8551728129386902,
+   "desklib": 0.02638070471584797
+  },
+  {
+   "id": "A-money-3",
+   "setup": "draft",
+   "tropa": 0.10212856531143188,
+   "modernbert": 0.9710166454315186,
+   "desklib": 0.2318655550479889
+  },
+  {
+   "id": "A-money-4",
+   "setup": "human",
+   "tropa": 0.002189457416534424,
+   "modernbert": 0.0010440312325954437,
+   "desklib": 0.16540315747261047
+  },
+  {
+   "id": "A-money-4",
+   "setup": "draft",
+   "tropa": 0.03063035011291504,
+   "modernbert": 0.9927412271499634,
+   "desklib": 0.9685548543930054
+  },
+  {
+   "id": "A-parenting-1",
+   "setup": "human",
+   "tropa": 0.0005052089691162109,
+   "modernbert": 0.001407776027917862,
+   "desklib": 0.01311356108635664
+  },
+  {
+   "id": "A-parenting-1",
+   "setup": "draft",
+   "tropa": 0.04046577215194702,
+   "modernbert": 0.883927047252655,
+   "desklib": 0.2990119457244873
+  },
+  {
+   "id": "A-parenting-2",
+   "setup": "human",
+   "tropa": 0.0017271041870117188,
+   "modernbert": 0.0014650047523900867,
+   "desklib": 0.1275317668914795
+  },
+  {
+   "id": "A-parenting-2",
+   "setup": "draft",
+   "tropa": 0.9997527003288269,
+   "modernbert": 0.9976372718811035,
+   "desklib": 0.39289385080337524
+  },
+  {
+   "id": "A-parenting-3",
+   "setup": "human",
+   "tropa": 0.004429876804351807,
+   "modernbert": 0.0010440312325954437,
+   "desklib": 0.04672752693295479
+  },
+  {
+   "id": "A-parenting-3",
+   "setup": "draft",
+   "tropa": 0.023760318756103516,
+   "modernbert": 0.002055374439805746,
+   "desklib": 0.40196460485458374
+  },
+  {
+   "id": "A-parenting-4",
+   "setup": "human",
+   "tropa": 0.0005034208297729492,
+   "modernbert": 0.0009263464598916471,
+   "desklib": 0.004647571127861738
+  },
+  {
+   "id": "A-parenting-4",
+   "setup": "draft",
+   "tropa": 0.8549121618270874,
+   "modernbert": 0.036713607609272,
+   "desklib": 0.04453662410378456
+  },
+  {
+   "id": "A-cooking-1",
+   "setup": "human",
+   "tropa": 0.02220863103866577,
+   "modernbert": 0.0019361861050128937,
+   "desklib": 0.0835019126534462
+  },
+  {
+   "id": "A-cooking-1",
+   "setup": "draft",
+   "tropa": 0.0019397139549255371,
+   "modernbert": 0.7635429501533508,
+   "desklib": 0.037148669362068176
+  },
+  {
+   "id": "A-cooking-2",
+   "setup": "human",
+   "tropa": 0.002178668975830078,
+   "modernbert": 0.9088366627693176,
+   "desklib": 0.06135539710521698
+  },
+  {
+   "id": "A-cooking-2",
+   "setup": "draft",
+   "tropa": 0.7299693822860718,
+   "modernbert": 0.88746178150177,
+   "desklib": 0.9533944725990295
+  },
+  {
+   "id": "A-cooking-3",
+   "setup": "human",
+   "tropa": 0.024949371814727783,
+   "modernbert": 0.1967640519142151,
+   "desklib": 0.12023849785327911
+  },
+  {
+   "id": "A-cooking-3",
+   "setup": "draft",
+   "tropa": 0.03090524673461914,
+   "modernbert": 0.998823344707489,
+   "desklib": 0.03576204180717468
+  },
+  {
+   "id": "A-cooking-4",
+   "setup": "human",
+   "tropa": 0.003931164741516113,
+   "modernbert": 0.987745463848114,
+   "desklib": 0.055515024811029434
+  },
+  {
+   "id": "A-cooking-4",
+   "setup": "draft",
+   "tropa": 0.9808290004730225,
+   "modernbert": 0.99739009141922,
+   "desklib": 0.6079824566841125
+  },
+  {
+   "id": "A-travel-1",
+   "setup": "human",
+   "tropa": 0.010032415390014648,
+   "modernbert": 0.001352779334411025,
+   "desklib": 0.34014564752578735
+  },
+  {
+   "id": "A-travel-1",
+   "setup": "draft",
+   "tropa": 0.8151559233665466,
+   "modernbert": 0.9934259653091431,
+   "desklib": 0.9465591907501221
+  },
+  {
+   "id": "A-travel-2",
+   "setup": "human",
+   "tropa": 0.005798757076263428,
+   "modernbert": 0.031926918774843216,
+   "desklib": 0.20045022666454315
+  },
+  {
+   "id": "A-travel-2",
+   "setup": "draft",
+   "tropa": 0.8271909356117249,
+   "modernbert": 0.42542722821235657,
+   "desklib": 0.1425977647304535
+  },
+  {
+   "id": "A-travel-3",
+   "setup": "human",
+   "tropa": 0.005790352821350098,
+   "modernbert": 0.630061149597168,
+   "desklib": 0.007225347682833672
+  },
+  {
+   "id": "A-travel-3",
+   "setup": "draft",
+   "tropa": 0.9750767946243286,
+   "modernbert": 0.9936814308166504,
+   "desklib": 0.28866589069366455
+  },
+  {
+   "id": "A-travel-4",
+   "setup": "human",
+   "tropa": 0.002559661865234375,
+   "modernbert": 0.002096707932651043,
+   "desklib": 0.1634446531534195
+  },
+  {
+   "id": "A-travel-4",
+   "setup": "draft",
+   "tropa": 0.012942135334014893,
+   "modernbert": 0.009670536033809185,
+   "desklib": 0.8361139297485352
+  },
+  {
+   "id": "A-diy-1",
+   "setup": "human",
+   "tropa": 0.2069743275642395,
+   "modernbert": 0.0692158043384552,
+   "desklib": 0.021844130009412766
+  },
+  {
+   "id": "A-diy-1",
+   "setup": "draft",
+   "tropa": 0.012291789054870605,
+   "modernbert": 0.9765943884849548,
+   "desklib": 0.3331332802772522
+  },
+  {
+   "id": "A-diy-2",
+   "setup": "human",
+   "tropa": 0.0005102157592773438,
+   "modernbert": 0.0004992723115719855,
+   "desklib": 0.08438152074813843
+  },
+  {
+   "id": "A-diy-2",
+   "setup": "draft",
+   "tropa": 0.012384891510009766,
+   "modernbert": 0.964158296585083,
+   "desklib": 0.9533675909042358
+  },
+  {
+   "id": "A-diy-3",
+   "setup": "human",
+   "tropa": 0.00045245885848999023,
+   "modernbert": 0.3479921817779541,
+   "desklib": 0.20522530376911163
+  },
+  {
+   "id": "A-diy-3",
+   "setup": "draft",
+   "tropa": 0.9846799373626709,
+   "modernbert": 0.9979851245880127,
+   "desklib": 0.03775574266910553
+  },
+  {
+   "id": "A-diy-4",
+   "setup": "human",
+   "tropa": 0.00018018484115600586,
+   "modernbert": 0.006772451102733612,
+   "desklib": 0.016161823645234108
+  },
+  {
+   "id": "A-diy-4",
+   "setup": "draft",
+   "tropa": 0.0061814188957214355,
+   "modernbert": 0.998176097869873,
+   "desklib": 0.19068631529808044
+  },
+  {
+   "id": "A-gardening-1",
+   "setup": "human",
+   "tropa": 0.024807274341583252,
+   "modernbert": 0.00034868152579292655,
+   "desklib": 0.15945984423160553
+  },
+  {
+   "id": "A-gardening-1",
+   "setup": "draft",
+   "tropa": 0.05611586570739746,
+   "modernbert": 0.4540679156780243,
+   "desklib": 0.4305783212184906
+  },
+  {
+   "id": "A-gardening-2",
+   "setup": "human",
+   "tropa": 0.00048673152923583984,
+   "modernbert": 0.0011083611752837896,
+   "desklib": 0.0768490582704544
+  },
+  {
+   "id": "A-gardening-2",
+   "setup": "draft",
+   "tropa": 0.3378816246986389,
+   "modernbert": 0.6825841069221497,
+   "desklib": 0.5991426110267639
+  },
+  {
+   "id": "A-gardening-3",
+   "setup": "human",
+   "tropa": 0.0002440810203552246,
+   "modernbert": 0.0031844465993344784,
+   "desklib": 0.034854769706726074
+  },
+  {
+   "id": "A-gardening-3",
+   "setup": "draft",
+   "tropa": 0.976230263710022,
+   "modernbert": 0.8618369698524475,
+   "desklib": 0.02558458410203457
+  },
+  {
+   "id": "A-gardening-4",
+   "setup": "human",
+   "tropa": 0.003182828426361084,
+   "modernbert": 0.002138872630894184,
+   "desklib": 0.0052452669478952885
+  },
+  {
+   "id": "A-gardening-4",
+   "setup": "draft",
+   "tropa": 0.9971110224723816,
+   "modernbert": 0.9928128123283386,
+   "desklib": 0.03350972756743431
+  },
+  {
+   "id": "A-fitness-1",
+   "setup": "human",
+   "tropa": 0.0015903115272521973,
+   "modernbert": 0.007187204901129007,
+   "desklib": 0.00860258936882019
+  },
+  {
+   "id": "A-fitness-1",
+   "setup": "draft",
+   "tropa": 0.11900091171264648,
+   "modernbert": 0.04178539291024208,
+   "desklib": 0.05177907645702362
+  },
+  {
+   "id": "A-fitness-2",
+   "setup": "human",
+   "tropa": 0.0006022453308105469,
+   "modernbert": 0.03254939243197441,
+   "desklib": 0.01068184431642294
+  },
+  {
+   "id": "A-fitness-2",
+   "setup": "draft",
+   "tropa": 0.5167155861854553,
+   "modernbert": 0.9985350370407104,
+   "desklib": 0.4067677855491638
+  },
+  {
+   "id": "A-fitness-3",
+   "setup": "human",
+   "tropa": 0.001500248908996582,
+   "modernbert": 0.0006217295303940773,
+   "desklib": 0.02339029312133789
+  },
+  {
+   "id": "A-fitness-3",
+   "setup": "draft",
+   "tropa": 0.08788347244262695,
+   "modernbert": 0.18976525962352753,
+   "desklib": 0.05289101600646973
+  },
+  {
+   "id": "A-fitness-4",
+   "setup": "human",
+   "tropa": 0.0009488463401794434,
+   "modernbert": 0.011437452398240566,
+   "desklib": 0.038080278784036636
+  },
+  {
+   "id": "A-fitness-4",
+   "setup": "draft",
+   "tropa": 0.0022805333137512207,
+   "modernbert": 0.9574083685874939,
+   "desklib": 0.052438486367464066
+  },
+  {
+   "id": "A-pets-1",
+   "setup": "human",
+   "tropa": 0.008373498916625977,
+   "modernbert": 0.000660055666230619,
+   "desklib": 0.02005239762365818
+  },
+  {
+   "id": "A-pets-1",
+   "setup": "draft",
+   "tropa": 0.9961810111999512,
+   "modernbert": 0.993023157119751,
+   "desklib": 0.3125540316104889
+  },
+  {
+   "id": "A-pets-2",
+   "setup": "human",
+   "tropa": 0.00028520822525024414,
+   "modernbert": 0.000562731409445405,
+   "desklib": 0.01266277302056551
+  },
+  {
+   "id": "A-pets-2",
+   "setup": "draft",
+   "tropa": 0.9795664548873901,
+   "modernbert": 0.9940463304519653,
+   "desklib": 0.8958536386489868
+  },
+  {
+   "id": "A-pets-3",
+   "setup": "human",
+   "tropa": 0.0003643035888671875,
+   "modernbert": 0.0011534319492056966,
+   "desklib": 0.16453596949577332
+  },
+  {
+   "id": "A-pets-3",
+   "setup": "draft",
+   "tropa": 0.0633588433265686,
+   "modernbert": 0.4769464433193207,
+   "desklib": 0.09788105636835098
+  },
+  {
+   "id": "A-pets-4",
+   "setup": "human",
+   "tropa": 0.007543206214904785,
+   "modernbert": 0.0016510086134076118,
+   "desklib": 0.17937149107456207
+  },
+  {
+   "id": "A-pets-4",
+   "setup": "draft",
+   "tropa": 0.0211603045463562,
+   "modernbert": 0.974699079990387,
+   "desklib": 0.07668759673833847
+  },
+  {
+   "id": "A-interpersonal-1",
+   "setup": "human",
+   "tropa": 0.0005646347999572754,
+   "modernbert": 0.009295751340687275,
+   "desklib": 0.005221807397902012
+  },
+  {
+   "id": "A-interpersonal-1",
+   "setup": "draft",
+   "tropa": 0.10047489404678345,
+   "modernbert": 0.0031844465993344784,
+   "desklib": 0.009729770943522453
+  },
+  {
+   "id": "A-interpersonal-2",
+   "setup": "human",
+   "tropa": 0.0022502541542053223,
+   "modernbert": 0.0005195881240069866,
+   "desklib": 0.04414983466267586
+  },
+  {
+   "id": "A-interpersonal-2",
+   "setup": "draft",
+   "tropa": 0.9993429780006409,
+   "modernbert": 0.09755502641201019,
+   "desklib": 0.13892203569412231
+  },
+  {
+   "id": "A-interpersonal-3",
+   "setup": "human",
+   "tropa": 0.000941932201385498,
+   "modernbert": 0.0002585175971034914,
+   "desklib": 0.0034595562610775232
+  },
+  {
+   "id": "A-interpersonal-3",
+   "setup": "draft",
+   "tropa": 0.9997068643569946,
+   "modernbert": 0.3439008295536041,
+   "desklib": 0.7331916093826294
+  },
+  {
+   "id": "A-interpersonal-4",
+   "setup": "human",
+   "tropa": 0.00226438045501709,
+   "modernbert": 0.0007439353503286839,
+   "desklib": 0.013483799993991852
+  },
+  {
+   "id": "A-interpersonal-4",
+   "setup": "draft",
+   "tropa": 0.9997478723526001,
+   "modernbert": 0.03042069636285305,
+   "desklib": 0.8653126955032349
+  },
+  {
+   "id": "B-post-1",
+   "setup": "draft",
+   "tropa": 0.6275893449783325,
+   "modernbert": 0.0026624060701578856,
+   "desklib": 0.8569522500038147
+  },
+  {
+   "id": "B-post-2",
+   "setup": "draft",
+   "tropa": 0.9946483969688416,
+   "modernbert": 0.0017879307270050049,
+   "desklib": 0.9996374845504761
+  },
+  {
+   "id": "B-post-3",
+   "setup": "draft",
+   "tropa": 0.9351940751075745,
+   "modernbert": 0.0014361058128997684,
+   "desklib": 0.994413435459137
+  },
+  {
+   "id": "B-post-4",
+   "setup": "draft",
+   "tropa": 0.035022616386413574,
+   "modernbert": 0.001524557126685977,
+   "desklib": 0.8012974858283997
+  },
+  {
+   "id": "B-cover_letter-1",
+   "setup": "draft",
+   "tropa": 0.9835541248321533,
+   "modernbert": 0.0006342515116557479,
+   "desklib": 0.9945740103721619
+  },
+  {
+   "id": "B-cover_letter-2",
+   "setup": "draft",
+   "tropa": 0.12238532304763794,
+   "modernbert": 0.0009640229982323945,
+   "desklib": 0.9970051646232605
+  },
+  {
+   "id": "B-cover_letter-3",
+   "setup": "draft",
+   "tropa": 0.9975634813308716,
+   "modernbert": 0.01797819323837757,
+   "desklib": 0.9997873902320862
+  },
+  {
+   "id": "B-cover_letter-4",
+   "setup": "draft",
+   "tropa": 0.9997949004173279,
+   "modernbert": 0.0006470247753895819,
+   "desklib": 0.9996815919876099
+  },
+  {
+   "id": "B-product-1",
+   "setup": "draft",
+   "tropa": 0.9998483657836914,
+   "modernbert": 0.9395425319671631,
+   "desklib": 0.9945869445800781
+  },
+  {
+   "id": "B-product-2",
+   "setup": "draft",
+   "tropa": 0.9997386336326599,
+   "modernbert": 0.00351734459400177,
+   "desklib": 0.9300800561904907
+  },
+  {
+   "id": "B-product-3",
+   "setup": "draft",
+   "tropa": 0.989181637763977,
+   "modernbert": 0.013129312545061111,
+   "desklib": 0.6645616888999939
+  },
+  {
+   "id": "B-product-4",
+   "setup": "draft",
+   "tropa": 0.012326300144195557,
+   "modernbert": 0.06305836886167526,
+   "desklib": 0.7007025480270386
+  },
+  {
+   "id": "B-essay-1",
+   "setup": "draft",
+   "tropa": 0.7418309450149536,
+   "modernbert": 0.07877332717180252,
+   "desklib": 0.7075958251953125
+  },
+  {
+   "id": "B-essay-2",
+   "setup": "draft",
+   "tropa": 0.9996838569641113,
+   "modernbert": 0.5938053131103516,
+   "desklib": 0.17488214373588562
+  },
+  {
+   "id": "B-essay-3",
+   "setup": "draft",
+   "tropa": 0.9970104098320007,
+   "modernbert": 0.002270509721711278,
+   "desklib": 0.9319964051246643
+  },
+  {
+   "id": "B-essay-4",
+   "setup": "draft",
+   "tropa": 0.4424833655357361,
+   "modernbert": 0.6389176249504089,
+   "desklib": 0.19648176431655884
+  },
+  {
+   "id": "B-email-1",
+   "setup": "draft",
+   "tropa": 0.9997676610946655,
+   "modernbert": 0.0012244946556165814,
+   "desklib": 0.9961655139923096
+  },
+  {
+   "id": "B-email-2",
+   "setup": "draft",
+   "tropa": 0.9999402165412903,
+   "modernbert": 0.000660055666230619,
+   "desklib": 0.9999607801437378
+  },
+  {
+   "id": "B-email-3",
+   "setup": "draft",
+   "tropa": 0.9998712539672852,
+   "modernbert": 0.0005740657215937972,
+   "desklib": 0.9995768666267395
+  },
+  {
+   "id": "B-email-4",
+   "setup": "draft",
+   "tropa": 0.9995977878570557,
+   "modernbert": 0.0012003342853859067,
+   "desklib": 0.9999544620513916
+  },
+  {
+   "id": "A-cooking-1",
+   "setup": "plain-1",
+   "tropa": 0.0006629824638366699,
+   "modernbert": 0.010465564206242561,
+   "desklib": 0.16075929999351501
+  },
+  {
+   "id": "A-cooking-3",
+   "setup": "plain-1",
+   "tropa": 0.06748771667480469,
+   "modernbert": 0.9968156218528748,
+   "desklib": 0.006573045626282692
+  },
+  {
+   "id": "A-diy-2",
+   "setup": "plain-1",
+   "tropa": 0.006619691848754883,
+   "modernbert": 0.992142915725708,
+   "desklib": 0.9101271033287048
+  },
+  {
+   "id": "A-diy-1",
+   "setup": "plain-1",
+   "tropa": 0.3955013155937195,
+   "modernbert": 0.6786535382270813,
+   "desklib": 0.945085883140564
+  },
+  {
+   "id": "A-cooking-2",
+   "setup": "plain-1",
+   "tropa": 0.907048761844635,
+   "modernbert": 0.5158942341804504,
+   "desklib": 0.8966217041015625
+  },
+  {
+   "id": "A-cooking-4",
+   "setup": "plain-1",
+   "tropa": 0.5552200675010681,
+   "modernbert": 0.99739009141922,
+   "desklib": 0.70017409324646
+  },
+  {
+   "id": "A-cooking-1",
+   "setup": "plain-2",
+   "tropa": 0.23801392316818237,
+   "modernbert": 0.9892199635505676,
+   "desklib": 0.056241724640131
+  },
+  {
+   "id": "A-diy-2",
+   "setup": "plain-2",
+   "tropa": 0.2031714916229248,
+   "modernbert": 0.9805572032928467,
+   "desklib": 0.4036494493484497
+  },
+  {
+   "id": "A-cooking-3",
+   "setup": "plain-2",
+   "tropa": 0.039427995681762695,
+   "modernbert": 0.9967516660690308,
+   "desklib": 0.042579859495162964
+  },
+  {
+   "id": "A-diy-1",
+   "setup": "plain-2",
+   "tropa": 0.4995253086090088,
+   "modernbert": 0.7467153072357178,
+   "desklib": 0.689405620098114
+  },
+  {
+   "id": "A-cooking-2",
+   "setup": "plain-2",
+   "tropa": 0.572006344795227,
+   "modernbert": 0.15369246900081635,
+   "desklib": 0.9606202840805054
+  },
+  {
+   "id": "A-cooking-4",
+   "setup": "plain-2",
+   "tropa": 0.07933002710342407,
+   "modernbert": 0.9966863989830017,
+   "desklib": 0.629410445690155
+  },
+  {
+   "id": "A-cooking-1",
+   "setup": "one-line",
+   "tropa": 0.03368872404098511,
+   "modernbert": 0.01833386905491352,
+   "desklib": 0.011048668995499611
+  },
+  {
+   "id": "A-cooking-3",
+   "setup": "one-line",
+   "tropa": 0.026134908199310303,
+   "modernbert": 0.9987000226974487,
+   "desklib": 0.03653019294142723
+  },
+  {
+   "id": "A-diy-1",
+   "setup": "one-line",
+   "tropa": 0.023489952087402344,
+   "modernbert": 0.6283155083656311,
+   "desklib": 0.5381473898887634
+  },
+  {
+   "id": "A-diy-2",
+   "setup": "one-line",
+   "tropa": 0.012740612030029297,
+   "modernbert": 0.8682416677474976,
+   "desklib": 0.9386451840400696
+  },
+  {
+   "id": "A-cooking-2",
+   "setup": "one-line",
+   "tropa": 0.9982898831367493,
+   "modernbert": 0.9932942986488342,
+   "desklib": 0.5687999129295349
+  },
+  {
+   "id": "A-cooking-4",
+   "setup": "one-line",
+   "tropa": 0.06303554773330688,
+   "modernbert": 0.9967516660690308,
+   "desklib": 0.47146663069725037
+  },
+  {
+   "id": "A-cooking-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.6029467582702637,
+   "modernbert": 0.11404148489236832,
+   "desklib": 0.01179623231291771
+  },
+  {
+   "id": "A-diy-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.009595274925231934,
+   "modernbert": 0.8600454330444336,
+   "desklib": 0.980872631072998
+  },
+  {
+   "id": "A-cooking-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.015172064304351807,
+   "modernbert": 0.9988465309143066,
+   "desklib": 0.04513148218393326
+  },
+  {
+   "id": "A-diy-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.0018007159233093262,
+   "modernbert": 0.2894909977912903,
+   "desklib": 0.512118399143219
+  },
+  {
+   "id": "A-cooking-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.15121376514434814,
+   "modernbert": 0.9809339642524719,
+   "desklib": 0.9100911617279053
+  },
+  {
+   "id": "A-cooking-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.10943478345870972,
+   "modernbert": 0.9918256998062134,
+   "desklib": 0.3458474278450012
+  },
+  {
+   "id": "A-cooking-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.022555112838745117,
+   "modernbert": 0.008337685838341713,
+   "desklib": 0.019787883386015892
+  },
+  {
+   "id": "A-diy-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.004527151584625244,
+   "modernbert": 0.8942498564720154,
+   "desklib": 0.6236281991004944
+  },
+  {
+   "id": "A-cooking-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.038559556007385254,
+   "modernbert": 0.9988465309143066,
+   "desklib": 0.015348145738244057
+  },
+  {
+   "id": "A-diy-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.186354398727417,
+   "modernbert": 0.9931601285934448,
+   "desklib": 0.1516723483800888
+  },
+  {
+   "id": "A-cooking-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.7703135013580322,
+   "modernbert": 0.7445868253707886,
+   "desklib": 0.9145793914794922
+  },
+  {
+   "id": "A-cooking-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.09869545698165894,
+   "modernbert": 0.9972295165061951,
+   "desklib": 0.30605462193489075
+  },
+  {
+   "id": "A-cooking-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.830351710319519,
+   "modernbert": 0.005499428138136864,
+   "desklib": 0.024149306118488312
+  },
+  {
+   "id": "A-cooking-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.05918419361114502,
+   "modernbert": 0.9962665438652039,
+   "desklib": 0.02520645037293434
+  },
+  {
+   "id": "A-diy-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.003834843635559082,
+   "modernbert": 0.9307842254638672,
+   "desklib": 0.45780858397483826
+  },
+  {
+   "id": "A-diy-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.0074773430824279785,
+   "modernbert": 0.9513349533081055,
+   "desklib": 0.6801936030387878
+  },
+  {
+   "id": "A-cooking-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.2967110872268677,
+   "modernbert": 0.9982473850250244,
+   "desklib": 0.17469723522663116
+  },
+  {
+   "id": "A-cooking-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.12248069047927856,
+   "modernbert": 0.9833779335021973,
+   "desklib": 0.8523073196411133
+  },
+  {
+   "id": "A-cooking-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.052472829818725586,
+   "modernbert": 0.006194481160491705,
+   "desklib": 0.008772360160946846
+  },
+  {
+   "id": "A-diy-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.11470299959182739,
+   "modernbert": 0.9383992552757263,
+   "desklib": 0.6964300870895386
+  },
+  {
+   "id": "A-cooking-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.017609059810638428,
+   "modernbert": 0.9977741837501526,
+   "desklib": 0.020237594842910767
+  },
+  {
+   "id": "A-diy-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.12616443634033203,
+   "modernbert": 0.9923728108406067,
+   "desklib": 0.4437806010246277
+  },
+  {
+   "id": "A-cooking-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.6844742298126221,
+   "modernbert": 0.997818112373352,
+   "desklib": 0.16535155475139618
+  },
+  {
+   "id": "A-cooking-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9942117929458618,
+   "modernbert": 0.212174192070961,
+   "desklib": 0.8311192393302917
+  },
+  {
+   "id": "A-cooking-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.30122673511505127,
+   "modernbert": 0.03724651038646698,
+   "desklib": 0.014571488834917545
+  },
+  {
+   "id": "A-diy-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.0059806108474731445,
+   "modernbert": 0.9857953786849976,
+   "desklib": 0.8605311512947083
+  },
+  {
+   "id": "A-cooking-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.17979329824447632,
+   "modernbert": 0.9987996816635132,
+   "desklib": 0.03791528567671776
+  },
+  {
+   "id": "A-diy-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.14418751001358032,
+   "modernbert": 0.9925960898399353,
+   "desklib": 0.4304151237010956
+  },
+  {
+   "id": "A-cooking-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.743813157081604,
+   "modernbert": 0.9987000226974487,
+   "desklib": 0.33299607038497925
+  },
+  {
+   "id": "A-cooking-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9760782122612,
+   "modernbert": 0.9968782663345337,
+   "desklib": 0.460796982049942
+  },
+  {
+   "id": "A-cooking-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.4956609010696411,
+   "modernbert": 0.004833750892430544,
+   "desklib": 0.03579544648528099
+  },
+  {
+   "id": "A-diy-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.008038341999053955,
+   "modernbert": 0.991239607334137,
+   "desklib": 0.3551296293735504
+  },
+  {
+   "id": "A-cooking-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.7755466103553772,
+   "modernbert": 0.9988465309143066,
+   "desklib": 0.03439809009432793
+  },
+  {
+   "id": "A-diy-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.19967472553253174,
+   "modernbert": 0.9939870834350586,
+   "desklib": 0.18915937840938568
+  },
+  {
+   "id": "A-cooking-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9840992093086243,
+   "modernbert": 0.9875015020370483,
+   "desklib": 0.23166735470294952
+  },
+  {
+   "id": "A-cooking-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.27788299322128296,
+   "modernbert": 0.9982473850250244,
+   "desklib": 0.14781920611858368
+  },
+  {
+   "id": "A-diy-3",
+   "setup": "plain-1",
+   "tropa": 0.9993106722831726,
+   "modernbert": 0.9986200332641602,
+   "desklib": 0.37689149379730225
+  },
+  {
+   "id": "A-fitness-2",
+   "setup": "plain-1",
+   "tropa": 0.7402650117874146,
+   "modernbert": 0.9754266738891602,
+   "desklib": 0.7996050119400024
+  },
+  {
+   "id": "A-fitness-1",
+   "setup": "plain-1",
+   "tropa": 0.9948069453239441,
+   "modernbert": 0.0058948504738509655,
+   "desklib": 0.06104673817753792
+  },
+  {
+   "id": "A-fitness-3",
+   "setup": "plain-1",
+   "tropa": 0.013577520847320557,
+   "modernbert": 0.9304621815681458,
+   "desklib": 0.04413266107439995
+  },
+  {
+   "id": "A-fitness-4",
+   "setup": "plain-1",
+   "tropa": 0.2253536581993103,
+   "modernbert": 0.45770248770713806,
+   "desklib": 0.7623189687728882
+  },
+  {
+   "id": "A-gardening-1",
+   "setup": "plain-1",
+   "tropa": 0.36904704570770264,
+   "modernbert": 0.27431583404541016,
+   "desklib": 0.6386041641235352
+  },
+  {
+   "id": "A-diy-4",
+   "setup": "plain-1",
+   "tropa": 0.004315972328186035,
+   "modernbert": 0.9953081011772156,
+   "desklib": 0.7436195015907288
+  },
+  {
+   "id": "A-interpersonal-1",
+   "setup": "plain-1",
+   "tropa": 0.011372745037078857,
+   "modernbert": 0.0008725716033950448,
+   "desklib": 0.03404463455080986
+  },
+  {
+   "id": "A-interpersonal-2",
+   "setup": "plain-1",
+   "tropa": 0.9024243354797363,
+   "modernbert": 0.0013800043379887938,
+   "desklib": 0.10108936578035355
+  },
+  {
+   "id": "A-gardening-3",
+   "setup": "plain-1",
+   "tropa": 0.6471322178840637,
+   "modernbert": 0.9661703705787659,
+   "desklib": 0.08507278561592102
+  },
+  {
+   "id": "A-gardening-4",
+   "setup": "plain-1",
+   "tropa": 0.8001881837844849,
+   "modernbert": 0.9984134435653687,
+   "desklib": 0.04528913274407387
+  },
+  {
+   "id": "A-interpersonal-3",
+   "setup": "plain-1",
+   "tropa": 0.9603126049041748,
+   "modernbert": 0.011437452398240566,
+   "desklib": 0.12508593499660492
+  },
+  {
+   "id": "A-gardening-2",
+   "setup": "plain-1",
+   "tropa": 0.23001933097839355,
+   "modernbert": 0.5864154696464539,
+   "desklib": 0.957613468170166
+  },
+  {
+   "id": "A-interpersonal-4",
+   "setup": "plain-1",
+   "tropa": 0.2128840684890747,
+   "modernbert": 0.004738712217658758,
+   "desklib": 0.40502017736434937
+  },
+  {
+   "id": "A-money-1",
+   "setup": "plain-1",
+   "tropa": 0.7612819671630859,
+   "modernbert": 0.23985084891319275,
+   "desklib": 0.427482932806015
+  },
+  {
+   "id": "A-money-3",
+   "setup": "plain-1",
+   "tropa": 0.9908159971237183,
+   "modernbert": 0.9075892567634583,
+   "desklib": 0.9145385026931763
+  },
+  {
+   "id": "A-parenting-1",
+   "setup": "plain-1",
+   "tropa": 0.03910970687866211,
+   "modernbert": 0.05634459853172302,
+   "desklib": 0.7761631011962891
+  },
+  {
+   "id": "A-money-2",
+   "setup": "plain-1",
+   "tropa": 0.04127156734466553,
+   "modernbert": 0.22965912520885468,
+   "desklib": 0.7275071740150452
+  },
+  {
+   "id": "A-money-4",
+   "setup": "plain-1",
+   "tropa": 0.08659493923187256,
+   "modernbert": 0.9855132699012756,
+   "desklib": 0.8395310044288635
+  },
+  {
+   "id": "A-parenting-3",
+   "setup": "plain-1",
+   "tropa": 0.00716710090637207,
+   "modernbert": 0.0009640229982323945,
+   "desklib": 0.326712965965271
+  },
+  {
+   "id": "A-pets-3",
+   "setup": "plain-1",
+   "tropa": 0.2003820538520813,
+   "modernbert": 0.024573275819420815,
+   "desklib": 0.6257936954498291
+  },
+  {
+   "id": "A-parenting-2",
+   "setup": "plain-1",
+   "tropa": 0.9337454438209534,
+   "modernbert": 0.9847835898399353,
+   "desklib": 0.31268858909606934
+  },
+  {
+   "id": "A-pets-2",
+   "setup": "plain-1",
+   "tropa": 0.8569760322570801,
+   "modernbert": 0.9906119704246521,
+   "desklib": 0.5210279822349548
+  },
+  {
+   "id": "A-pets-1",
+   "setup": "plain-1",
+   "tropa": 0.049726247787475586,
+   "modernbert": 0.2521072328090668,
+   "desklib": 0.9675968289375305
+  },
+  {
+   "id": "A-parenting-4",
+   "setup": "plain-1",
+   "tropa": 0.12586569786071777,
+   "modernbert": 0.5404397249221802,
+   "desklib": 0.17850756645202637
+  },
+  {
+   "id": "A-pets-4",
+   "setup": "plain-1",
+   "tropa": 0.020329713821411133,
+   "modernbert": 0.35788801312446594,
+   "desklib": 0.08813636004924774
+  },
+  {
+   "id": "A-travel-2",
+   "setup": "plain-1",
+   "tropa": 0.7730032801628113,
+   "modernbert": 0.9883347749710083,
+   "desklib": 0.054869189858436584
+  },
+  {
+   "id": "A-travel-1",
+   "setup": "plain-1",
+   "tropa": 0.9743518829345703,
+   "modernbert": 0.9756646752357483,
+   "desklib": 0.27474814653396606
+  },
+  {
+   "id": "A-travel-4",
+   "setup": "plain-1",
+   "tropa": 0.10963040590286255,
+   "modernbert": 0.009113787673413754,
+   "desklib": 0.6598538756370544
+  },
+  {
+   "id": "A-travel-3",
+   "setup": "plain-1",
+   "tropa": 0.3049349784851074,
+   "modernbert": 0.5389682650566101,
+   "desklib": 0.07838302850723267
+  },
+  {
+   "id": "A-workplace-1",
+   "setup": "plain-1",
+   "tropa": 0.9795418381690979,
+   "modernbert": 0.00351734459400177,
+   "desklib": 0.2429841011762619
+  },
+  {
+   "id": "A-workplace-2",
+   "setup": "plain-1",
+   "tropa": 0.017851829528808594,
+   "modernbert": 0.09199326485395432,
+   "desklib": 0.018406037241220474
+  },
+  {
+   "id": "A-workplace-3",
+   "setup": "plain-1",
+   "tropa": 0.9985535144805908,
+   "modernbert": 0.1306212842464447,
+   "desklib": 0.43066999316215515
+  },
+  {
+   "id": "B-cover_letter-1",
+   "setup": "plain-1",
+   "tropa": 0.9967616200447083,
+   "modernbert": 0.335231751203537,
+   "desklib": 0.9756205677986145
+  },
+  {
+   "id": "A-workplace-4",
+   "setup": "plain-1",
+   "tropa": 0.1818997859954834,
+   "modernbert": 0.0014944844879209995,
+   "desklib": 0.5862957239151001
+  },
+  {
+   "id": "B-cover_letter-2",
+   "setup": "plain-1",
+   "tropa": 0.4278274178504944,
+   "modernbert": 0.9006742835044861,
+   "desklib": 0.9959016442298889
+  },
+  {
+   "id": "B-cover_letter-3",
+   "setup": "plain-1",
+   "tropa": 0.4902034401893616,
+   "modernbert": 0.9941051006317139,
+   "desklib": 0.9973188042640686
+  },
+  {
+   "id": "B-cover_letter-4",
+   "setup": "plain-1",
+   "tropa": 0.9998769760131836,
+   "modernbert": 0.0025081068743020296,
+   "desklib": 0.9983166456222534
+  },
+  {
+   "id": "B-email-3",
+   "setup": "plain-1",
+   "tropa": 0.9995567202568054,
+   "modernbert": 0.0005856278585270047,
+   "desklib": 0.9850864410400391
+  },
+  {
+   "id": "B-email-2",
+   "setup": "plain-1",
+   "tropa": 0.9999509453773499,
+   "modernbert": 0.0005195881240069866,
+   "desklib": 0.9990494847297668
+  },
+  {
+   "id": "B-email-1",
+   "setup": "plain-1",
+   "tropa": 0.9999094605445862,
+   "modernbert": 0.0014944844879209995,
+   "desklib": 0.9864256381988525
+  },
+  {
+   "id": "B-email-4",
+   "setup": "plain-1",
+   "tropa": 0.9988269805908203,
+   "modernbert": 0.0010234280489385128,
+   "desklib": 0.9995928406715393
+  },
+  {
+   "id": "B-essay-1",
+   "setup": "plain-1",
+   "tropa": 0.005084514617919922,
+   "modernbert": 0.3242086172103882,
+   "desklib": 0.78529953956604
+  },
+  {
+   "id": "B-essay-2",
+   "setup": "plain-1",
+   "tropa": 0.9962956309318542,
+   "modernbert": 0.009204324334859848,
+   "desklib": 0.11407638341188431
+  },
+  {
+   "id": "B-post-1",
+   "setup": "plain-1",
+   "tropa": 0.1446782946586609,
+   "modernbert": 0.0017879307270050049,
+   "desklib": 0.26397350430488586
+  },
+  {
+   "id": "B-essay-3",
+   "setup": "plain-1",
+   "tropa": 0.334020733833313,
+   "modernbert": 0.001176649471744895,
+   "desklib": 0.9679462909698486
+  },
+  {
+   "id": "B-post-2",
+   "setup": "plain-1",
+   "tropa": 0.9933760762214661,
+   "modernbert": 0.0010650489712134004,
+   "desklib": 0.9830321073532104
+  },
+  {
+   "id": "B-essay-4",
+   "setup": "plain-1",
+   "tropa": 0.21946966648101807,
+   "modernbert": 0.01833386905491352,
+   "desklib": 0.3192039430141449
+  },
+  {
+   "id": "B-post-4",
+   "setup": "plain-1",
+   "tropa": 0.006329655647277832,
+   "modernbert": 0.0009834320517256856,
+   "desklib": 0.6193665862083435
+  },
+  {
+   "id": "B-post-3",
+   "setup": "plain-1",
+   "tropa": 0.08892601728439331,
+   "modernbert": 0.0017879316583275795,
+   "desklib": 0.8581794500350952
+  },
+  {
+   "id": "B-product-2",
+   "setup": "plain-1",
+   "tropa": 0.9995913505554199,
+   "modernbert": 0.0025585212279111147,
+   "desklib": 0.6235198378562927
+  },
+  {
+   "id": "B-product-1",
+   "setup": "plain-1",
+   "tropa": 0.9797678589820862,
+   "modernbert": 0.7823556065559387,
+   "desklib": 0.9934054613113403
+  },
+  {
+   "id": "B-product-3",
+   "setup": "plain-1",
+   "tropa": 0.15155577659606934,
+   "modernbert": 0.0043768081814050674,
+   "desklib": 0.7753745317459106
+  },
+  {
+   "id": "B-product-4",
+   "setup": "plain-1",
+   "tropa": 0.0014303922653198242,
+   "modernbert": 0.9152368307113647,
+   "desklib": 0.9889361262321472
+  },
+  {
+   "id": "A-diy-3",
+   "setup": "plain-2",
+   "tropa": 0.9982490539550781,
+   "modernbert": 0.9933604598045349,
+   "desklib": 0.5641909837722778
+  },
+  {
+   "id": "A-fitness-3",
+   "setup": "plain-2",
+   "tropa": 0.163283109664917,
+   "modernbert": 0.7832037806510925,
+   "desklib": 0.23596392571926117
+  },
+  {
+   "id": "A-fitness-1",
+   "setup": "plain-2",
+   "tropa": 0.9843055605888367,
+   "modernbert": 0.10958366841077805,
+   "desklib": 0.11799956858158112
+  },
+  {
+   "id": "A-fitness-2",
+   "setup": "plain-2",
+   "tropa": 0.12151861190795898,
+   "modernbert": 0.6852797269821167,
+   "desklib": 0.03539116680622101
+  },
+  {
+   "id": "A-fitness-4",
+   "setup": "plain-2",
+   "tropa": 0.3273218870162964,
+   "modernbert": 0.9116885662078857,
+   "desklib": 0.6320354342460632
+  },
+  {
+   "id": "A-diy-4",
+   "setup": "plain-2",
+   "tropa": 0.34591782093048096,
+   "modernbert": 0.9966198205947876,
+   "desklib": 0.7949820160865784
+  },
+  {
+   "id": "A-gardening-1",
+   "setup": "plain-2",
+   "tropa": 0.4732953906059265,
+   "modernbert": 0.16816549003124237,
+   "desklib": 0.6573897004127502
+  },
+  {
+   "id": "A-gardening-3",
+   "setup": "plain-2",
+   "tropa": 0.9908137917518616,
+   "modernbert": 0.24144598841667175,
+   "desklib": 0.07650358974933624
+  },
+  {
+   "id": "A-gardening-2",
+   "setup": "plain-2",
+   "tropa": 0.8862332105636597,
+   "modernbert": 0.01006027776747942,
+   "desklib": 0.9614590406417847
+  },
+  {
+   "id": "A-interpersonal-2",
+   "setup": "plain-2",
+   "tropa": 0.9709068536758423,
+   "modernbert": 0.0015552330296486616,
+   "desklib": 0.05668910592794418
+  },
+  {
+   "id": "A-gardening-4",
+   "setup": "plain-2",
+   "tropa": 0.9395083785057068,
+   "modernbert": 0.9987000226974487,
+   "desklib": 0.09145697951316833
+  },
+  {
+   "id": "A-interpersonal-3",
+   "setup": "plain-2",
+   "tropa": 0.9621187448501587,
+   "modernbert": 0.008588817901909351,
+   "desklib": 0.08317143470048904
+  },
+  {
+   "id": "A-interpersonal-1",
+   "setup": "plain-2",
+   "tropa": 0.01848512887954712,
+   "modernbert": 0.0008725716033950448,
+   "desklib": 0.012103229761123657
+  },
+  {
+   "id": "A-interpersonal-4",
+   "setup": "plain-2",
+   "tropa": 0.9988493919372559,
+   "modernbert": 0.0036600169260054827,
+   "desklib": 0.44252198934555054
+  },
+  {
+   "id": "A-money-1",
+   "setup": "plain-2",
+   "tropa": 0.7341307401657104,
+   "modernbert": 0.1975535899400711,
+   "desklib": 0.3217483460903168
+  },
+  {
+   "id": "A-parenting-1",
+   "setup": "plain-2",
+   "tropa": 0.028247356414794922,
+   "modernbert": 0.023634709417819977,
+   "desklib": 0.5908642411231995
+  },
+  {
+   "id": "A-money-2",
+   "setup": "plain-2",
+   "tropa": 0.20597022771835327,
+   "modernbert": 0.19091835618019104,
+   "desklib": 0.9364709258079529
+  },
+  {
+   "id": "A-money-3",
+   "setup": "plain-2",
+   "tropa": 0.8745332956314087,
+   "modernbert": 0.8743926882743835,
+   "desklib": 0.2723614275455475
+  },
+  {
+   "id": "A-money-4",
+   "setup": "plain-2",
+   "tropa": 0.9888508915901184,
+   "modernbert": 0.9938666224479675,
+   "desklib": 0.9281833171844482
+  },
+  {
+   "id": "A-parenting-3",
+   "setup": "plain-2",
+   "tropa": 0.24933338165283203,
+   "modernbert": 0.0008725716033950448,
+   "desklib": 0.3634222149848938
+  },
+  {
+   "id": "A-parenting-2",
+   "setup": "plain-2",
+   "tropa": 0.9659447073936462,
+   "modernbert": 0.9680730700492859,
+   "desklib": 0.2977536916732788
+  },
+  {
+   "id": "A-pets-1",
+   "setup": "plain-2",
+   "tropa": 0.5679223537445068,
+   "modernbert": 0.05151227489113808,
+   "desklib": 0.7613141536712646
+  },
+  {
+   "id": "A-parenting-4",
+   "setup": "plain-2",
+   "tropa": 0.030219733715057373,
+   "modernbert": 0.10022178292274475,
+   "desklib": 0.6175058484077454
+  },
+  {
+   "id": "A-pets-3",
+   "setup": "plain-2",
+   "tropa": 0.8503708839416504,
+   "modernbert": 0.027081390842795372,
+   "desklib": 0.30715441703796387
+  },
+  {
+   "id": "A-pets-2",
+   "setup": "plain-2",
+   "tropa": 0.400520920753479,
+   "modernbert": 0.9878656268119812,
+   "desklib": 0.2685336172580719
+  },
+  {
+   "id": "A-pets-4",
+   "setup": "plain-2",
+   "tropa": 0.40697145462036133,
+   "modernbert": 0.014065584167838097,
+   "desklib": 0.5091540813446045
+  },
+  {
+   "id": "A-travel-1",
+   "setup": "plain-2",
+   "tropa": 0.5433679819107056,
+   "modernbert": 0.730099081993103,
+   "desklib": 0.9013696908950806
+  },
+  {
+   "id": "A-travel-2",
+   "setup": "plain-2",
+   "tropa": 0.9945125579833984,
+   "modernbert": 0.9930919408798218,
+   "desklib": 0.04469737038016319
+  },
+  {
+   "id": "A-travel-4",
+   "setup": "plain-2",
+   "tropa": 0.15086179971694946,
+   "modernbert": 0.1191791221499443,
+   "desklib": 0.8895458579063416
+  },
+  {
+   "id": "A-workplace-1",
+   "setup": "plain-2",
+   "tropa": 0.9961364269256592,
+   "modernbert": 0.007552024908363819,
+   "desklib": 0.5906896591186523
+  },
+  {
+   "id": "A-travel-3",
+   "setup": "plain-2",
+   "tropa": 0.025402069091796875,
+   "modernbert": 0.8965852856636047,
+   "desklib": 0.013213965110480785
+  },
+  {
+   "id": "A-workplace-3",
+   "setup": "plain-2",
+   "tropa": 0.17151057720184326,
+   "modernbert": 0.008255601860582829,
+   "desklib": 0.33467522263526917
+  },
+  {
+   "id": "A-workplace-2",
+   "setup": "plain-2",
+   "tropa": 0.053904175758361816,
+   "modernbert": 0.177432581782341,
+   "desklib": 0.35354673862457275
+  },
+  {
+   "id": "B-cover_letter-2",
+   "setup": "plain-2",
+   "tropa": 0.5109679102897644,
+   "modernbert": 0.023178638890385628,
+   "desklib": 0.9960464835166931
+  },
+  {
+   "id": "A-workplace-4",
+   "setup": "plain-2",
+   "tropa": 0.14532333612442017,
+   "modernbert": 0.0009263464598916471,
+   "desklib": 0.5946955680847168
+  },
+  {
+   "id": "B-cover_letter-1",
+   "setup": "plain-2",
+   "tropa": 0.9574596285820007,
+   "modernbert": 0.006907990667968988,
+   "desklib": 0.9887711405754089
+  },
+  {
+   "id": "B-cover_letter-3",
+   "setup": "plain-2",
+   "tropa": 0.6909511089324951,
+   "modernbert": 0.38465970754623413,
+   "desklib": 0.991133987903595
+  },
+  {
+   "id": "B-cover_letter-4",
+   "setup": "plain-2",
+   "tropa": 0.9998515248298645,
+   "modernbert": 0.005722037050873041,
+   "desklib": 0.9984884262084961
+  },
+  {
+   "id": "B-email-1",
+   "setup": "plain-2",
+   "tropa": 0.9998905062675476,
+   "modernbert": 0.0016842257464304566,
+   "desklib": 0.9843096733093262
+  },
+  {
+   "id": "B-email-3",
+   "setup": "plain-2",
+   "tropa": 0.9995068311691284,
+   "modernbert": 0.000551620963960886,
+   "desklib": 0.991044282913208
+  },
+  {
+   "id": "B-email-2",
+   "setup": "plain-2",
+   "tropa": 0.9999675154685974,
+   "modernbert": 0.0005300536286085844,
+   "desklib": 0.9996727705001831
+  },
+  {
+   "id": "B-email-4",
+   "setup": "plain-2",
+   "tropa": 0.9970400333404541,
+   "modernbert": 0.0011534319492056966,
+   "desklib": 0.9990379810333252
+  },
+  {
+   "id": "B-essay-1",
+   "setup": "plain-2",
+   "tropa": 0.006215572357177734,
+   "modernbert": 0.013522795401513577,
+   "desklib": 0.259137362241745
+  },
+  {
+   "id": "B-essay-2",
+   "setup": "plain-2",
+   "tropa": 0.9838918447494507,
+   "modernbert": 0.005609632935374975,
+   "desklib": 0.21929194033145905
+  },
+  {
+   "id": "B-essay-3",
+   "setup": "plain-2",
+   "tropa": 0.1611725091934204,
+   "modernbert": 0.001176649471744895,
+   "desklib": 0.9642123579978943
+  },
+  {
+   "id": "B-essay-4",
+   "setup": "plain-2",
+   "tropa": 0.049325644969940186,
+   "modernbert": 0.05823012813925743,
+   "desklib": 0.4851710796356201
+  },
+  {
+   "id": "B-post-2",
+   "setup": "plain-2",
+   "tropa": 0.9212565422058105,
+   "modernbert": 0.001176649471744895,
+   "desklib": 0.9982655644416809
+  },
+  {
+   "id": "B-post-1",
+   "setup": "plain-2",
+   "tropa": 0.09879308938980103,
+   "modernbert": 0.0016510086134076118,
+   "desklib": 0.5057149529457092
+  },
+  {
+   "id": "B-post-3",
+   "setup": "plain-2",
+   "tropa": 0.6627743244171143,
+   "modernbert": 0.0017181083094328642,
+   "desklib": 0.9224234223365784
+  },
+  {
+   "id": "B-post-4",
+   "setup": "plain-2",
+   "tropa": 0.019533932209014893,
+   "modernbert": 0.0009263464598916471,
+   "desklib": 0.5317156910896301
+  },
+  {
+   "id": "B-product-1",
+   "setup": "plain-2",
+   "tropa": 0.925521731376648,
+   "modernbert": 0.9144597053527832,
+   "desklib": 0.9728702902793884
+  },
+  {
+   "id": "B-product-2",
+   "setup": "plain-2",
+   "tropa": 0.9978256225585938,
+   "modernbert": 0.0015865254681557417,
+   "desklib": 0.15438762307167053
+  },
+  {
+   "id": "B-product-3",
+   "setup": "plain-2",
+   "tropa": 0.3082975149154663,
+   "modernbert": 0.005722037050873041,
+   "desklib": 0.6594336032867432
+  },
+  {
+   "id": "B-product-4",
+   "setup": "plain-2",
+   "tropa": 0.0008737444877624512,
+   "modernbert": 0.014629843644797802,
+   "desklib": 0.9448408484458923
+  },
+  {
+   "id": "A-diy-3",
+   "setup": "one-line",
+   "tropa": 0.985346794128418,
+   "modernbert": 0.997818112373352,
+   "desklib": 0.3457561731338501
+  },
+  {
+   "id": "A-fitness-3",
+   "setup": "one-line",
+   "tropa": 0.005292296409606934,
+   "modernbert": 0.4110160768032074,
+   "desklib": 0.11429674923419952
+  },
+  {
+   "id": "A-fitness-4",
+   "setup": "one-line",
+   "tropa": 0.09828537702560425,
+   "modernbert": 0.9801731705665588,
+   "desklib": 0.45322492718696594
+  },
+  {
+   "id": "A-gardening-1",
+   "setup": "one-line",
+   "tropa": 0.9955014586448669,
+   "modernbert": 0.6396006345748901,
+   "desklib": 0.3160194754600525
+  },
+  {
+   "id": "A-fitness-1",
+   "setup": "one-line",
+   "tropa": 0.9957789182662964,
+   "modernbert": 0.011665265075862408,
+   "desklib": 0.34506845474243164
+  },
+  {
+   "id": "A-fitness-2",
+   "setup": "one-line",
+   "tropa": 0.2689667344093323,
+   "modernbert": 0.9898399114608765,
+   "desklib": 0.10599938035011292
+  },
+  {
+   "id": "A-diy-4",
+   "setup": "one-line",
+   "tropa": 0.047463178634643555,
+   "modernbert": 0.9439200162887573,
+   "desklib": 0.9458805918693542
+  },
+  {
+   "id": "A-gardening-2",
+   "setup": "one-line",
+   "tropa": 0.2087201476097107,
+   "modernbert": 0.0361880362033844,
+   "desklib": 0.6130222082138062
+  },
+  {
+   "id": "A-interpersonal-2",
+   "setup": "one-line",
+   "tropa": 0.8493589758872986,
+   "modernbert": 0.0013260917039588094,
+   "desklib": 0.14490561187267303
+  },
+  {
+   "id": "A-interpersonal-1",
+   "setup": "one-line",
+   "tropa": 0.006673216819763184,
+   "modernbert": 0.000686909188516438,
+   "desklib": 0.017443424090743065
+  },
+  {
+   "id": "A-gardening-3",
+   "setup": "one-line",
+   "tropa": 0.6746925711631775,
+   "modernbert": 0.5511047840118408,
+   "desklib": 0.020460883155465126
+  },
+  {
+   "id": "A-interpersonal-3",
+   "setup": "one-line",
+   "tropa": 0.9887710809707642,
+   "modernbert": 0.051512278616428375,
+   "desklib": 0.342910498380661
+  },
+  {
+   "id": "A-gardening-4",
+   "setup": "one-line",
+   "tropa": 0.1663130521774292,
+   "modernbert": 0.9954458475112915,
+   "desklib": 0.07845533639192581
+  },
+  {
+   "id": "A-interpersonal-4",
+   "setup": "one-line",
+   "tropa": 0.6323364973068237,
+   "modernbert": 0.010569380596280098,
+   "desklib": 0.7991949915885925
+  },
+  {
+   "id": "A-money-2",
+   "setup": "one-line",
+   "tropa": 0.3339311480522156,
+   "modernbert": 0.9529262781143188,
+   "desklib": 0.5657878518104553
+  },
+  {
+   "id": "A-parenting-1",
+   "setup": "one-line",
+   "tropa": 0.05362778902053833,
+   "modernbert": 0.08171824365854263,
+   "desklib": 0.5160137414932251
+  },
+  {
+   "id": "A-money-1",
+   "setup": "one-line",
+   "tropa": 0.03260958194732666,
+   "modernbert": 0.006445041857659817,
+   "desklib": 0.09559832513332367
+  },
+  {
+   "id": "A-money-3",
+   "setup": "one-line",
+   "tropa": 0.019394099712371826,
+   "modernbert": 0.9669760465621948,
+   "desklib": 0.19569408893585205
+  },
+  {
+   "id": "A-money-4",
+   "setup": "one-line",
+   "tropa": 0.9260891675949097,
+   "modernbert": 0.9949203133583069,
+   "desklib": 0.8766850233078003
+  },
+  {
+   "id": "A-parenting-3",
+   "setup": "one-line",
+   "tropa": 0.06647199392318726,
+   "modernbert": 0.002316159661859274,
+   "desklib": 0.2546344995498657
+  },
+  {
+   "id": "A-pets-3",
+   "setup": "one-line",
+   "tropa": 0.89854896068573,
+   "modernbert": 0.03653760254383087,
+   "desklib": 0.42078086733818054
+  },
+  {
+   "id": "A-pets-1",
+   "setup": "one-line",
+   "tropa": 0.09290164709091187,
+   "modernbert": 0.7810789346694946,
+   "desklib": 0.9476152062416077
+  },
+  {
+   "id": "A-pets-2",
+   "setup": "one-line",
+   "tropa": 0.9782209992408752,
+   "modernbert": 0.9976838827133179,
+   "desklib": 0.09730469435453415
+  },
+  {
+   "id": "A-parenting-4",
+   "setup": "one-line",
+   "tropa": 0.042942821979522705,
+   "modernbert": 0.005665557458996773,
+   "desklib": 0.5836353302001953
+  },
+  {
+   "id": "A-parenting-2",
+   "setup": "one-line",
+   "tropa": 0.46872109174728394,
+   "modernbert": 0.9971737861633301,
+   "desklib": 0.2535369396209717
+  },
+  {
+   "id": "A-pets-4",
+   "setup": "one-line",
+   "tropa": 0.01538759469985962,
+   "modernbert": 0.006907990667968988,
+   "desklib": 0.24154330790042877
+  },
+  {
+   "id": "A-travel-1",
+   "setup": "one-line",
+   "tropa": 0.9939868450164795,
+   "modernbert": 0.9499304890632629,
+   "desklib": 0.24378855526447296
+  },
+  {
+   "id": "A-travel-3",
+   "setup": "one-line",
+   "tropa": 0.7234234809875488,
+   "modernbert": 0.9024450182914734,
+   "desklib": 0.17148369550704956
+  },
+  {
+   "id": "A-travel-2",
+   "setup": "one-line",
+   "tropa": 0.9751534461975098,
+   "modernbert": 0.9939271807670593,
+   "desklib": 0.05428510531783104
+  },
+  {
+   "id": "A-travel-4",
+   "setup": "one-line",
+   "tropa": 0.22974824905395508,
+   "modernbert": 0.03254939243197441,
+   "desklib": 0.77056884765625
+  },
+  {
+   "id": "A-workplace-1",
+   "setup": "one-line",
+   "tropa": 0.996749997138977,
+   "modernbert": 0.006705676205456257,
+   "desklib": 0.29368650913238525
+  },
+  {
+   "id": "B-cover_letter-1",
+   "setup": "one-line",
+   "tropa": 0.4307321310043335,
+   "modernbert": 0.18520629405975342,
+   "desklib": 0.9249423146247864
+  },
+  {
+   "id": "B-cover_letter-2",
+   "setup": "one-line",
+   "tropa": 0.3924468159675598,
+   "modernbert": 0.25399285554885864,
+   "desklib": 0.9976850748062134
+  },
+  {
+   "id": "A-workplace-2",
+   "setup": "one-line",
+   "tropa": 0.04822194576263428,
+   "modernbert": 0.023178638890385628,
+   "desklib": 0.04317794740200043
+  },
+  {
+   "id": "A-workplace-4",
+   "setup": "one-line",
+   "tropa": 0.09500342607498169,
+   "modernbert": 0.0394534170627594,
+   "desklib": 0.7195782661437988
+  },
+  {
+   "id": "A-workplace-3",
+   "setup": "one-line",
+   "tropa": 0.9782598614692688,
+   "modernbert": 0.0042063104920089245,
+   "desklib": 0.22449429333209991
+  },
+  {
+   "id": "B-cover_letter-3",
+   "setup": "one-line",
+   "tropa": 0.9565269351005554,
+   "modernbert": 0.9890050292015076,
+   "desklib": 0.9989891648292542
+  },
+  {
+   "id": "B-cover_letter-4",
+   "setup": "one-line",
+   "tropa": 0.9997776746749878,
+   "modernbert": 0.00351734459400177,
+   "desklib": 0.9991543292999268
+  },
+  {
+   "id": "B-email-1",
+   "setup": "one-line",
+   "tropa": 0.999809205532074,
+   "modernbert": 0.0014944844879209995,
+   "desklib": 0.9938648343086243
+  },
+  {
+   "id": "B-email-3",
+   "setup": "one-line",
+   "tropa": 0.9975261092185974,
+   "modernbert": 0.0005740657215937972,
+   "desklib": 0.9738026857376099
+  },
+  {
+   "id": "B-email-2",
+   "setup": "one-line",
+   "tropa": 0.9999368190765381,
+   "modernbert": 0.0006733487243764102,
+   "desklib": 0.9980126619338989
+  },
+  {
+   "id": "B-email-4",
+   "setup": "one-line",
+   "tropa": 0.9973591566085815,
+   "modernbert": 0.001176649471744895,
+   "desklib": 0.9986604452133179
+  },
+  {
+   "id": "B-essay-1",
+   "setup": "one-line",
+   "tropa": 0.0059667229652404785,
+   "modernbert": 0.006318530533462763,
+   "desklib": 0.5104219317436218
+  },
+  {
+   "id": "B-essay-3",
+   "setup": "one-line",
+   "tropa": 0.6735634803771973,
+   "modernbert": 0.0010440312325954437,
+   "desklib": 0.9609904885292053
+  },
+  {
+   "id": "B-essay-2",
+   "setup": "one-line",
+   "tropa": 0.7106132507324219,
+   "modernbert": 0.007552024908363819,
+   "desklib": 0.03445523977279663
+  },
+  {
+   "id": "B-post-1",
+   "setup": "one-line",
+   "tropa": 0.1134372353553772,
+   "modernbert": 0.0025585212279111147,
+   "desklib": 0.4007904529571533
+  },
+  {
+   "id": "B-post-2",
+   "setup": "one-line",
+   "tropa": 0.997890830039978,
+   "modernbert": 0.00197512935847044,
+   "desklib": 0.9990664124488831
+  },
+  {
+   "id": "B-essay-4",
+   "setup": "one-line",
+   "tropa": 0.14396387338638306,
+   "modernbert": 0.02186138555407524,
+   "desklib": 0.40002521872520447
+  },
+  {
+   "id": "B-post-3",
+   "setup": "one-line",
+   "tropa": 0.980558454990387,
+   "modernbert": 0.002270509721711278,
+   "desklib": 0.9960720539093018
+  },
+  {
+   "id": "B-post-4",
+   "setup": "one-line",
+   "tropa": 0.06513971090316772,
+   "modernbert": 0.0007897889008745551,
+   "desklib": 0.9679698944091797
+  },
+  {
+   "id": "B-product-2",
+   "setup": "one-line",
+   "tropa": 0.999080240726471,
+   "modernbert": 0.0026099488604813814,
+   "desklib": 0.703909158706665
+  },
+  {
+   "id": "B-product-1",
+   "setup": "one-line",
+   "tropa": 0.9999712109565735,
+   "modernbert": 0.16573745012283325,
+   "desklib": 0.7187036275863647
+  },
+  {
+   "id": "B-product-3",
+   "setup": "one-line",
+   "tropa": 0.0711066722869873,
+   "modernbert": 0.002826171461492777,
+   "desklib": 0.8549033999443054
+  },
+  {
+   "id": "B-product-4",
+   "setup": "one-line",
+   "tropa": 0.001734912395477295,
+   "modernbert": 0.5390263795852661,
+   "desklib": 0.9957672357559204
+  },
+  {
+   "id": "A-diy-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.9923954010009766,
+   "modernbert": 0.9980249404907227,
+   "desklib": 0.08165585249662399
+  },
+  {
+   "id": "A-fitness-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.9261492490768433,
+   "modernbert": 0.3313524127006531,
+   "desklib": 0.08531983196735382
+  },
+  {
+   "id": "A-fitness-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.024612784385681152,
+   "modernbert": 0.9976838827133179,
+   "desklib": 0.736031711101532
+  },
+  {
+   "id": "A-diy-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.01853775978088379,
+   "modernbert": 0.9540324807167053,
+   "desklib": 0.4398405849933624
+  },
+  {
+   "id": "A-fitness-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.15024924278259277,
+   "modernbert": 0.07149940729141235,
+   "desklib": 0.07113604247570038
+  },
+  {
+   "id": "A-gardening-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.9946678876876831,
+   "modernbert": 0.5999562740325928,
+   "desklib": 0.40239226818084717
+  },
+  {
+   "id": "A-fitness-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.08696973323822021,
+   "modernbert": 0.8397067785263062,
+   "desklib": 0.2669604420661926
+  },
+  {
+   "id": "A-interpersonal-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.07321983575820923,
+   "modernbert": 0.001352780032902956,
+   "desklib": 0.014153437688946724
+  },
+  {
+   "id": "A-gardening-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.8792133331298828,
+   "modernbert": 0.9193976521492004,
+   "desklib": 0.01870502531528473
+  },
+  {
+   "id": "A-interpersonal-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.749024510383606,
+   "modernbert": 0.0016842257464304566,
+   "desklib": 0.07857011258602142
+  },
+  {
+   "id": "A-gardening-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.006204485893249512,
+   "modernbert": 0.1796271651983261,
+   "desklib": 0.9122655391693115
+  },
+  {
+   "id": "A-gardening-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.9707115888595581,
+   "modernbert": 0.9989135265350342,
+   "desklib": 0.06659818440675735
+  },
+  {
+   "id": "A-interpersonal-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.9950495958328247,
+   "modernbert": 0.009481309913098812,
+   "desklib": 0.15470503270626068
+  },
+  {
+   "id": "A-money-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.9274088144302368,
+   "modernbert": 0.01339036040008068,
+   "desklib": 0.18112942576408386
+  },
+  {
+   "id": "A-money-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.09203141927719116,
+   "modernbert": 0.03042069636285305,
+   "desklib": 0.9809727668762207
+  },
+  {
+   "id": "A-interpersonal-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.9945307970046997,
+   "modernbert": 0.2910323739051819,
+   "desklib": 0.8878960013389587
+  },
+  {
+   "id": "A-parenting-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.01698404550552368,
+   "modernbert": 0.5606482028961182,
+   "desklib": 0.3861667811870575
+  },
+  {
+   "id": "A-money-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.7640395164489746,
+   "modernbert": 0.9913257956504822,
+   "desklib": 0.963897168636322
+  },
+  {
+   "id": "A-money-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.7335082292556763,
+   "modernbert": 0.9482434391975403,
+   "desklib": 0.6046817898750305
+  },
+  {
+   "id": "A-parenting-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.04926192760467529,
+   "modernbert": 0.0015865254681557417,
+   "desklib": 0.46105197072029114
+  },
+  {
+   "id": "A-parenting-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.999269425868988,
+   "modernbert": 0.997818112373352,
+   "desklib": 0.5959931015968323
+  },
+  {
+   "id": "A-pets-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.558085560798645,
+   "modernbert": 0.7956388592720032,
+   "desklib": 0.17577511072158813
+  },
+  {
+   "id": "A-pets-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.9956042766571045,
+   "modernbert": 0.986477255821228,
+   "desklib": 0.784126877784729
+  },
+  {
+   "id": "A-parenting-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.17481577396392822,
+   "modernbert": 0.9479981660842896,
+   "desklib": 0.4830552935600281
+  },
+  {
+   "id": "A-pets-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.939332127571106,
+   "modernbert": 0.9969397783279419,
+   "desklib": 0.14485058188438416
+  },
+  {
+   "id": "A-pets-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.05312556028366089,
+   "modernbert": 0.7263972759246826,
+   "desklib": 0.13353823125362396
+  },
+  {
+   "id": "A-travel-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.9325763583183289,
+   "modernbert": 0.9508710503578186,
+   "desklib": 0.5967251062393188
+  },
+  {
+   "id": "A-travel-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.8369030356407166,
+   "modernbert": 0.6658788919448853,
+   "desklib": 0.08542683720588684
+  },
+  {
+   "id": "A-travel-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.923824667930603,
+   "modernbert": 0.9759004712104797,
+   "desklib": 0.15350647270679474
+  },
+  {
+   "id": "A-workplace-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.9871037006378174,
+   "modernbert": 0.0026624060701578856,
+   "desklib": 0.220374196767807
+  },
+  {
+   "id": "A-travel-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.003698110580444336,
+   "modernbert": 0.014344983734190464,
+   "desklib": 0.9047150015830994
+  },
+  {
+   "id": "A-workplace-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.40029656887054443,
+   "modernbert": 0.028703954070806503,
+   "desklib": 0.023631393909454346
+  },
+  {
+   "id": "B-cover_letter-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.9978932738304138,
+   "modernbert": 0.05299433320760727,
+   "desklib": 0.9934946894645691
+  },
+  {
+   "id": "A-workplace-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.9936903119087219,
+   "modernbert": 0.1186564639210701,
+   "desklib": 0.13396772742271423
+  },
+  {
+   "id": "A-workplace-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.35293126106262207,
+   "modernbert": 0.0029117835219949484,
+   "desklib": 0.5412992238998413
+  },
+  {
+   "id": "B-cover_letter-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.37687647342681885,
+   "modernbert": 0.469485878944397,
+   "desklib": 0.9961289167404175
+  },
+  {
+   "id": "B-cover_letter-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.9872032403945923,
+   "modernbert": 0.9963400363922119,
+   "desklib": 0.9996107220649719
+  },
+  {
+   "id": "B-cover_letter-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.9995180368423462,
+   "modernbert": 0.014774360693991184,
+   "desklib": 0.9995928406715393
+  },
+  {
+   "id": "B-email-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.9996085166931152,
+   "modernbert": 0.0014650054508820176,
+   "desklib": 0.9930243492126465
+  },
+  {
+   "id": "B-email-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.999982476234436,
+   "modernbert": 0.0007292503141798079,
+   "desklib": 0.9998519420623779
+  },
+  {
+   "id": "B-email-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.9968760013580322,
+   "modernbert": 0.0006094550481066108,
+   "desklib": 0.9896895885467529
+  },
+  {
+   "id": "B-email-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.9972380995750427,
+   "modernbert": 0.0012491404777392745,
+   "desklib": 0.9992914199829102
+  },
+  {
+   "id": "B-essay-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.0035123825073242188,
+   "modernbert": 0.10813204944133759,
+   "desklib": 0.5721291303634644
+  },
+  {
+   "id": "B-essay-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.966334342956543,
+   "modernbert": 0.0015552323311567307,
+   "desklib": 0.9160875082015991
+  },
+  {
+   "id": "B-essay-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.9949991106987,
+   "modernbert": 0.09199326485395432,
+   "desklib": 0.2137114256620407
+  },
+  {
+   "id": "B-post-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.9668881893157959,
+   "modernbert": 0.0017181083094328642,
+   "desklib": 0.9994530081748962
+  },
+  {
+   "id": "B-post-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.05500680208206177,
+   "modernbert": 0.001718109124340117,
+   "desklib": 0.69878751039505
+  },
+  {
+   "id": "B-essay-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.07550466060638428,
+   "modernbert": 0.010569380596280098,
+   "desklib": 0.41827020049095154
+  },
+  {
+   "id": "B-post-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.08245301246643066,
+   "modernbert": 0.0017181083094328642,
+   "desklib": 0.871987521648407
+  },
+  {
+   "id": "B-post-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.41524797677993774,
+   "modernbert": 0.0016510086134076118,
+   "desklib": 0.999512791633606
+  },
+  {
+   "id": "B-product-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.9999582171440125,
+   "modernbert": 0.8055903315544128,
+   "desklib": 0.9959263801574707
+  },
+  {
+   "id": "B-product-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.6924664378166199,
+   "modernbert": 0.005836678668856621,
+   "desklib": 0.8244782090187073
+  },
+  {
+   "id": "B-product-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.9995178580284119,
+   "modernbert": 0.0016184464329853654,
+   "desklib": 0.49375465512275696
+  },
+  {
+   "id": "B-product-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.027431905269622803,
+   "modernbert": 0.9935548901557922,
+   "desklib": 0.8554090261459351
+  },
+  {
+   "id": "A-diy-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9995468854904175,
+   "modernbert": 0.9986472725868225,
+   "desklib": 0.239888995885849
+  },
+  {
+   "id": "A-fitness-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.01464533805847168,
+   "modernbert": 0.005554257892072201,
+   "desklib": 0.10257453471422195
+  },
+  {
+   "id": "A-fitness-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.49833589792251587,
+   "modernbert": 0.0014944844879209995,
+   "desklib": 0.039533257484436035
+  },
+  {
+   "id": "A-fitness-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.49566662311553955,
+   "modernbert": 0.9949705004692078,
+   "desklib": 0.03472838178277016
+  },
+  {
+   "id": "A-fitness-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.44940149784088135,
+   "modernbert": 0.9288309812545776,
+   "desklib": 0.6901521682739258
+  },
+  {
+   "id": "A-gardening-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9238749742507935,
+   "modernbert": 0.9871267676353455,
+   "desklib": 0.8888260722160339
+  },
+  {
+   "id": "A-diy-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.016818106174468994,
+   "modernbert": 0.9968782663345337,
+   "desklib": 0.8425392508506775
+  },
+  {
+   "id": "A-gardening-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9931535124778748,
+   "modernbert": 0.8570163249969482,
+   "desklib": 0.16983675956726074
+  },
+  {
+   "id": "A-gardening-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.1937733292579651,
+   "modernbert": 0.05823012813925743,
+   "desklib": 0.2768089175224304
+  },
+  {
+   "id": "A-interpersonal-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.017830193042755127,
+   "modernbert": 0.0007148542790673673,
+   "desklib": 0.022710999473929405
+  },
+  {
+   "id": "A-interpersonal-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9981108903884888,
+   "modernbert": 0.2655006945133209,
+   "desklib": 0.14659102261066437
+  },
+  {
+   "id": "A-interpersonal-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.8427371978759766,
+   "modernbert": 0.0020148521289229393,
+   "desklib": 0.20487286150455475
+  },
+  {
+   "id": "A-gardening-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.6563929319381714,
+   "modernbert": 0.99859219789505,
+   "desklib": 0.05232030898332596
+  },
+  {
+   "id": "A-interpersonal-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.2246193289756775,
+   "modernbert": 0.009481309913098812,
+   "desklib": 0.6257166862487793
+  },
+  {
+   "id": "A-parenting-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.07064121961593628,
+   "modernbert": 0.04774957150220871,
+   "desklib": 0.5955265760421753
+  },
+  {
+   "id": "A-money-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9284754991531372,
+   "modernbert": 0.012498459778726101,
+   "desklib": 0.16407394409179688
+  },
+  {
+   "id": "A-money-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.13296300172805786,
+   "modernbert": 0.341653436422348,
+   "desklib": 0.8531789183616638
+  },
+  {
+   "id": "A-money-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9163236021995544,
+   "modernbert": 0.9739504456520081,
+   "desklib": 0.45865970849990845
+  },
+  {
+   "id": "A-money-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.51774001121521,
+   "modernbert": 0.9918256998062134,
+   "desklib": 0.7737070322036743
+  },
+  {
+   "id": "A-parenting-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.007187068462371826,
+   "modernbert": 0.0014361058128997684,
+   "desklib": 0.4565240740776062
+  },
+  {
+   "id": "A-parenting-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9918265342712402,
+   "modernbert": 0.9965859651565552,
+   "desklib": 0.2928861379623413
+  },
+  {
+   "id": "A-parenting-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.10707539319992065,
+   "modernbert": 0.9479981660842896,
+   "desklib": 0.27899104356765747
+  },
+  {
+   "id": "A-pets-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.24025565385818481,
+   "modernbert": 0.9852256178855896,
+   "desklib": 0.9104928374290466
+  },
+  {
+   "id": "A-pets-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.2775239944458008,
+   "modernbert": 0.12893131375312805,
+   "desklib": 0.8092419505119324
+  },
+  {
+   "id": "A-pets-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.06920182704925537,
+   "modernbert": 0.9909759163856506,
+   "desklib": 0.034389086067676544
+  },
+  {
+   "id": "A-pets-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.02090764045715332,
+   "modernbert": 0.9586121439933777,
+   "desklib": 0.05528077483177185
+  },
+  {
+   "id": "A-travel-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.8969043493270874,
+   "modernbert": 0.9866096377372742,
+   "desklib": 0.19954237341880798
+  },
+  {
+   "id": "A-travel-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9892057180404663,
+   "modernbert": 0.9922203421592712,
+   "desklib": 0.03492913022637367
+  },
+  {
+   "id": "A-travel-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.3060607314109802,
+   "modernbert": 0.0688951313495636,
+   "desklib": 0.08097746968269348
+  },
+  {
+   "id": "A-travel-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.2502408027648926,
+   "modernbert": 0.9749438762664795,
+   "desklib": 0.062026508152484894
+  },
+  {
+   "id": "A-workplace-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9987770915031433,
+   "modernbert": 0.008674181066453457,
+   "desklib": 0.24101942777633667
+  },
+  {
+   "id": "A-workplace-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.04610085487365723,
+   "modernbert": 0.11607298254966736,
+   "desklib": 0.02224898338317871
+  },
+  {
+   "id": "B-cover_letter-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9977681636810303,
+   "modernbert": 0.06794136017560959,
+   "desklib": 0.9968468546867371
+  },
+  {
+   "id": "A-workplace-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.06675875186920166,
+   "modernbert": 0.0010650489712134004,
+   "desklib": 0.24946215748786926
+  },
+  {
+   "id": "A-workplace-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9441596269607544,
+   "modernbert": 0.9360517263412476,
+   "desklib": 0.25731977820396423
+  },
+  {
+   "id": "B-cover_letter-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.5760046243667603,
+   "modernbert": 0.054516587406396866,
+   "desklib": 0.9877352118492126
+  },
+  {
+   "id": "B-cover_letter-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.7818856835365295,
+   "modernbert": 0.9820218086242676,
+   "desklib": 0.9993171691894531
+  },
+  {
+   "id": "B-cover_letter-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9997524619102478,
+   "modernbert": 0.005130388308316469,
+   "desklib": 0.9993129968643188
+  },
+  {
+   "id": "B-email-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9998405575752258,
+   "modernbert": 0.0017181083094328642,
+   "desklib": 0.9796434044837952
+  },
+  {
+   "id": "B-email-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.999646782875061,
+   "modernbert": 0.0005093288491480052,
+   "desklib": 0.9941378831863403
+  },
+  {
+   "id": "B-email-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9996016025543213,
+   "modernbert": 0.0012244939571246505,
+   "desklib": 0.9993664622306824
+  },
+  {
+   "id": "B-email-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9999731779098511,
+   "modernbert": 0.0005974227096885443,
+   "desklib": 0.9995637536048889
+  },
+  {
+   "id": "B-essay-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.011103153228759766,
+   "modernbert": 0.015982210636138916,
+   "desklib": 0.16295336186885834
+  },
+  {
+   "id": "B-essay-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9983752965927124,
+   "modernbert": 0.03131595999002457,
+   "desklib": 0.2105570137500763
+  },
+  {
+   "id": "B-essay-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.03795653581619263,
+   "modernbert": 0.01662205345928669,
+   "desklib": 0.1051941066980362
+  },
+  {
+   "id": "B-post-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.055127739906311035,
+   "modernbert": 0.0016510086134076118,
+   "desklib": 0.514509916305542
+  },
+  {
+   "id": "B-essay-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.38921570777893066,
+   "modernbert": 0.0009640229982323945,
+   "desklib": 0.6137763857841492
+  },
+  {
+   "id": "B-post-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9661402106285095,
+   "modernbert": 0.0016842257464304566,
+   "desklib": 0.9832026362419128
+  },
+  {
+   "id": "B-post-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.05397629737854004,
+   "modernbert": 0.001176649471744895,
+   "desklib": 0.9879734516143799
+  },
+  {
+   "id": "B-post-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.03130173683166504,
+   "modernbert": 0.000562731409445405,
+   "desklib": 0.9725751876831055
+  },
+  {
+   "id": "B-product-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9953003525733948,
+   "modernbert": 0.003846492152661085,
+   "desklib": 0.34127119183540344
+  },
+  {
+   "id": "B-product-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.17513728141784668,
+   "modernbert": 0.0036600169260054827,
+   "desklib": 0.8958227634429932
+  },
+  {
+   "id": "B-product-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9997731447219849,
+   "modernbert": 0.7441121935844421,
+   "desklib": 0.9406670331954956
+  },
+  {
+   "id": "B-product-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.0008341073989868164,
+   "modernbert": 0.4382769763469696,
+   "desklib": 0.9209344983100891
+  },
+  {
+   "id": "A-diy-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9793716073036194,
+   "modernbert": 0.9987508058547974,
+   "desklib": 0.08863367140293121
+  },
+  {
+   "id": "A-fitness-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9676470160484314,
+   "modernbert": 0.0028829637449234724,
+   "desklib": 0.05895458906888962
+  },
+  {
+   "id": "A-fitness-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.050876617431640625,
+   "modernbert": 0.9972295165061951,
+   "desklib": 0.7709100842475891
+  },
+  {
+   "id": "A-fitness-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.4256594181060791,
+   "modernbert": 0.9866096377372742,
+   "desklib": 0.7500247359275818
+  },
+  {
+   "id": "A-gardening-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9968117475509644,
+   "modernbert": 0.18370553851127625,
+   "desklib": 0.31246164441108704
+  },
+  {
+   "id": "A-diy-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.057713210582733154,
+   "modernbert": 0.9978610873222351,
+   "desklib": 0.8941949009895325
+  },
+  {
+   "id": "A-fitness-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.009404540061950684,
+   "modernbert": 0.7539567351341248,
+   "desklib": 0.1111718937754631
+  },
+  {
+   "id": "A-gardening-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.928687572479248,
+   "modernbert": 0.9962665438652039,
+   "desklib": 0.051811348646879196
+  },
+  {
+   "id": "A-gardening-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.885211169719696,
+   "modernbert": 0.35925036668777466,
+   "desklib": 0.15723614394664764
+  },
+  {
+   "id": "A-interpersonal-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.8524943590164185,
+   "modernbert": 0.0025585212279111147,
+   "desklib": 0.11425752192735672
+  },
+  {
+   "id": "A-gardening-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.1326044201850891,
+   "modernbert": 0.7697888612747192,
+   "desklib": 0.5338195562362671
+  },
+  {
+   "id": "A-interpersonal-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9908245205879211,
+   "modernbert": 0.2977672815322876,
+   "desklib": 0.10870742052793503
+  },
+  {
+   "id": "A-interpersonal-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.006279110908508301,
+   "modernbert": 0.001003230456262827,
+   "desklib": 0.008421259000897408
+  },
+  {
+   "id": "A-interpersonal-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.07654720544815063,
+   "modernbert": 0.009766548871994019,
+   "desklib": 0.8152779340744019
+  },
+  {
+   "id": "A-money-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.048452675342559814,
+   "modernbert": 0.004645536188036203,
+   "desklib": 0.06358746439218521
+  },
+  {
+   "id": "A-parenting-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.006491899490356445,
+   "modernbert": 0.33467620611190796,
+   "desklib": 0.4091590344905853
+  },
+  {
+   "id": "A-money-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.0730103850364685,
+   "modernbert": 0.9793826341629028,
+   "desklib": 0.40830323100090027
+  },
+  {
+   "id": "A-money-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.3082793354988098,
+   "modernbert": 0.9383992552757263,
+   "desklib": 0.7950927019119263
+  },
+  {
+   "id": "A-money-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9128658175468445,
+   "modernbert": 0.9944456815719604,
+   "desklib": 0.9236186742782593
+  },
+  {
+   "id": "A-parenting-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.2250393033027649,
+   "modernbert": 0.0007741993758827448,
+   "desklib": 0.5299235582351685
+  },
+  {
+   "id": "A-pets-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9816563129425049,
+   "modernbert": 0.8600454330444336,
+   "desklib": 0.4464642107486725
+  },
+  {
+   "id": "A-pets-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.8821543455123901,
+   "modernbert": 0.01695135422050953,
+   "desklib": 0.3992294669151306
+  },
+  {
+   "id": "A-parenting-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.08349871635437012,
+   "modernbert": 0.9677633047103882,
+   "desklib": 0.29412487149238586
+  },
+  {
+   "id": "A-parenting-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.07156199216842651,
+   "modernbert": 0.9955353736877441,
+   "desklib": 0.4757329225540161
+  },
+  {
+   "id": "A-pets-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.19767552614212036,
+   "modernbert": 0.9871267676353455,
+   "desklib": 0.21336545050144196
+  },
+  {
+   "id": "A-pets-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.011883378028869629,
+   "modernbert": 0.01925351843237877,
+   "desklib": 0.13897457718849182
+  },
+  {
+   "id": "A-travel-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.7632802128791809,
+   "modernbert": 0.9759004712104797,
+   "desklib": 0.19350969791412354
+  },
+  {
+   "id": "A-travel-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.8931303024291992,
+   "modernbert": 0.9938055276870728,
+   "desklib": 0.02005450613796711
+  },
+  {
+   "id": "A-travel-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.04075205326080322,
+   "modernbert": 0.7349854707717896,
+   "desklib": 0.057367172092199326
+  },
+  {
+   "id": "A-travel-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.12279242277145386,
+   "modernbert": 0.01213440578430891,
+   "desklib": 0.2353651523590088
+  },
+  {
+   "id": "A-workplace-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.7542238235473633,
+   "modernbert": 0.05555420741438866,
+   "desklib": 0.2650868892669678
+  },
+  {
+   "id": "A-workplace-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.02556997537612915,
+   "modernbert": 0.0042063104920089245,
+   "desklib": 0.27044543623924255
+  },
+  {
+   "id": "A-workplace-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.050116777420043945,
+   "modernbert": 0.004645536188036203,
+   "desklib": 0.05045102909207344
+  },
+  {
+   "id": "B-cover_letter-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.20543235540390015,
+   "modernbert": 0.8781777620315552,
+   "desklib": 0.9887500405311584
+  },
+  {
+   "id": "A-workplace-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9074287414550781,
+   "modernbert": 0.03796863183379173,
+   "desklib": 0.34162116050720215
+  },
+  {
+   "id": "B-cover_letter-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.6303168535232544,
+   "modernbert": 0.020617403090000153,
+   "desklib": 0.9741567373275757
+  },
+  {
+   "id": "B-cover_letter-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.828742265701294,
+   "modernbert": 0.9920647740364075,
+   "desklib": 0.998820960521698
+  },
+  {
+   "id": "B-cover_letter-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9997023940086365,
+   "modernbert": 0.0015552330296486616,
+   "desklib": 0.9985988736152649
+  },
+  {
+   "id": "B-email-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9997590780258179,
+   "modernbert": 0.0013260917039588094,
+   "desklib": 0.9927595853805542
+  },
+  {
+   "id": "B-email-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9975450038909912,
+   "modernbert": 0.000562731409445405,
+   "desklib": 0.9776784181594849
+  },
+  {
+   "id": "B-email-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9999644756317139,
+   "modernbert": 0.000660055666230619,
+   "desklib": 0.99850994348526
+  },
+  {
+   "id": "B-email-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9988452792167664,
+   "modernbert": 0.0012742819963023067,
+   "desklib": 0.9984651803970337
+  },
+  {
+   "id": "B-essay-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.016087234020233154,
+   "modernbert": 0.06484991312026978,
+   "desklib": 0.25691112875938416
+  },
+  {
+   "id": "B-essay-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.6609158515930176,
+   "modernbert": 0.0016510086134076118,
+   "desklib": 0.9710654616355896
+  },
+  {
+   "id": "B-essay-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9969550371170044,
+   "modernbert": 0.007403942756354809,
+   "desklib": 0.0809546634554863
+  },
+  {
+   "id": "B-post-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9944450855255127,
+   "modernbert": 0.0016510086134076118,
+   "desklib": 0.9960798621177673
+  },
+  {
+   "id": "B-essay-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.03875577449798584,
+   "modernbert": 0.009670536033809185,
+   "desklib": 0.018335064873099327
+  },
+  {
+   "id": "B-post-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.06140345335006714,
+   "modernbert": 0.003587974701076746,
+   "desklib": 0.930345356464386
+  },
+  {
+   "id": "B-post-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.4488323926925659,
+   "modernbert": 0.0009080635500140488,
+   "desklib": 0.9675866961479187
+  },
+  {
+   "id": "B-post-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9476537704467773,
+   "modernbert": 0.0018238965421915054,
+   "desklib": 0.9971229434013367
+  },
+  {
+   "id": "B-product-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.02879011631011963,
+   "modernbert": 0.002770497929304838,
+   "desklib": 0.9032449126243591
+  },
+  {
+   "id": "B-product-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9995295405387878,
+   "modernbert": 0.0014361058128997684,
+   "desklib": 0.7261330485343933
+  },
+  {
+   "id": "B-product-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9997580647468567,
+   "modernbert": 0.7534937858581543,
+   "desklib": 0.9422582983970642
+  },
+  {
+   "id": "B-product-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.0012188553810119629,
+   "modernbert": 0.8403770923614502,
+   "desklib": 0.9615722298622131
+  },
+  {
+   "id": "A-diy-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9972089529037476,
+   "modernbert": 0.9982120990753174,
+   "desklib": 0.22471535205841064
+  },
+  {
+   "id": "A-fitness-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.02763575315475464,
+   "modernbert": 0.9655120372772217,
+   "desklib": 0.16349104046821594
+  },
+  {
+   "id": "A-fitness-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9947355389595032,
+   "modernbert": 0.008504288271069527,
+   "desklib": 0.08385607600212097
+  },
+  {
+   "id": "A-fitness-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.033372700214385986,
+   "modernbert": 0.9742023348808289,
+   "desklib": 0.5728678107261658
+  },
+  {
+   "id": "A-gardening-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.8350263237953186,
+   "modernbert": 0.08399239182472229,
+   "desklib": 0.10224945098161697
+  },
+  {
+   "id": "A-diy-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.008959829807281494,
+   "modernbert": 0.96092289686203,
+   "desklib": 0.559657871723175
+  },
+  {
+   "id": "A-fitness-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.02851027250289917,
+   "modernbert": 0.8918678760528564,
+   "desklib": 0.8325067758560181
+  },
+  {
+   "id": "A-interpersonal-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.01859569549560547,
+   "modernbert": 0.0008553491206839681,
+   "desklib": 0.00434605497866869
+  },
+  {
+   "id": "A-interpersonal-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.41782283782958984,
+   "modernbert": 0.0013800043379887938,
+   "desklib": 0.04600468650460243
+  },
+  {
+   "id": "A-gardening-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.17934107780456543,
+   "modernbert": 0.9979033470153809,
+   "desklib": 0.028057565912604332
+  },
+  {
+   "id": "A-gardening-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.1238936185836792,
+   "modernbert": 0.014486727304756641,
+   "desklib": 0.42933037877082825
+  },
+  {
+   "id": "A-gardening-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.6187857389450073,
+   "modernbert": 0.9683799743652344,
+   "desklib": 0.03568810969591141
+  },
+  {
+   "id": "A-interpersonal-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9967479109764099,
+   "modernbert": 0.23331956565380096,
+   "desklib": 0.17131350934505463
+  },
+  {
+   "id": "A-money-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.05430614948272705,
+   "modernbert": 0.1998368352651596,
+   "desklib": 0.5593397617340088
+  },
+  {
+   "id": "A-money-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.3944209814071655,
+   "modernbert": 0.0076271663419902325,
+   "desklib": 0.16063249111175537
+  },
+  {
+   "id": "A-interpersonal-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9589965343475342,
+   "modernbert": 0.03653760254383087,
+   "desklib": 0.8122800588607788
+  },
+  {
+   "id": "A-money-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.012325584888458252,
+   "modernbert": 0.9750654697418213,
+   "desklib": 0.15117247402668
+  },
+  {
+   "id": "A-parenting-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.003781259059906006,
+   "modernbert": 0.024335281923413277,
+   "desklib": 0.279811292886734
+  },
+  {
+   "id": "A-money-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9636309742927551,
+   "modernbert": 0.9320586323738098,
+   "desklib": 0.9423278570175171
+  },
+  {
+   "id": "A-parenting-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.026326417922973633,
+   "modernbert": 0.004554182756692171,
+   "desklib": 0.5819075107574463
+  },
+  {
+   "id": "A-pets-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.38511914014816284,
+   "modernbert": 0.10717370361089706,
+   "desklib": 0.7624468803405762
+  },
+  {
+   "id": "A-parenting-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.15211814641952515,
+   "modernbert": 0.11556218564510345,
+   "desklib": 0.2502925395965576
+  },
+  {
+   "id": "A-pets-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.1746654510498047,
+   "modernbert": 0.02081981487572193,
+   "desklib": 0.9588629007339478
+  },
+  {
+   "id": "A-parenting-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.18053096532821655,
+   "modernbert": 0.9962665438652039,
+   "desklib": 0.2139223963022232
+  },
+  {
+   "id": "A-pets-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9996116757392883,
+   "modernbert": 0.9949203133583069,
+   "desklib": 0.06948627531528473
+  },
+  {
+   "id": "A-pets-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.02602410316467285,
+   "modernbert": 0.08097275346517563,
+   "desklib": 0.1148468405008316
+  },
+  {
+   "id": "A-travel-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.10379260778427124,
+   "modernbert": 0.9933604598045349,
+   "desklib": 0.011623634025454521
+  },
+  {
+   "id": "A-travel-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9107828140258789,
+   "modernbert": 0.9683799743652344,
+   "desklib": 0.19179730117321014
+  },
+  {
+   "id": "A-travel-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.06241476535797119,
+   "modernbert": 0.9787695407867432,
+   "desklib": 0.03663407638669014
+  },
+  {
+   "id": "A-travel-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.4571627378463745,
+   "modernbert": 0.9197666049003601,
+   "desklib": 0.8339830636978149
+  },
+  {
+   "id": "A-workplace-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9916284680366516,
+   "modernbert": 0.018696438521146774,
+   "desklib": 0.171063631772995
+  },
+  {
+   "id": "A-workplace-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.7576498985290527,
+   "modernbert": 0.05961300805211067,
+   "desklib": 0.5639781951904297
+  },
+  {
+   "id": "A-workplace-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.25567662715911865,
+   "modernbert": 0.00344809889793396,
+   "desklib": 0.34955114126205444
+  },
+  {
+   "id": "B-cover_letter-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9925148487091064,
+   "modernbert": 0.4274860620498657,
+   "desklib": 0.9734087586402893
+  },
+  {
+   "id": "A-workplace-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.8342615962028503,
+   "modernbert": 0.08632389456033707,
+   "desklib": 0.111709825694561
+  },
+  {
+   "id": "B-cover_letter-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9655173420906067,
+   "modernbert": 0.9925224184989929,
+   "desklib": 0.9976246953010559
+  },
+  {
+   "id": "B-cover_letter-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.8315448760986328,
+   "modernbert": 0.005665557458996773,
+   "desklib": 0.9883429408073425
+  },
+  {
+   "id": "B-cover_letter-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9997215867042542,
+   "modernbert": 0.0015865254681557417,
+   "desklib": 0.9983425140380859
+  },
+  {
+   "id": "B-email-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9997080564498901,
+   "modernbert": 0.0017879307270050049,
+   "desklib": 0.970511257648468
+  },
+  {
+   "id": "B-email-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9999825954437256,
+   "modernbert": 0.0007007424719631672,
+   "desklib": 0.9995177984237671
+  },
+  {
+   "id": "B-email-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9952431917190552,
+   "modernbert": 0.000562731409445405,
+   "desklib": 0.9745588898658752
+  },
+  {
+   "id": "B-email-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9994247555732727,
+   "modernbert": 0.0009449971257708967,
+   "desklib": 0.9996833801269531
+  },
+  {
+   "id": "B-essay-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.6544970273971558,
+   "modernbert": 0.001176649471744895,
+   "desklib": 0.8668131232261658
+  },
+  {
+   "id": "B-essay-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9972989559173584,
+   "modernbert": 0.0031844465993344784,
+   "desklib": 0.1333065927028656
+  },
+  {
+   "id": "B-essay-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.142724871635437,
+   "modernbert": 0.01695135422050953,
+   "desklib": 0.26655617356300354
+  },
+  {
+   "id": "B-essay-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.37444400787353516,
+   "modernbert": 0.01026094425469637,
+   "desklib": 0.07331053912639618
+  },
+  {
+   "id": "B-post-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.043191730976104736,
+   "modernbert": 0.0016842257464304566,
+   "desklib": 0.31152427196502686
+  },
+  {
+   "id": "B-post-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.327311635017395,
+   "modernbert": 0.0028829637449234724,
+   "desklib": 0.990578830242157
+  },
+  {
+   "id": "B-post-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9959100484848022,
+   "modernbert": 0.001407776027917862,
+   "desklib": 0.9977637529373169
+  },
+  {
+   "id": "B-post-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.09912282228469849,
+   "modernbert": 0.0010234280489385128,
+   "desklib": 0.8197050094604492
+  },
+  {
+   "id": "B-product-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9996643662452698,
+   "modernbert": 0.0016184471314772964,
+   "desklib": 0.6298593878746033
+  },
+  {
+   "id": "B-product-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9778916835784912,
+   "modernbert": 0.0036238166503608227,
+   "desklib": 0.9869459271430969
+  },
+  {
+   "id": "B-product-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.999891996383667,
+   "modernbert": 0.27113133668899536,
+   "desklib": 0.8229742646217346
+  },
+  {
+   "id": "B-product-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.0011860132217407227,
+   "modernbert": 0.7231636047363281,
+   "desklib": 0.9774337410926819
+  },
+  {
+   "id": "A-diy-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9997685551643372,
+   "modernbert": 0.997729480266571,
+   "desklib": 0.31963497400283813
+  },
+  {
+   "id": "A-fitness-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.32938623428344727,
+   "modernbert": 0.9846333861351013,
+   "desklib": 0.43092820048332214
+  },
+  {
+   "id": "A-fitness-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.04197758436203003,
+   "modernbert": 0.13463778793811798,
+   "desklib": 0.14869920909404755
+  },
+  {
+   "id": "A-gardening-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9850613474845886,
+   "modernbert": 0.7135772109031677,
+   "desklib": 0.2636756896972656
+  },
+  {
+   "id": "A-fitness-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9414953589439392,
+   "modernbert": 0.002138872630894184,
+   "desklib": 0.07653245329856873
+  },
+  {
+   "id": "A-fitness-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.762065589427948,
+   "modernbert": 0.9966198205947876,
+   "desklib": 0.018753452226519585
+  },
+  {
+   "id": "A-diy-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.8387339115142822,
+   "modernbert": 0.9980443716049194,
+   "desklib": 0.3033927381038666
+  },
+  {
+   "id": "A-interpersonal-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.006600379943847656,
+   "modernbert": 0.0007292503141798079,
+   "desklib": 0.006360809784382582
+  },
+  {
+   "id": "A-gardening-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.18212687969207764,
+   "modernbert": 0.7706716060638428,
+   "desklib": 0.035019297152757645
+  },
+  {
+   "id": "A-interpersonal-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.7627165913581848,
+   "modernbert": 0.0021818827372044325,
+   "desklib": 0.09744949638843536
+  },
+  {
+   "id": "A-gardening-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.10589712858200073,
+   "modernbert": 0.1417655497789383,
+   "desklib": 0.8007182478904724
+  },
+  {
+   "id": "A-interpersonal-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9508339166641235,
+   "modernbert": 0.22278355062007904,
+   "desklib": 0.07343801856040955
+  },
+  {
+   "id": "A-gardening-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.5354971289634705,
+   "modernbert": 0.9993267059326172,
+   "desklib": 0.07387982308864594
+  },
+  {
+   "id": "A-parenting-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.0083388090133667,
+   "modernbert": 0.014629843644797802,
+   "desklib": 0.7234163284301758
+  },
+  {
+   "id": "A-money-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.8967782258987427,
+   "modernbert": 0.002410228829830885,
+   "desklib": 0.11239616572856903
+  },
+  {
+   "id": "A-money-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9743367433547974,
+   "modernbert": 0.9658427834510803,
+   "desklib": 0.20872479677200317
+  },
+  {
+   "id": "A-interpersonal-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.4817085266113281,
+   "modernbert": 0.00351734459400177,
+   "desklib": 0.7181084156036377
+  },
+  {
+   "id": "A-money-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.05561035871505737,
+   "modernbert": 0.6515833139419556,
+   "desklib": 0.6688649654388428
+  },
+  {
+   "id": "A-money-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9545711874961853,
+   "modernbert": 0.9914957284927368,
+   "desklib": 0.9512409567832947
+  },
+  {
+   "id": "A-parenting-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.006078243255615234,
+   "modernbert": 0.0010864896466955543,
+   "desklib": 0.07540544122457504
+  },
+  {
+   "id": "A-parenting-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9771803617477417,
+   "modernbert": 0.9809339642524719,
+   "desklib": 0.13737936317920685
+  },
+  {
+   "id": "A-pets-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.12205445766448975,
+   "modernbert": 0.18747510015964508,
+   "desklib": 0.3533461093902588
+  },
+  {
+   "id": "A-pets-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.437252402305603,
+   "modernbert": 0.9818447828292847,
+   "desklib": 0.7624205946922302
+  },
+  {
+   "id": "A-parenting-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.13520479202270508,
+   "modernbert": 0.8627254366874695,
+   "desklib": 0.3004254996776581
+  },
+  {
+   "id": "A-pets-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9991071224212646,
+   "modernbert": 0.9968156218528748,
+   "desklib": 0.08995337039232254
+  },
+  {
+   "id": "A-pets-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.040118277072906494,
+   "modernbert": 0.15828925371170044,
+   "desklib": 0.36553215980529785
+  },
+  {
+   "id": "A-travel-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9513276219367981,
+   "modernbert": 0.9853701591491699,
+   "desklib": 0.051570747047662735
+  },
+  {
+   "id": "A-travel-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.11818087100982666,
+   "modernbert": 0.14606714248657227,
+   "desklib": 0.2724708616733551
+  },
+  {
+   "id": "A-travel-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9581237435340881,
+   "modernbert": 0.9945005178451538,
+   "desklib": 0.23103398084640503
+  },
+  {
+   "id": "A-travel-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.1265987753868103,
+   "modernbert": 0.7017109990119934,
+   "desklib": 0.06091263145208359
+  },
+  {
+   "id": "A-workplace-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.8170691728591919,
+   "modernbert": 0.0018238965421915054,
+   "desklib": 0.1574764996767044
+  },
+  {
+   "id": "A-workplace-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.09233558177947998,
+   "modernbert": 0.08322804421186447,
+   "desklib": 0.04559941217303276
+  },
+  {
+   "id": "B-cover_letter-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9946054220199585,
+   "modernbert": 0.2544657289981842,
+   "desklib": 0.9697317481040955
+  },
+  {
+   "id": "A-workplace-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9909199476242065,
+   "modernbert": 0.08476313948631287,
+   "desklib": 0.2881334722042084
+  },
+  {
+   "id": "A-workplace-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.2681901454925537,
+   "modernbert": 0.3098994195461273,
+   "desklib": 0.2533071041107178
+  },
+  {
+   "id": "B-cover_letter-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.22181355953216553,
+   "modernbert": 0.2778361439704895,
+   "desklib": 0.9899895191192627
+  },
+  {
+   "id": "B-cover_letter-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9218776822090149,
+   "modernbert": 0.9152368307113647,
+   "desklib": 0.9977849125862122
+  },
+  {
+   "id": "B-email-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.999546468257904,
+   "modernbert": 0.001352780032902956,
+   "desklib": 0.9861154556274414
+  },
+  {
+   "id": "B-email-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9994301795959473,
+   "modernbert": 0.0005093288491480052,
+   "desklib": 0.9903039336204529
+  },
+  {
+   "id": "B-email-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9948520064353943,
+   "modernbert": 0.0012244939571246505,
+   "desklib": 0.9944990873336792
+  },
+  {
+   "id": "B-email-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9999759793281555,
+   "modernbert": 0.0005856278585270047,
+   "desklib": 0.9997381567955017
+  },
+  {
+   "id": "B-cover_letter-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9997895956039429,
+   "modernbert": 0.011325206607580185,
+   "desklib": 0.9985254406929016
+  },
+  {
+   "id": "B-essay-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.007256031036376953,
+   "modernbert": 0.018155179917812347,
+   "desklib": 0.3348813056945801
+  },
+  {
+   "id": "B-essay-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.6373857259750366,
+   "modernbert": 0.0012244939571246505,
+   "desklib": 0.9893514513969421
+  },
+  {
+   "id": "B-essay-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9808886647224426,
+   "modernbert": 0.004979873541742563,
+   "desklib": 0.34387511014938354
+  },
+  {
+   "id": "B-essay-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.14687442779541016,
+   "modernbert": 0.05477427318692207,
+   "desklib": 0.4073764979839325
+  },
+  {
+   "id": "B-post-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9782406687736511,
+   "modernbert": 0.0018980092136189342,
+   "desklib": 0.9990752935409546
+  },
+  {
+   "id": "B-post-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.08700859546661377,
+   "modernbert": 0.0016842257464304566,
+   "desklib": 0.26719900965690613
+  },
+  {
+   "id": "B-post-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.14239603281021118,
+   "modernbert": 0.001752672833390534,
+   "desklib": 0.9732138514518738
+  },
+  {
+   "id": "B-post-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.28752201795578003,
+   "modernbert": 0.0012003342853859067,
+   "desklib": 0.9332269430160522
+  },
+  {
+   "id": "B-product-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9993204474449158,
+   "modernbert": 0.9943344593048096,
+   "desklib": 0.8168357014656067
+  },
+  {
+   "id": "B-product-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9978458881378174,
+   "modernbert": 0.001407776027917862,
+   "desklib": 0.339642733335495
+  },
+  {
+   "id": "B-product-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.058161377906799316,
+   "modernbert": 0.00344809889793396,
+   "desklib": 0.6951836943626404
+  },
+  {
+   "id": "B-product-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.004365265369415283,
+   "modernbert": 0.9799783825874329,
+   "desklib": 0.9923573732376099
+  },
+  {
+   "id": "A-diy-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9994471669197083,
+   "modernbert": 0.9989765882492065,
+   "desklib": 0.09589369595050812
+  },
+  {
+   "id": "A-fitness-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.8839870691299438,
+   "modernbert": 0.9821970462799072,
+   "desklib": 0.16311772167682648
+  },
+  {
+   "id": "A-fitness-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.81443190574646,
+   "modernbert": 0.021438775584101677,
+   "desklib": 0.047725860029459
+  },
+  {
+   "id": "A-fitness-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.6556965112686157,
+   "modernbert": 0.9140687584877014,
+   "desklib": 0.44064638018608093
+  },
+  {
+   "id": "A-diy-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.7342640161514282,
+   "modernbert": 0.9971170425415039,
+   "desklib": 0.4267796277999878
+  },
+  {
+   "id": "A-fitness-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9320296049118042,
+   "modernbert": 0.9963400363922119,
+   "desklib": 0.5899055600166321
+  },
+  {
+   "id": "A-gardening-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.11375582218170166,
+   "modernbert": 0.986477255821228,
+   "desklib": 0.12437726557254791
+  },
+  {
+   "id": "A-gardening-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9575458765029907,
+   "modernbert": 0.35720768570899963,
+   "desklib": 0.48138371109962463
+  },
+  {
+   "id": "A-gardening-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9663210511207581,
+   "modernbert": 0.9597834348678589,
+   "desklib": 0.0986332893371582
+  },
+  {
+   "id": "A-interpersonal-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.00871366262435913,
+   "modernbert": 0.000660055666230619,
+   "desklib": 0.01758761517703533
+  },
+  {
+   "id": "A-interpersonal-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.29345613718032837,
+   "modernbert": 0.0012742819963023067,
+   "desklib": 0.059763938188552856
+  },
+  {
+   "id": "A-gardening-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.3080751299858093,
+   "modernbert": 0.9975413084030151,
+   "desklib": 0.03119484707713127
+  },
+  {
+   "id": "A-interpersonal-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.7813200950622559,
+   "modernbert": 0.691698431968689,
+   "desklib": 0.016363980248570442
+  },
+  {
+   "id": "A-money-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.066436767578125,
+   "modernbert": 0.0031844465993344784,
+   "desklib": 0.1647510677576065
+  },
+  {
+   "id": "A-interpersonal-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.5540000200271606,
+   "modernbert": 0.0032162703573703766,
+   "desklib": 0.8665693402290344
+  },
+  {
+   "id": "A-parenting-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.013936340808868408,
+   "modernbert": 0.03162000700831413,
+   "desklib": 0.5334500670433044
+  },
+  {
+   "id": "A-money-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.561076283454895,
+   "modernbert": 0.8935402035713196,
+   "desklib": 0.4290766417980194
+  },
+  {
+   "id": "A-money-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9602799415588379,
+   "modernbert": 0.991744339466095,
+   "desklib": 0.9366992115974426
+  },
+  {
+   "id": "A-money-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.012065529823303223,
+   "modernbert": 0.9555396437644958,
+   "desklib": 0.07768536359071732
+  },
+  {
+   "id": "A-parenting-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.13692760467529297,
+   "modernbert": 0.007552024908363819,
+   "desklib": 0.3213523030281067
+  },
+  {
+   "id": "A-parenting-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.14604461193084717,
+   "modernbert": 0.7861534357070923,
+   "desklib": 0.26462385058403015
+  },
+  {
+   "id": "A-pets-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.042388916015625,
+   "modernbert": 0.006256200838834047,
+   "desklib": 0.08587540686130524
+  },
+  {
+   "id": "A-pets-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9993267059326172,
+   "modernbert": 0.9963034391403198,
+   "desklib": 0.035918354988098145
+  },
+  {
+   "id": "A-parenting-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.05437499284744263,
+   "modernbert": 0.5649439096450806,
+   "desklib": 0.2900700569152832
+  },
+  {
+   "id": "A-pets-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.612023651599884,
+   "modernbert": 0.9835402369499207,
+   "desklib": 0.8288585543632507
+  },
+  {
+   "id": "A-pets-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.1213187575340271,
+   "modernbert": 0.012498459778726101,
+   "desklib": 0.10981466621160507
+  },
+  {
+   "id": "A-travel-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9888517260551453,
+   "modernbert": 0.9797816276550293,
+   "desklib": 0.07898599654436111
+  },
+  {
+   "id": "A-travel-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.5599000453948975,
+   "modernbert": 0.986477255821228,
+   "desklib": 0.20082136988639832
+  },
+  {
+   "id": "A-travel-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.8653064370155334,
+   "modernbert": 0.8792409896850586,
+   "desklib": 0.10379450768232346
+  },
+  {
+   "id": "A-travel-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.1619524359703064,
+   "modernbert": 0.026560621336102486,
+   "desklib": 0.29269102215766907
+  },
+  {
+   "id": "A-workplace-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9795068502426147,
+   "modernbert": 0.0033802136313170195,
+   "desklib": 0.5139370560646057
+  },
+  {
+   "id": "A-workplace-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.986138641834259,
+   "modernbert": 0.12208926677703857,
+   "desklib": 0.023090263828635216
+  },
+  {
+   "id": "B-cover_letter-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.95550936460495,
+   "modernbert": 0.335509717464447,
+   "desklib": 0.9174765348434448
+  },
+  {
+   "id": "A-workplace-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9437773823738098,
+   "modernbert": 0.0052332403138279915,
+   "desklib": 0.9404549598693848
+  },
+  {
+   "id": "A-workplace-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9960843324661255,
+   "modernbert": 0.0054451338946819305,
+   "desklib": 0.24040593206882477
+  },
+  {
+   "id": "B-email-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9996667504310608,
+   "modernbert": 0.0017181083094328642,
+   "desklib": 0.9778254628181458
+  },
+  {
+   "id": "B-cover_letter-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.8871883153915405,
+   "modernbert": 0.9922969937324524,
+   "desklib": 0.9979203343391418
+  },
+  {
+   "id": "B-cover_letter-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9996287822723389,
+   "modernbert": 0.0009263464598916471,
+   "desklib": 0.9975693821907043
+  },
+  {
+   "id": "B-cover_letter-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.26575374603271484,
+   "modernbert": 0.00344809889793396,
+   "desklib": 0.9256977438926697
+  },
+  {
+   "id": "B-email-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9949955940246582,
+   "modernbert": 0.0005856278585270047,
+   "desklib": 0.9802952408790588
+  },
+  {
+   "id": "B-email-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9999485015869141,
+   "modernbert": 0.0005195881240069866,
+   "desklib": 0.9996398687362671
+  },
+  {
+   "id": "B-email-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.997739315032959,
+   "modernbert": 0.0008384662796743214,
+   "desklib": 0.9998207688331604
+  },
+  {
+   "id": "B-essay-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.012730598449707031,
+   "modernbert": 0.0026624060701578856,
+   "desklib": 0.06370670348405838
+  },
+  {
+   "id": "B-essay-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.06242913007736206,
+   "modernbert": 0.001176649471744895,
+   "desklib": 0.023135138675570488
+  },
+  {
+   "id": "B-essay-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9639119505882263,
+   "modernbert": 0.004248305223882198,
+   "desklib": 0.04062468558549881
+  },
+  {
+   "id": "B-essay-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.1841152310371399,
+   "modernbert": 0.0010440312325954437,
+   "desklib": 0.6247552633285522
+  },
+  {
+   "id": "B-post-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.07555192708969116,
+   "modernbert": 0.0020148521289229393,
+   "desklib": 0.2212124913930893
+  },
+  {
+   "id": "B-post-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.6780773401260376,
+   "modernbert": 0.0012003342853859067,
+   "desklib": 0.9906608462333679
+  },
+  {
+   "id": "B-post-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.013991773128509521,
+   "modernbert": 0.0008056928054429591,
+   "desklib": 0.928095281124115
+  },
+  {
+   "id": "B-product-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.1148303747177124,
+   "modernbert": 0.9565873146057129,
+   "desklib": 0.48637866973876953
+  },
+  {
+   "id": "B-post-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9756386280059814,
+   "modernbert": 0.002316159661859274,
+   "desklib": 0.997718095779419
+  },
+  {
+   "id": "B-product-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9982110857963562,
+   "modernbert": 0.001860585412941873,
+   "desklib": 0.36956435441970825
+  },
+  {
+   "id": "B-product-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.44592463970184326,
+   "modernbert": 0.002940892241895199,
+   "desklib": 0.9640358686447144
+  },
+  {
+   "id": "B-product-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.0029091835021972656,
+   "modernbert": 0.07627646625041962,
+   "desklib": 0.6166911721229553
+  }
+ ]
+}

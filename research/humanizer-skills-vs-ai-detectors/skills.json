@@ -1,0 +1,56 @@
+[
+ {
+  "label": "blader-humanizer",
+  "upstream": "blader/humanizer",
+  "registry_version": "8",
+  "fetched_from": "https://app.decimal.ai/s/blader-humanizer@8/SKILL.md",
+  "licence_stated": "MIT",
+  "sha256": "ff22434af313abf1b517a1712abf08835410fe1d2deb7b6f2ee1ca8d7231aa60",
+  "bytes": 22139
+ },
+ {
+  "label": "brycewang-stanford-humanizer",
+  "upstream": "brycewang-stanford/humanizer",
+  "registry_version": "1",
+  "fetched_from": "https://app.decimal.ai/s/brycewang-stanford-humanizer@1/SKILL.md",
+  "licence_stated": "NOASSERTION",
+  "sha256": "ad2fb53afe3a145256bb15f747f1bb87fb3888b315b00d546ff230f41399efec",
+  "bytes": 5340
+ },
+ {
+  "label": "jdrhyne-humanizer",
+  "upstream": "jdrhyne/humanizer",
+  "registry_version": "1",
+  "fetched_from": "https://app.decimal.ai/s/jdrhyne-humanizer@1/SKILL.md",
+  "licence_stated": "MIT",
+  "sha256": "2a8a77e3654fb8e81f90d90bd59ac47bc983a668e9db874e0a5a0b3901c57a0a",
+  "bytes": 18148
+ },
+ {
+  "label": "nousresearch-humanizer",
+  "upstream": "nousresearch/humanizer",
+  "registry_version": "1",
+  "fetched_from": "https://app.decimal.ai/s/nousresearch-humanizer@1/SKILL.md",
+  "licence_stated": "MIT",
+  "sha256": "407b51a7c6334dcc06a96e3e779adedfab3a4aa82431b5ef5a772e80cfecd30c",
+  "bytes": 34594
+ },
+ {
+  "label": "prism-shadow-humanizer",
+  "upstream": "prism-shadow/humanizer",
+  "registry_version": "1",
+  "fetched_from": "https://app.decimal.ai/s/prism-shadow-humanizer@1/SKILL.md",
+  "licence_stated": "Apache-2.0",
+  "sha256": "4bb28cac3b676f19bdb6fbfaa3b7dd7b0f103042917e0f88abebe0f2efd669f3",
+  "bytes": 7696
+ },
+ {
+  "label": "samber-humanizer-en-asd-ste100",
+  "upstream": "samber/humanizer-en-asd-ste100",
+  "registry_version": "1",
+  "fetched_from": "https://app.decimal.ai/s/samber-humanizer-en-asd-ste100@1/SKILL.md",
+  "licence_stated": "MIT",
+  "sha256": "2c50bc2de62ce1b2a38d2ee297b9be1e5a8316fed7e3126398e645be4db2f398",
+  "bytes": 43018
+ }
+]

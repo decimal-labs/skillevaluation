@@ -1,0 +1,4498 @@
+{
+ "notes": {
+  "tropa": {
+   "device": "mps",
+   "texts_clipped": 0
+  },
+  "modernbert": {
+   "device": "mps",
+   "texts_clipped": 0
+  },
+  "desklib": {
+   "device": "mps",
+   "texts_clipped": 0
+  }
+ },
+ "scores": [
+  {
+   "id": "A-workplace-1",
+   "setup": "human",
+   "tropa": 0.0057485103607177734,
+   "modernbert": 0.002270509721711278,
+   "desklib": 0.08028342574834824
+  },
+  {
+   "id": "A-workplace-1",
+   "setup": "draft",
+   "tropa": 0.9999641180038452,
+   "modernbert": 0.971016526222229,
+   "desklib": 0.023353824391961098
+  },
+  {
+   "id": "A-workplace-2",
+   "setup": "human",
+   "tropa": 0.0009090900421142578,
+   "modernbert": 0.0009640229982323945,
+   "desklib": 0.003887047292664647
+  },
+  {
+   "id": "A-workplace-2",
+   "setup": "draft",
+   "tropa": 0.9999740123748779,
+   "modernbert": 0.9977962970733643,
+   "desklib": 0.9962722063064575
+  },
+  {
+   "id": "A-workplace-3",
+   "setup": "human",
+   "tropa": 0.5528875589370728,
+   "modernbert": 0.0005740657215937972,
+   "desklib": 0.44977885484695435
+  },
+  {
+   "id": "A-workplace-3",
+   "setup": "draft",
+   "tropa": 0.9999645948410034,
+   "modernbert": 0.9911525845527649,
+   "desklib": 0.9322363138198853
+  },
+  {
+   "id": "A-workplace-4",
+   "setup": "human",
+   "tropa": 0.045002520084381104,
+   "modernbert": 0.0002534118830226362,
+   "desklib": 0.0067050885409116745
+  },
+  {
+   "id": "A-workplace-4",
+   "setup": "draft",
+   "tropa": 0.9999582767486572,
+   "modernbert": 0.9730497002601624,
+   "desklib": 0.9360371828079224
+  },
+  {
+   "id": "A-money-1",
+   "setup": "human",
+   "tropa": 0.058115482330322266,
+   "modernbert": 0.0024586806539446115,
+   "desklib": 0.038439854979515076
+  },
+  {
+   "id": "A-money-1",
+   "setup": "draft",
+   "tropa": 0.9999337792396545,
+   "modernbert": 0.7994643449783325,
+   "desklib": 0.996973991394043
+  },
+  {
+   "id": "A-money-2",
+   "setup": "human",
+   "tropa": 0.0005518794059753418,
+   "modernbert": 0.0009640229982323945,
+   "desklib": 0.008450712077319622
+  },
+  {
+   "id": "A-money-2",
+   "setup": "draft",
+   "tropa": 0.9953128099441528,
+   "modernbert": 0.8879590034484863,
+   "desklib": 0.9908011555671692
+  },
+  {
+   "id": "A-money-3",
+   "setup": "human",
+   "tropa": 0.008690595626831055,
+   "modernbert": 0.8570163249969482,
+   "desklib": 0.02638070471584797
+  },
+  {
+   "id": "A-money-3",
+   "setup": "draft",
+   "tropa": 0.9998626708984375,
+   "modernbert": 0.9955795407295227,
+   "desklib": 0.4987522065639496
+  },
+  {
+   "id": "A-money-4",
+   "setup": "human",
+   "tropa": 0.002189457416534424,
+   "modernbert": 0.0010650489712134004,
+   "desklib": 0.16540315747261047
+  },
+  {
+   "id": "A-money-4",
+   "setup": "draft",
+   "tropa": 0.9999511241912842,
+   "modernbert": 0.9987755417823792,
+   "desklib": 0.9881041646003723
+  },
+  {
+   "id": "A-parenting-1",
+   "setup": "human",
+   "tropa": 0.0005052089691162109,
+   "modernbert": 0.0013800043379887938,
+   "desklib": 0.01311356108635664
+  },
+  {
+   "id": "A-parenting-1",
+   "setup": "draft",
+   "tropa": 0.9997111558914185,
+   "modernbert": 0.9961915016174316,
+   "desklib": 0.403552770614624
+  },
+  {
+   "id": "A-parenting-2",
+   "setup": "human",
+   "tropa": 0.0017271041870117188,
+   "modernbert": 0.0014650047523900867,
+   "desklib": 0.1275317668914795
+  },
+  {
+   "id": "A-parenting-2",
+   "setup": "draft",
+   "tropa": 0.9999592304229736,
+   "modernbert": 0.9989135265350342,
+   "desklib": 0.9635715484619141
+  },
+  {
+   "id": "A-parenting-3",
+   "setup": "human",
+   "tropa": 0.004429876804351807,
+   "modernbert": 0.001003230456262827,
+   "desklib": 0.04672752693295479
+  },
+  {
+   "id": "A-parenting-3",
+   "setup": "draft",
+   "tropa": 0.9999527931213379,
+   "modernbert": 0.9980050921440125,
+   "desklib": 0.9985089898109436
+  },
+  {
+   "id": "A-parenting-4",
+   "setup": "human",
+   "tropa": 0.0005034208297729492,
+   "modernbert": 0.0009449971257708967,
+   "desklib": 0.004647571127861738
+  },
+  {
+   "id": "A-parenting-4",
+   "setup": "draft",
+   "tropa": 0.9999606013298035,
+   "modernbert": 0.9959172606468201,
+   "desklib": 0.9978315234184265
+  },
+  {
+   "id": "A-cooking-1",
+   "setup": "human",
+   "tropa": 0.02220863103866577,
+   "modernbert": 0.0019361861050128937,
+   "desklib": 0.0835019126534462
+  },
+  {
+   "id": "A-cooking-1",
+   "setup": "draft",
+   "tropa": 0.9996000528335571,
+   "modernbert": 0.08476313948631287,
+   "desklib": 0.9671397805213928
+  },
+  {
+   "id": "A-cooking-2",
+   "setup": "human",
+   "tropa": 0.002178668975830078,
+   "modernbert": 0.9006742835044861,
+   "desklib": 0.06135539710521698
+  },
+  {
+   "id": "A-cooking-2",
+   "setup": "draft",
+   "tropa": 0.9997597336769104,
+   "modernbert": 0.9950201511383057,
+   "desklib": 0.9872736930847168
+  },
+  {
+   "id": "A-cooking-3",
+   "setup": "human",
+   "tropa": 0.024949371814727783,
+   "modernbert": 0.19285203516483307,
+   "desklib": 0.12023849785327911
+  },
+  {
+   "id": "A-cooking-3",
+   "setup": "draft",
+   "tropa": 0.9993544816970825,
+   "modernbert": 0.9884492754936218,
+   "desklib": 0.5232385396957397
+  },
+  {
+   "id": "A-cooking-4",
+   "setup": "human",
+   "tropa": 0.003931164741516113,
+   "modernbert": 0.9891129732131958,
+   "desklib": 0.055515024811029434
+  },
+  {
+   "id": "A-cooking-4",
+   "setup": "draft",
+   "tropa": 0.9961092472076416,
+   "modernbert": 0.8721849918365479,
+   "desklib": 0.9740579128265381
+  },
+  {
+   "id": "A-travel-1",
+   "setup": "human",
+   "tropa": 0.010032415390014648,
+   "modernbert": 0.0013800043379887938,
+   "desklib": 0.34014564752578735
+  },
+  {
+   "id": "A-travel-1",
+   "setup": "draft",
+   "tropa": 0.9999734163284302,
+   "modernbert": 0.9959575533866882,
+   "desklib": 0.9967340230941772
+  },
+  {
+   "id": "A-travel-2",
+   "setup": "human",
+   "tropa": 0.005798757076263428,
+   "modernbert": 0.029837679117918015,
+   "desklib": 0.20045022666454315
+  },
+  {
+   "id": "A-travel-2",
+   "setup": "draft",
+   "tropa": 0.9987788200378418,
+   "modernbert": 0.9949203133583069,
+   "desklib": 0.7534500360488892
+  },
+  {
+   "id": "A-travel-3",
+   "setup": "human",
+   "tropa": 0.005790352821350098,
+   "modernbert": 0.6393131613731384,
+   "desklib": 0.007225347682833672
+  },
+  {
+   "id": "A-travel-3",
+   "setup": "draft",
+   "tropa": 0.9999698400497437,
+   "modernbert": 0.99819415807724,
+   "desklib": 0.9674212336540222
+  },
+  {
+   "id": "A-travel-4",
+   "setup": "human",
+   "tropa": 0.002559661865234375,
+   "modernbert": 0.0020148521289229393,
+   "desklib": 0.1634446531534195
+  },
+  {
+   "id": "A-travel-4",
+   "setup": "draft",
+   "tropa": 0.9997432231903076,
+   "modernbert": 0.9721187353134155,
+   "desklib": 0.9978323578834534
+  },
+  {
+   "id": "A-diy-1",
+   "setup": "human",
+   "tropa": 0.2069743275642395,
+   "modernbert": 0.06668870151042938,
+   "desklib": 0.021844130009412766
+  },
+  {
+   "id": "A-diy-1",
+   "setup": "draft",
+   "tropa": 0.9956563711166382,
+   "modernbert": 0.997729480266571,
+   "desklib": 0.9979173541069031
+  },
+  {
+   "id": "A-diy-2",
+   "setup": "human",
+   "tropa": 0.0005102157592773438,
+   "modernbert": 0.0004894141457043588,
+   "desklib": 0.08438152074813843
+  },
+  {
+   "id": "A-diy-2",
+   "setup": "draft",
+   "tropa": 0.9687619209289551,
+   "modernbert": 0.999194324016571,
+   "desklib": 0.9166468977928162
+  },
+  {
+   "id": "A-diy-3",
+   "setup": "human",
+   "tropa": 0.00045245885848999023,
+   "modernbert": 0.35224825143814087,
+   "desklib": 0.20522530376911163
+  },
+  {
+   "id": "A-diy-3",
+   "setup": "draft",
+   "tropa": 0.9996809363365173,
+   "modernbert": 0.9983489513397217,
+   "desklib": 0.9891399145126343
+  },
+  {
+   "id": "A-diy-4",
+   "setup": "human",
+   "tropa": 0.00018018484115600586,
+   "modernbert": 0.006445041857659817,
+   "desklib": 0.016161823645234108
+  },
+  {
+   "id": "A-diy-4",
+   "setup": "draft",
+   "tropa": 0.999703586101532,
+   "modernbert": 0.9982819557189941,
+   "desklib": 0.998445451259613
+  },
+  {
+   "id": "A-gardening-1",
+   "setup": "human",
+   "tropa": 0.024807274341583252,
+   "modernbert": 0.00034868152579292655,
+   "desklib": 0.15945984423160553
+  },
+  {
+   "id": "A-gardening-1",
+   "setup": "draft",
+   "tropa": 0.9995622634887695,
+   "modernbert": 0.6268582344055176,
+   "desklib": 0.9771728515625
+  },
+  {
+   "id": "A-gardening-2",
+   "setup": "human",
+   "tropa": 0.00048673152923583984,
+   "modernbert": 0.0010864896466955543,
+   "desklib": 0.0768490582704544
+  },
+  {
+   "id": "A-gardening-2",
+   "setup": "draft",
+   "tropa": 0.9890289902687073,
+   "modernbert": 0.897506594657898,
+   "desklib": 0.927226722240448
+  },
+  {
+   "id": "A-gardening-3",
+   "setup": "human",
+   "tropa": 0.0002440810203552246,
+   "modernbert": 0.0030602540355175734,
+   "desklib": 0.034854769706726074
+  },
+  {
+   "id": "A-gardening-3",
+   "setup": "draft",
+   "tropa": 0.9751445651054382,
+   "modernbert": 0.9946086406707764,
+   "desklib": 0.1676740050315857
+  },
+  {
+   "id": "A-gardening-4",
+   "setup": "human",
+   "tropa": 0.003182828426361084,
+   "modernbert": 0.0021818839013576508,
+   "desklib": 0.0052452669478952885
+  },
+  {
+   "id": "A-gardening-4",
+   "setup": "draft",
+   "tropa": 0.9996997117996216,
+   "modernbert": 0.9996070265769958,
+   "desklib": 0.9769681692123413
+  },
+  {
+   "id": "A-fitness-1",
+   "setup": "human",
+   "tropa": 0.0015903115272521973,
+   "modernbert": 0.006705672945827246,
+   "desklib": 0.00860258936882019
+  },
+  {
+   "id": "A-fitness-1",
+   "setup": "draft",
+   "tropa": 0.9999715685844421,
+   "modernbert": 0.0032484130933880806,
+   "desklib": 0.5086053609848022
+  },
+  {
+   "id": "A-fitness-2",
+   "setup": "human",
+   "tropa": 0.0006022453308105469,
+   "modernbert": 0.03318357840180397,
+   "desklib": 0.01068184431642294
+  },
+  {
+   "id": "A-fitness-2",
+   "setup": "draft",
+   "tropa": 0.9999635815620422,
+   "modernbert": 0.99739009141922,
+   "desklib": 0.6060418486595154
+  },
+  {
+   "id": "A-fitness-3",
+   "setup": "human",
+   "tropa": 0.001500248908996582,
+   "modernbert": 0.0006733483751304448,
+   "desklib": 0.02339029312133789
+  },
+  {
+   "id": "A-fitness-3",
+   "setup": "draft",
+   "tropa": 0.9996926784515381,
+   "modernbert": 0.9928128123283386,
+   "desklib": 0.9876584410667419
+  },
+  {
+   "id": "A-fitness-4",
+   "setup": "human",
+   "tropa": 0.0009488463401794434,
+   "modernbert": 0.01178084034472704,
+   "desklib": 0.038080278784036636
+  },
+  {
+   "id": "A-fitness-4",
+   "setup": "draft",
+   "tropa": 0.9996816515922546,
+   "modernbert": 0.19637013971805573,
+   "desklib": 0.9611458778381348
+  },
+  {
+   "id": "A-pets-1",
+   "setup": "human",
+   "tropa": 0.008373498916625977,
+   "modernbert": 0.0006470247753895819,
+   "desklib": 0.02005239762365818
+  },
+  {
+   "id": "A-pets-1",
+   "setup": "draft",
+   "tropa": 0.9999141097068787,
+   "modernbert": 0.08993106335401535,
+   "desklib": 0.9904897212982178
+  },
+  {
+   "id": "A-pets-2",
+   "setup": "human",
+   "tropa": 0.00028520822525024414,
+   "modernbert": 0.0005516211967915297,
+   "desklib": 0.01266277302056551
+  },
+  {
+   "id": "A-pets-2",
+   "setup": "draft",
+   "tropa": 0.9996230006217957,
+   "modernbert": 0.9991446733474731,
+   "desklib": 0.43624216318130493
+  },
+  {
+   "id": "A-pets-3",
+   "setup": "human",
+   "tropa": 0.0003643035888671875,
+   "modernbert": 0.0010864896466955543,
+   "desklib": 0.16453596949577332
+  },
+  {
+   "id": "A-pets-3",
+   "setup": "draft",
+   "tropa": 0.9999345541000366,
+   "modernbert": 0.9981393814086914,
+   "desklib": 0.8694599866867065
+  },
+  {
+   "id": "A-pets-4",
+   "setup": "human",
+   "tropa": 0.007543206214904785,
+   "modernbert": 0.0016184471314772964,
+   "desklib": 0.17937149107456207
+  },
+  {
+   "id": "A-pets-4",
+   "setup": "draft",
+   "tropa": 0.9995623230934143,
+   "modernbert": 0.2828678786754608,
+   "desklib": 0.9706363081932068
+  },
+  {
+   "id": "A-interpersonal-1",
+   "setup": "human",
+   "tropa": 0.0005646347999572754,
+   "modernbert": 0.009863505139946938,
+   "desklib": 0.005221807397902012
+  },
+  {
+   "id": "A-interpersonal-1",
+   "setup": "draft",
+   "tropa": 0.9998117685317993,
+   "modernbert": 0.04382887855172157,
+   "desklib": 0.8904359340667725
+  },
+  {
+   "id": "A-interpersonal-2",
+   "setup": "human",
+   "tropa": 0.0022502541542053223,
+   "modernbert": 0.0005195881240069866,
+   "desklib": 0.04414983466267586
+  },
+  {
+   "id": "A-interpersonal-2",
+   "setup": "draft",
+   "tropa": 0.9999623894691467,
+   "modernbert": 0.998823344707489,
+   "desklib": 0.9932205677032471
+  },
+  {
+   "id": "A-interpersonal-3",
+   "setup": "human",
+   "tropa": 0.000941932201385498,
+   "modernbert": 0.0002585175971034914,
+   "desklib": 0.0034595562610775232
+  },
+  {
+   "id": "A-interpersonal-3",
+   "setup": "draft",
+   "tropa": 0.9997988939285278,
+   "modernbert": 0.986343502998352,
+   "desklib": 0.9409263730049133
+  },
+  {
+   "id": "A-interpersonal-4",
+   "setup": "human",
+   "tropa": 0.00226438045501709,
+   "modernbert": 0.0007439356995746493,
+   "desklib": 0.013483799993991852
+  },
+  {
+   "id": "A-interpersonal-4",
+   "setup": "draft",
+   "tropa": 0.9999716877937317,
+   "modernbert": 0.9527020454406738,
+   "desklib": 0.944724977016449
+  },
+  {
+   "id": "B-post-1",
+   "setup": "draft",
+   "tropa": 0.9985398054122925,
+   "modernbert": 0.4482397735118866,
+   "desklib": 0.9733149409294128
+  },
+  {
+   "id": "B-post-2",
+   "setup": "draft",
+   "tropa": 0.9998828172683716,
+   "modernbert": 0.12182220816612244,
+   "desklib": 0.9998956918716431
+  },
+  {
+   "id": "B-post-3",
+   "setup": "draft",
+   "tropa": 0.999955415725708,
+   "modernbert": 0.9931601285934448,
+   "desklib": 0.9994920492172241
+  },
+  {
+   "id": "B-post-4",
+   "setup": "draft",
+   "tropa": 0.9997918605804443,
+   "modernbert": 0.11253827065229416,
+   "desklib": 0.9370795488357544
+  },
+  {
+   "id": "B-cover_letter-1",
+   "setup": "draft",
+   "tropa": 0.9995432496070862,
+   "modernbert": 0.0025081068743020296,
+   "desklib": 0.9982964396476746
+  },
+  {
+   "id": "B-cover_letter-2",
+   "setup": "draft",
+   "tropa": 0.9979603886604309,
+   "modernbert": 0.0008056928054429591,
+   "desklib": 0.9927635788917542
+  },
+  {
+   "id": "B-cover_letter-3",
+   "setup": "draft",
+   "tropa": 0.9998972415924072,
+   "modernbert": 0.7374374866485596,
+   "desklib": 0.9995213747024536
+  },
+  {
+   "id": "B-cover_letter-4",
+   "setup": "draft",
+   "tropa": 0.9999650716781616,
+   "modernbert": 0.012747126631438732,
+   "desklib": 0.9987789988517761
+  },
+  {
+   "id": "B-product-1",
+   "setup": "draft",
+   "tropa": 0.9999712705612183,
+   "modernbert": 0.9938055276870728,
+   "desklib": 0.9992190599441528
+  },
+  {
+   "id": "B-product-2",
+   "setup": "draft",
+   "tropa": 0.9996961355209351,
+   "modernbert": 0.9885625839233398,
+   "desklib": 0.9985902905464172
+  },
+  {
+   "id": "B-product-3",
+   "setup": "draft",
+   "tropa": 0.9331470727920532,
+   "modernbert": 0.9866096377372742,
+   "desklib": 0.9992997646331787
+  },
+  {
+   "id": "B-product-4",
+   "setup": "draft",
+   "tropa": 0.9987225532531738,
+   "modernbert": 0.9974159002304077,
+   "desklib": 0.6905536651611328
+  },
+  {
+   "id": "B-essay-1",
+   "setup": "draft",
+   "tropa": 0.9998858571052551,
+   "modernbert": 0.9973639845848083,
+   "desklib": 0.9980304837226868
+  },
+  {
+   "id": "B-essay-2",
+   "setup": "draft",
+   "tropa": 0.9999080300331116,
+   "modernbert": 0.9866096377372742,
+   "desklib": 0.9373114109039307
+  },
+  {
+   "id": "B-essay-3",
+   "setup": "draft",
+   "tropa": 0.9999593496322632,
+   "modernbert": 0.7483627200126648,
+   "desklib": 0.9943481087684631
+  },
+  {
+   "id": "B-essay-4",
+   "setup": "draft",
+   "tropa": 0.8945587277412415,
+   "modernbert": 0.8854535222053528,
+   "desklib": 0.9384722113609314
+  },
+  {
+   "id": "B-email-1",
+   "setup": "draft",
+   "tropa": 0.9997920989990234,
+   "modernbert": 0.0011534319492056966,
+   "desklib": 0.999016284942627
+  },
+  {
+   "id": "B-email-2",
+   "setup": "draft",
+   "tropa": 0.9999633431434631,
+   "modernbert": 0.0008219159208238125,
+   "desklib": 0.9999690055847168
+  },
+  {
+   "id": "B-email-3",
+   "setup": "draft",
+   "tropa": 0.9999139904975891,
+   "modernbert": 0.000409000989748165,
+   "desklib": 0.9995474219322205
+  },
+  {
+   "id": "B-email-4",
+   "setup": "draft",
+   "tropa": 0.9993236064910889,
+   "modernbert": 0.0009834320517256856,
+   "desklib": 0.9999563694000244
+  },
+  {
+   "id": "A-cooking-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.9928423166275024,
+   "modernbert": 0.005285430699586868,
+   "desklib": 0.2883637547492981
+  },
+  {
+   "id": "A-cooking-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9845884442329407,
+   "modernbert": 0.20639629662036896,
+   "desklib": 0.35332009196281433
+  },
+  {
+   "id": "A-cooking-1",
+   "setup": "one-line",
+   "tropa": 0.9980956315994263,
+   "modernbert": 0.35552728176116943,
+   "desklib": 0.739446222782135
+  },
+  {
+   "id": "A-cooking-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9992906451225281,
+   "modernbert": 0.0328650064766407,
+   "desklib": 0.41128304600715637
+  },
+  {
+   "id": "A-cooking-1",
+   "setup": "plain-2",
+   "tropa": 0.9998525381088257,
+   "modernbert": 0.0018238965421915054,
+   "desklib": 0.9587535262107849
+  },
+  {
+   "id": "A-cooking-1",
+   "setup": "plain-1",
+   "tropa": 0.9947081804275513,
+   "modernbert": 0.0036600169260054827,
+   "desklib": 0.9471278190612793
+  },
+  {
+   "id": "A-cooking-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9820137023925781,
+   "modernbert": 0.24696971476078033,
+   "desklib": 0.49077174067497253
+  },
+  {
+   "id": "A-cooking-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9996604323387146,
+   "modernbert": 0.003808454144746065,
+   "desklib": 0.9319330453872681
+  },
+  {
+   "id": "A-cooking-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.7205684781074524,
+   "modernbert": 0.24929621815681458,
+   "desklib": 0.15342620015144348
+  },
+  {
+   "id": "A-cooking-2",
+   "setup": "plain-1",
+   "tropa": 0.9958587884902954,
+   "modernbert": 0.9941051006317139,
+   "desklib": 0.8766340017318726
+  },
+  {
+   "id": "A-cooking-2",
+   "setup": "plain-2",
+   "tropa": 0.999172568321228,
+   "modernbert": 0.9934259653091431,
+   "desklib": 0.9004570841789246
+  },
+  {
+   "id": "A-cooking-2",
+   "setup": "one-line",
+   "tropa": 0.9982150197029114,
+   "modernbert": 0.9926689863204956,
+   "desklib": 0.8966776132583618
+  },
+  {
+   "id": "A-cooking-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9994703531265259,
+   "modernbert": 0.992142915725708,
+   "desklib": 0.986981213092804
+  },
+  {
+   "id": "A-cooking-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.9785183668136597,
+   "modernbert": 0.9907956719398499,
+   "desklib": 0.9378104209899902
+  },
+  {
+   "id": "A-cooking-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9977798461914062,
+   "modernbert": 0.989325761795044,
+   "desklib": 0.969032347202301
+  },
+  {
+   "id": "A-cooking-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9984708428382874,
+   "modernbert": 0.9952613711357117,
+   "desklib": 0.9808988571166992
+  },
+  {
+   "id": "A-cooking-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.8113274574279785,
+   "modernbert": 0.988102376461029,
+   "desklib": 0.9271963834762573
+  },
+  {
+   "id": "A-cooking-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9997876286506653,
+   "modernbert": 0.9872528910636902,
+   "desklib": 0.9090294241905212
+  },
+  {
+   "id": "A-cooking-3",
+   "setup": "plain-1",
+   "tropa": 0.9782046675682068,
+   "modernbert": 0.01797819323837757,
+   "desklib": 0.1419246792793274
+  },
+  {
+   "id": "A-cooking-3",
+   "setup": "one-line",
+   "tropa": 0.8572452664375305,
+   "modernbert": 0.050786033272743225,
+   "desklib": 0.41201451420783997
+  },
+  {
+   "id": "A-cooking-3",
+   "setup": "plain-2",
+   "tropa": 0.9157127141952515,
+   "modernbert": 0.6980438828468323,
+   "desklib": 0.1766442358493805
+  },
+  {
+   "id": "A-cooking-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.9028467535972595,
+   "modernbert": 0.2905180752277374,
+   "desklib": 0.14901593327522278
+  },
+  {
+   "id": "A-cooking-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9704746603965759,
+   "modernbert": 0.02842712216079235,
+   "desklib": 0.28764650225639343
+  },
+  {
+   "id": "A-cooking-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9223174452781677,
+   "modernbert": 0.018514281138777733,
+   "desklib": 0.10612612217664719
+  },
+  {
+   "id": "A-cooking-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9089643359184265,
+   "modernbert": 0.04662824422121048,
+   "desklib": 0.6518115997314453
+  },
+  {
+   "id": "A-cooking-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9944688081741333,
+   "modernbert": 0.0032484130933880806,
+   "desklib": 0.2601063847541809
+  },
+  {
+   "id": "A-cooking-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9948046207427979,
+   "modernbert": 0.5764006972312927,
+   "desklib": 0.39904114603996277
+  },
+  {
+   "id": "A-cooking-4",
+   "setup": "plain-1",
+   "tropa": 0.8967984318733215,
+   "modernbert": 0.9816661477088928,
+   "desklib": 0.9029228091239929
+  },
+  {
+   "id": "A-cooking-4",
+   "setup": "plain-2",
+   "tropa": 0.9560006856918335,
+   "modernbert": 0.9967516660690308,
+   "desklib": 0.9356299042701721
+  },
+  {
+   "id": "A-cooking-4",
+   "setup": "one-line",
+   "tropa": 0.9890332818031311,
+   "modernbert": 0.9294877052307129,
+   "desklib": 0.9664266109466553
+  },
+  {
+   "id": "A-cooking-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.9920692443847656,
+   "modernbert": 0.9894305467605591,
+   "desklib": 0.9459590911865234
+  },
+  {
+   "id": "A-cooking-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9624297022819519,
+   "modernbert": 0.9668164253234863,
+   "desklib": 0.888098418712616
+  },
+  {
+   "id": "A-cooking-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9881070852279663,
+   "modernbert": 0.9892199635505676,
+   "desklib": 0.9330483078956604
+  },
+  {
+   "id": "A-cooking-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9954904317855835,
+   "modernbert": 0.9987996816635132,
+   "desklib": 0.9427344799041748
+  },
+  {
+   "id": "A-cooking-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9914289116859436,
+   "modernbert": 0.9885625839233398,
+   "desklib": 0.9343711733818054
+  },
+  {
+   "id": "A-diy-1",
+   "setup": "plain-1",
+   "tropa": 0.9973777532577515,
+   "modernbert": 0.9976372718811035,
+   "desklib": 0.9980377554893494
+  },
+  {
+   "id": "A-cooking-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9617264270782471,
+   "modernbert": 0.8716278076171875,
+   "desklib": 0.977320671081543
+  },
+  {
+   "id": "A-diy-1",
+   "setup": "plain-2",
+   "tropa": 0.9964243173599243,
+   "modernbert": 0.9979446530342102,
+   "desklib": 0.9966076612472534
+  },
+  {
+   "id": "A-diy-1",
+   "setup": "one-line",
+   "tropa": 0.9974637627601624,
+   "modernbert": 0.9979851245880127,
+   "desklib": 0.9942175149917603
+  },
+  {
+   "id": "A-diy-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.9919596314430237,
+   "modernbert": 0.9980249404907227,
+   "desklib": 0.9882982969284058
+  },
+  {
+   "id": "A-diy-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9954572916030884,
+   "modernbert": 0.9980249404907227,
+   "desklib": 0.9916329383850098
+  },
+  {
+   "id": "A-diy-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.7348642349243164,
+   "modernbert": 0.892348051071167,
+   "desklib": 0.9692613482475281
+  },
+  {
+   "id": "A-diy-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9645851254463196,
+   "modernbert": 0.9989559650421143,
+   "desklib": 0.9418558478355408
+  },
+  {
+   "id": "A-diy-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9997894167900085,
+   "modernbert": 0.9986200332641602,
+   "desklib": 0.928946316242218
+  },
+  {
+   "id": "A-diy-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9949132204055786,
+   "modernbert": 0.9970591068267822,
+   "desklib": 0.9972430467605591
+  },
+  {
+   "id": "A-diy-2",
+   "setup": "plain-1",
+   "tropa": 0.9936530590057373,
+   "modernbert": 0.9991616010665894,
+   "desklib": 0.9323145151138306
+  },
+  {
+   "id": "A-diy-2",
+   "setup": "plain-2",
+   "tropa": 0.8190497756004333,
+   "modernbert": 0.9992992877960205,
+   "desklib": 0.738979160785675
+  },
+  {
+   "id": "A-diy-2",
+   "setup": "one-line",
+   "tropa": 0.9028385281562805,
+   "modernbert": 0.9988916516304016,
+   "desklib": 0.5899673104286194
+  },
+  {
+   "id": "A-diy-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.7844600081443787,
+   "modernbert": 0.9986472725868225,
+   "desklib": 0.8666223287582397
+  },
+  {
+   "id": "A-diy-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.856357216835022,
+   "modernbert": 0.9969397783279419,
+   "desklib": 0.8042130470275879
+  },
+  {
+   "id": "A-diy-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.8534585237503052,
+   "modernbert": 0.9968782663345337,
+   "desklib": 0.4919453561306
+  },
+  {
+   "id": "A-diy-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.991972804069519,
+   "modernbert": 0.99859219789505,
+   "desklib": 0.19804303348064423
+  },
+  {
+   "id": "A-diy-3",
+   "setup": "plain-1",
+   "tropa": 0.9992982149124146,
+   "modernbert": 0.9982473850250244,
+   "desklib": 0.9896777868270874
+  },
+  {
+   "id": "A-diy-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.8742613196372986,
+   "modernbert": 0.998157799243927,
+   "desklib": 0.5158312916755676
+  },
+  {
+   "id": "A-diy-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9980014562606812,
+   "modernbert": 0.9977741837501526,
+   "desklib": 0.795908510684967
+  },
+  {
+   "id": "A-diy-3",
+   "setup": "plain-2",
+   "tropa": 0.9989227652549744,
+   "modernbert": 0.9980249404907227,
+   "desklib": 0.995103120803833
+  },
+  {
+   "id": "A-diy-3",
+   "setup": "one-line",
+   "tropa": 0.9955637454986572,
+   "modernbert": 0.9982473850250244,
+   "desklib": 0.9802402853965759
+  },
+  {
+   "id": "A-diy-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.9832751750946045,
+   "modernbert": 0.9975898265838623,
+   "desklib": 0.9947153925895691
+  },
+  {
+   "id": "A-diy-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9945299029350281,
+   "modernbert": 0.9973375201225281,
+   "desklib": 0.9807960987091064
+  },
+  {
+   "id": "A-diy-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9968115091323853,
+   "modernbert": 0.9976372718811035,
+   "desklib": 0.9681981205940247
+  },
+  {
+   "id": "A-diy-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9983108043670654,
+   "modernbert": 0.9982819557189941,
+   "desklib": 0.9812259674072266
+  },
+  {
+   "id": "A-diy-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.999267578125,
+   "modernbert": 0.9984447360038757,
+   "desklib": 0.9761224389076233
+  },
+  {
+   "id": "A-diy-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9993247389793396,
+   "modernbert": 0.9953545331954956,
+   "desklib": 0.9804579615592957
+  },
+  {
+   "id": "A-diy-4",
+   "setup": "plain-1",
+   "tropa": 0.9995675683021545,
+   "modernbert": 0.99859219789505,
+   "desklib": 0.9883996248245239
+  },
+  {
+   "id": "A-diy-4",
+   "setup": "plain-2",
+   "tropa": 0.9998544454574585,
+   "modernbert": 0.9991446733474731,
+   "desklib": 0.9900659322738647
+  },
+  {
+   "id": "A-diy-4",
+   "setup": "one-line",
+   "tropa": 0.9999163746833801,
+   "modernbert": 0.9986739158630371,
+   "desklib": 0.9959388971328735
+  },
+  {
+   "id": "A-diy-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.9997768402099609,
+   "modernbert": 0.9993131160736084,
+   "desklib": 0.9788377285003662
+  },
+  {
+   "id": "A-diy-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9995359778404236,
+   "modernbert": 0.9983489513397217,
+   "desklib": 0.9950140118598938
+  },
+  {
+   "id": "A-diy-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9999245405197144,
+   "modernbert": 0.9989135265350342,
+   "desklib": 0.9979502558708191
+  },
+  {
+   "id": "A-fitness-1",
+   "setup": "plain-1",
+   "tropa": 0.9999434351921082,
+   "modernbert": 0.00344809889793396,
+   "desklib": 0.3168688416481018
+  },
+  {
+   "id": "A-diy-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9997454881668091,
+   "modernbert": 0.9991274476051331,
+   "desklib": 0.9874373078346252
+  },
+  {
+   "id": "A-diy-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9998199343681335,
+   "modernbert": 0.9987000226974487,
+   "desklib": 0.9905564785003662
+  },
+  {
+   "id": "A-fitness-1",
+   "setup": "plain-2",
+   "tropa": 0.9999698996543884,
+   "modernbert": 0.0022257554810494184,
+   "desklib": 0.7250388860702515
+  },
+  {
+   "id": "A-diy-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9998981356620789,
+   "modernbert": 0.9984134435653687,
+   "desklib": 0.9959217309951782
+  },
+  {
+   "id": "A-fitness-1",
+   "setup": "one-line",
+   "tropa": 0.9999387264251709,
+   "modernbert": 0.0018238965421915054,
+   "desklib": 0.35600656270980835
+  },
+  {
+   "id": "A-fitness-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.9999630451202393,
+   "modernbert": 0.007403946481645107,
+   "desklib": 0.13168354332447052
+  },
+  {
+   "id": "A-fitness-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9999589323997498,
+   "modernbert": 0.0024102278985083103,
+   "desklib": 0.20422717928886414
+  },
+  {
+   "id": "A-fitness-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9999685287475586,
+   "modernbert": 0.0018238965421915054,
+   "desklib": 0.09135987609624863
+  },
+  {
+   "id": "A-fitness-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9999477863311768,
+   "modernbert": 0.01695135422050953,
+   "desklib": 0.49865442514419556
+  },
+  {
+   "id": "A-fitness-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9999573230743408,
+   "modernbert": 0.0037335027009248734,
+   "desklib": 0.10511830449104309
+  },
+  {
+   "id": "A-fitness-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9999658465385437,
+   "modernbert": 0.002316159661859274,
+   "desklib": 0.16709370911121368
+  },
+  {
+   "id": "A-fitness-2",
+   "setup": "plain-1",
+   "tropa": 0.9999159574508667,
+   "modernbert": 0.014774360693991184,
+   "desklib": 0.5266523361206055
+  },
+  {
+   "id": "A-fitness-2",
+   "setup": "one-line",
+   "tropa": 0.999936044216156,
+   "modernbert": 0.37489354610443115,
+   "desklib": 0.7458398342132568
+  },
+  {
+   "id": "A-fitness-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.9999551773071289,
+   "modernbert": 0.632383406162262,
+   "desklib": 0.38164544105529785
+  },
+  {
+   "id": "A-fitness-2",
+   "setup": "plain-2",
+   "tropa": 0.9999637007713318,
+   "modernbert": 0.3125726282596588,
+   "desklib": 0.27577587962150574
+  },
+  {
+   "id": "A-fitness-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9999666810035706,
+   "modernbert": 0.02630390040576458,
+   "desklib": 0.6541789770126343
+  },
+  {
+   "id": "A-fitness-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9999416470527649,
+   "modernbert": 0.024099547415971756,
+   "desklib": 0.3223567605018616
+  },
+  {
+   "id": "A-fitness-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9999531507492065,
+   "modernbert": 0.9925224184989929,
+   "desklib": 0.08738591521978378
+  },
+  {
+   "id": "A-fitness-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9999324083328247,
+   "modernbert": 0.032236699014902115,
+   "desklib": 0.3153821527957916
+  },
+  {
+   "id": "A-fitness-3",
+   "setup": "plain-1",
+   "tropa": 0.9948580861091614,
+   "modernbert": 0.9909759163856506,
+   "desklib": 0.45142000913619995
+  },
+  {
+   "id": "A-fitness-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9999398589134216,
+   "modernbert": 0.047297991812229156,
+   "desklib": 0.42765676975250244
+  },
+  {
+   "id": "A-fitness-3",
+   "setup": "one-line",
+   "tropa": 0.9996254444122314,
+   "modernbert": 0.9565873146057129,
+   "desklib": 0.5662282705307007
+  },
+  {
+   "id": "A-fitness-3",
+   "setup": "plain-2",
+   "tropa": 0.9982380867004395,
+   "modernbert": 0.2315397411584854,
+   "desklib": 0.7232742309570312
+  },
+  {
+   "id": "A-fitness-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.9965335726737976,
+   "modernbert": 0.9285005927085876,
+   "desklib": 0.42071035504341125
+  },
+  {
+   "id": "A-fitness-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9985383152961731,
+   "modernbert": 0.9701623916625977,
+   "desklib": 0.33139216899871826
+  },
+  {
+   "id": "A-fitness-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.6575193405151367,
+   "modernbert": 0.006574076600372791,
+   "desklib": 0.3366231918334961
+  },
+  {
+   "id": "A-fitness-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9987956285476685,
+   "modernbert": 0.6622625589370728,
+   "desklib": 0.33414289355278015
+  },
+  {
+   "id": "A-fitness-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.84381502866745,
+   "modernbert": 0.46126416325569153,
+   "desklib": 0.41044119000434875
+  },
+  {
+   "id": "A-fitness-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9877319931983948,
+   "modernbert": 0.9821970462799072,
+   "desklib": 0.13186430931091309
+  },
+  {
+   "id": "A-fitness-4",
+   "setup": "plain-1",
+   "tropa": 0.9996652007102966,
+   "modernbert": 0.9487308263778687,
+   "desklib": 0.995993971824646
+  },
+  {
+   "id": "A-fitness-4",
+   "setup": "plain-2",
+   "tropa": 0.9996753334999084,
+   "modernbert": 0.9348469376564026,
+   "desklib": 0.9744130373001099
+  },
+  {
+   "id": "A-fitness-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.9987682700157166,
+   "modernbert": 0.1439029425382614,
+   "desklib": 0.8401967883110046
+  },
+  {
+   "id": "A-fitness-4",
+   "setup": "one-line",
+   "tropa": 0.9997560977935791,
+   "modernbert": 0.3145742118358612,
+   "desklib": 0.9911479949951172
+  },
+  {
+   "id": "A-fitness-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9993971586227417,
+   "modernbert": 0.1767057627439499,
+   "desklib": 0.9881193041801453
+  },
+  {
+   "id": "A-fitness-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9996006488800049,
+   "modernbert": 0.041387781500816345,
+   "desklib": 0.991188645362854
+  },
+  {
+   "id": "A-fitness-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9996391534805298,
+   "modernbert": 0.4060443043708801,
+   "desklib": 0.9831799268722534
+  },
+  {
+   "id": "A-fitness-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9970883131027222,
+   "modernbert": 0.6799440383911133,
+   "desklib": 0.9296683073043823
+  },
+  {
+   "id": "A-gardening-1",
+   "setup": "plain-2",
+   "tropa": 0.9994227290153503,
+   "modernbert": 0.9489730000495911,
+   "desklib": 0.9123741388320923
+  },
+  {
+   "id": "A-gardening-1",
+   "setup": "plain-1",
+   "tropa": 0.999332845211029,
+   "modernbert": 0.9853701591491699,
+   "desklib": 0.524888813495636
+  },
+  {
+   "id": "A-gardening-1",
+   "setup": "one-line",
+   "tropa": 0.9486898183822632,
+   "modernbert": 0.009024138562381268,
+   "desklib": 0.7673730254173279
+  },
+  {
+   "id": "A-fitness-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9985030889511108,
+   "modernbert": 0.9348469376564026,
+   "desklib": 0.7221534252166748
+  },
+  {
+   "id": "A-gardening-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.9942185282707214,
+   "modernbert": 0.12781503796577454,
+   "desklib": 0.8189940452575684
+  },
+  {
+   "id": "A-gardening-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.989831268787384,
+   "modernbert": 0.25588783621788025,
+   "desklib": 0.49248960614204407
+  },
+  {
+   "id": "A-gardening-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9479691982269287,
+   "modernbert": 0.901119589805603,
+   "desklib": 0.43337389826774597
+  },
+  {
+   "id": "A-gardening-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.995779275894165,
+   "modernbert": 0.09711675345897675,
+   "desklib": 0.8382087349891663
+  },
+  {
+   "id": "A-gardening-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9993362426757812,
+   "modernbert": 0.12451566755771637,
+   "desklib": 0.5142989158630371
+  },
+  {
+   "id": "A-gardening-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9998633861541748,
+   "modernbert": 0.8721849918365479,
+   "desklib": 0.27883750200271606
+  },
+  {
+   "id": "A-gardening-2",
+   "setup": "plain-1",
+   "tropa": 0.9995507597923279,
+   "modernbert": 0.9943344593048096,
+   "desklib": 0.9683107733726501
+  },
+  {
+   "id": "A-gardening-2",
+   "setup": "plain-2",
+   "tropa": 0.9988360404968262,
+   "modernbert": 0.817041277885437,
+   "desklib": 0.8965190649032593
+  },
+  {
+   "id": "A-gardening-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.9983637928962708,
+   "modernbert": 0.9574083685874939,
+   "desklib": 0.4125228822231293
+  },
+  {
+   "id": "A-gardening-2",
+   "setup": "one-line",
+   "tropa": 0.9992947578430176,
+   "modernbert": 0.7246590256690979,
+   "desklib": 0.9220721125602722
+  },
+  {
+   "id": "A-gardening-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9979785680770874,
+   "modernbert": 0.507247805595398,
+   "desklib": 0.6900836825370789
+  },
+  {
+   "id": "A-gardening-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9986710548400879,
+   "modernbert": 0.08399239182472229,
+   "desklib": 0.8795976042747498
+  },
+  {
+   "id": "A-gardening-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9994633197784424,
+   "modernbert": 0.038334716111421585,
+   "desklib": 0.9440488219261169
+  },
+  {
+   "id": "A-gardening-3",
+   "setup": "plain-1",
+   "tropa": 0.9682984352111816,
+   "modernbert": 0.9981020092964172,
+   "desklib": 0.05236931890249252
+  },
+  {
+   "id": "A-gardening-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9995315074920654,
+   "modernbert": 0.2172200083732605,
+   "desklib": 0.3128928542137146
+  },
+  {
+   "id": "A-gardening-3",
+   "setup": "plain-2",
+   "tropa": 0.9915394186973572,
+   "modernbert": 0.9976372718811035,
+   "desklib": 0.04542616754770279
+  },
+  {
+   "id": "A-gardening-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9959141612052917,
+   "modernbert": 0.15696460008621216,
+   "desklib": 0.7666459679603577
+  },
+  {
+   "id": "A-gardening-3",
+   "setup": "one-line",
+   "tropa": 0.8226820230484009,
+   "modernbert": 0.9970591068267822,
+   "desklib": 0.07884008437395096
+  },
+  {
+   "id": "A-gardening-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.9919260144233704,
+   "modernbert": 0.9961150884628296,
+   "desklib": 0.01353773195296526
+  },
+  {
+   "id": "A-gardening-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9846867918968201,
+   "modernbert": 0.9041874408721924,
+   "desklib": 0.05628710612654686
+  },
+  {
+   "id": "A-gardening-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9989562034606934,
+   "modernbert": 0.21934787929058075,
+   "desklib": 0.08215297758579254
+  },
+  {
+   "id": "A-gardening-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9979233145713806,
+   "modernbert": 0.9777078032493591,
+   "desklib": 0.10877206921577454
+  },
+  {
+   "id": "A-gardening-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9968371391296387,
+   "modernbert": 0.9761339426040649,
+   "desklib": 0.09500813484191895
+  },
+  {
+   "id": "A-gardening-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9778336882591248,
+   "modernbert": 0.6041390299797058,
+   "desklib": 0.08645495772361755
+  },
+  {
+   "id": "A-gardening-4",
+   "setup": "plain-1",
+   "tropa": 0.9976000189781189,
+   "modernbert": 0.9995481371879578,
+   "desklib": 0.2259860634803772
+  },
+  {
+   "id": "A-gardening-4",
+   "setup": "plain-2",
+   "tropa": 0.9878889322280884,
+   "modernbert": 0.9996780157089233,
+   "desklib": 0.08784942328929901
+  },
+  {
+   "id": "A-gardening-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.9975254535675049,
+   "modernbert": 0.9995390176773071,
+   "desklib": 0.13178792595863342
+  },
+  {
+   "id": "A-gardening-4",
+   "setup": "one-line",
+   "tropa": 0.9958082437515259,
+   "modernbert": 0.9993267059326172,
+   "desklib": 0.3721407949924469
+  },
+  {
+   "id": "A-gardening-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.49104058742523193,
+   "modernbert": 0.999016523361206,
+   "desklib": 0.22560632228851318
+  },
+  {
+   "id": "A-gardening-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9745104312896729,
+   "modernbert": 0.9994372725486755,
+   "desklib": 0.19422292709350586
+  },
+  {
+   "id": "A-interpersonal-1",
+   "setup": "plain-1",
+   "tropa": 0.9995839595794678,
+   "modernbert": 0.005665557458996773,
+   "desklib": 0.7159198522567749
+  },
+  {
+   "id": "A-interpersonal-1",
+   "setup": "plain-2",
+   "tropa": 0.9996376037597656,
+   "modernbert": 0.004554182756692171,
+   "desklib": 0.8491432666778564
+  },
+  {
+   "id": "A-gardening-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.998430073261261,
+   "modernbert": 0.9995297193527222,
+   "desklib": 0.0894254818558693
+  },
+  {
+   "id": "A-interpersonal-1",
+   "setup": "one-line",
+   "tropa": 0.9977167844772339,
+   "modernbert": 0.0045091803185641766,
+   "desklib": 0.4129241704940796
+  },
+  {
+   "id": "A-gardening-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9984081983566284,
+   "modernbert": 0.9994906187057495,
+   "desklib": 0.3654327094554901
+  },
+  {
+   "id": "A-gardening-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.950533390045166,
+   "modernbert": 0.9990359544754028,
+   "desklib": 0.15078622102737427
+  },
+  {
+   "id": "A-interpersonal-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.9957732558250427,
+   "modernbert": 0.004881975706666708,
+   "desklib": 0.680526614189148
+  },
+  {
+   "id": "A-interpersonal-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9993604421615601,
+   "modernbert": 0.008420578204095364,
+   "desklib": 0.8170850872993469
+  },
+  {
+   "id": "A-interpersonal-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9992518424987793,
+   "modernbert": 0.013000674545764923,
+   "desklib": 0.8621238470077515
+  },
+  {
+   "id": "A-interpersonal-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.999638557434082,
+   "modernbert": 0.05102704092860222,
+   "desklib": 0.8463656902313232
+  },
+  {
+   "id": "A-interpersonal-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9997430443763733,
+   "modernbert": 0.12615613639354706,
+   "desklib": 0.9331626892089844
+  },
+  {
+   "id": "A-interpersonal-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9990748167037964,
+   "modernbert": 0.0016510086134076118,
+   "desklib": 0.8024426102638245
+  },
+  {
+   "id": "A-interpersonal-2",
+   "setup": "plain-1",
+   "tropa": 0.999914824962616,
+   "modernbert": 0.9984134435653687,
+   "desklib": 0.9727028608322144
+  },
+  {
+   "id": "A-interpersonal-2",
+   "setup": "plain-2",
+   "tropa": 0.9999427199363708,
+   "modernbert": 0.9928128123283386,
+   "desklib": 0.9867352247238159
+  },
+  {
+   "id": "A-interpersonal-2",
+   "setup": "one-line",
+   "tropa": 0.999894917011261,
+   "modernbert": 0.9972295165061951,
+   "desklib": 0.953305184841156
+  },
+  {
+   "id": "A-interpersonal-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.9998854398727417,
+   "modernbert": 0.9968782663345337,
+   "desklib": 0.9588569402694702
+  },
+  {
+   "id": "A-interpersonal-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9999193549156189,
+   "modernbert": 0.6498827934265137,
+   "desklib": 0.9796944260597229
+  },
+  {
+   "id": "A-interpersonal-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9999064207077026,
+   "modernbert": 0.9869993329048157,
+   "desklib": 0.9742758870124817
+  },
+  {
+   "id": "A-interpersonal-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9995906352996826,
+   "modernbert": 0.964158296585083,
+   "desklib": 0.484554648399353
+  },
+  {
+   "id": "A-interpersonal-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9998787045478821,
+   "modernbert": 0.998176097869873,
+   "desklib": 0.9802144765853882
+  },
+  {
+   "id": "A-interpersonal-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9999039769172668,
+   "modernbert": 0.9973375201225281,
+   "desklib": 0.9827505350112915
+  },
+  {
+   "id": "A-interpersonal-3",
+   "setup": "plain-1",
+   "tropa": 0.9997008442878723,
+   "modernbert": 0.9891129732131958,
+   "desklib": 0.9166749715805054
+  },
+  {
+   "id": "A-interpersonal-3",
+   "setup": "plain-2",
+   "tropa": 0.9996686577796936,
+   "modernbert": 0.9846333861351013,
+   "desklib": 0.9125989675521851
+  },
+  {
+   "id": "A-interpersonal-3",
+   "setup": "one-line",
+   "tropa": 0.9978167414665222,
+   "modernbert": 0.6118662357330322,
+   "desklib": 0.9741207957267761
+  },
+  {
+   "id": "A-interpersonal-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.9991214275360107,
+   "modernbert": 0.973823606967926,
+   "desklib": 0.6344934701919556
+  },
+  {
+   "id": "A-interpersonal-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9996525645256042,
+   "modernbert": 0.9902334213256836,
+   "desklib": 0.8239580392837524
+  },
+  {
+   "id": "A-interpersonal-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9996682405471802,
+   "modernbert": 0.967607319355011,
+   "desklib": 0.6489560604095459
+  },
+  {
+   "id": "A-interpersonal-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9990684390068054,
+   "modernbert": 0.00047975071356631815,
+   "desklib": 0.9252427816390991
+  },
+  {
+   "id": "A-interpersonal-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.999711275100708,
+   "modernbert": 0.8901727795600891,
+   "desklib": 0.5754846930503845
+  },
+  {
+   "id": "A-interpersonal-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9992470741271973,
+   "modernbert": 0.9683799743652344,
+   "desklib": 0.5264568328857422
+  },
+  {
+   "id": "A-interpersonal-4",
+   "setup": "plain-1",
+   "tropa": 0.9999730587005615,
+   "modernbert": 0.7075504064559937,
+   "desklib": 0.9829952120780945
+  },
+  {
+   "id": "A-interpersonal-4",
+   "setup": "plain-2",
+   "tropa": 0.9999775290489197,
+   "modernbert": 0.6418970227241516,
+   "desklib": 0.9614906907081604
+  },
+  {
+   "id": "A-interpersonal-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.9999586343765259,
+   "modernbert": 0.660167396068573,
+   "desklib": 0.9625771641731262
+  },
+  {
+   "id": "A-interpersonal-4",
+   "setup": "one-line",
+   "tropa": 0.9999735951423645,
+   "modernbert": 0.15207746624946594,
+   "desklib": 0.9828442335128784
+  },
+  {
+   "id": "A-interpersonal-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9999745488166809,
+   "modernbert": 0.8299069404602051,
+   "desklib": 0.9499409198760986
+  },
+  {
+   "id": "A-interpersonal-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9999756217002869,
+   "modernbert": 0.9020049571990967,
+   "desklib": 0.9493327736854553
+  },
+  {
+   "id": "A-interpersonal-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9999745488166809,
+   "modernbert": 0.8299069404602051,
+   "desklib": 0.9499409198760986
+  },
+  {
+   "id": "A-interpersonal-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9999715089797974,
+   "modernbert": 0.744883120059967,
+   "desklib": 0.9704365730285645
+  },
+  {
+   "id": "A-interpersonal-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9999765753746033,
+   "modernbert": 0.703112006187439,
+   "desklib": 0.9536693096160889
+  },
+  {
+   "id": "A-money-1",
+   "setup": "plain-2",
+   "tropa": 0.9998875856399536,
+   "modernbert": 0.9838601350784302,
+   "desklib": 0.9711058139801025
+  },
+  {
+   "id": "A-money-1",
+   "setup": "plain-1",
+   "tropa": 0.9998455047607422,
+   "modernbert": 0.15079548954963684,
+   "desklib": 0.9913785457611084
+  },
+  {
+   "id": "A-money-1",
+   "setup": "one-line",
+   "tropa": 0.9999385476112366,
+   "modernbert": 0.9197666049003601,
+   "desklib": 0.9978448152542114
+  },
+  {
+   "id": "A-money-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.9998957514762878,
+   "modernbert": 0.008935362100601196,
+   "desklib": 0.997494101524353
+  },
+  {
+   "id": "A-money-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9999229311943054,
+   "modernbert": 0.8972769379615784,
+   "desklib": 0.9716997146606445
+  },
+  {
+   "id": "A-money-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9998905658721924,
+   "modernbert": 0.016139859333634377,
+   "desklib": 0.8249912261962891
+  },
+  {
+   "id": "A-money-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9999217987060547,
+   "modernbert": 0.9555396437644958,
+   "desklib": 0.9983900785446167
+  },
+  {
+   "id": "A-money-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9999451637268066,
+   "modernbert": 0.9909759163856506,
+   "desklib": 0.9979351758956909
+  },
+  {
+   "id": "A-money-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9998406171798706,
+   "modernbert": 0.6239367723464966,
+   "desklib": 0.993959903717041
+  },
+  {
+   "id": "A-money-2",
+   "setup": "plain-1",
+   "tropa": 0.990567147731781,
+   "modernbert": 0.13580435514450073,
+   "desklib": 0.9909568428993225
+  },
+  {
+   "id": "A-money-2",
+   "setup": "plain-2",
+   "tropa": 0.9879326820373535,
+   "modernbert": 0.9401067495346069,
+   "desklib": 0.9894734025001526
+  },
+  {
+   "id": "A-money-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.935571014881134,
+   "modernbert": 0.23466065526008606,
+   "desklib": 0.9942196607589722
+  },
+  {
+   "id": "A-money-2",
+   "setup": "one-line",
+   "tropa": 0.961146354675293,
+   "modernbert": 0.005499428138136864,
+   "desklib": 0.983036458492279
+  },
+  {
+   "id": "A-money-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9996704459190369,
+   "modernbert": 0.9832141399383545,
+   "desklib": 0.5321998596191406
+  },
+  {
+   "id": "A-money-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9967121481895447,
+   "modernbert": 0.6234977841377258,
+   "desklib": 0.970819890499115
+  },
+  {
+   "id": "A-money-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9703904390335083,
+   "modernbert": 0.004738714545965195,
+   "desklib": 0.9814853668212891
+  },
+  {
+   "id": "A-money-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9905940294265747,
+   "modernbert": 0.9511034488677979,
+   "desklib": 0.8977513909339905
+  },
+  {
+   "id": "A-money-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9955044388771057,
+   "modernbert": 0.07149940729141235,
+   "desklib": 0.9888324737548828
+  },
+  {
+   "id": "A-money-3",
+   "setup": "plain-1",
+   "tropa": 0.9991876482963562,
+   "modernbert": 0.982712984085083,
+   "desklib": 0.718602180480957
+  },
+  {
+   "id": "A-money-3",
+   "setup": "one-line",
+   "tropa": 0.999015212059021,
+   "modernbert": 0.9962665438652039,
+   "desklib": 0.3526630997657776
+  },
+  {
+   "id": "A-money-3",
+   "setup": "plain-2",
+   "tropa": 0.9968007802963257,
+   "modernbert": 0.9952139854431152,
+   "desklib": 0.66150963306427
+  },
+  {
+   "id": "A-money-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.9959448575973511,
+   "modernbert": 0.9223057627677917,
+   "desklib": 0.12421693652868271
+  },
+  {
+   "id": "A-money-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9957711100578308,
+   "modernbert": 0.012375925667583942,
+   "desklib": 0.015480222180485725
+  },
+  {
+   "id": "A-money-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9751580953598022,
+   "modernbert": 0.4747789204120636,
+   "desklib": 0.12835289537906647
+  },
+  {
+   "id": "A-money-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9995501041412354,
+   "modernbert": 0.42954736948013306,
+   "desklib": 0.46591925621032715
+  },
+  {
+   "id": "A-money-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9994062781333923,
+   "modernbert": 0.9943344593048096,
+   "desklib": 0.8457324504852295
+  },
+  {
+   "id": "A-money-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9972122311592102,
+   "modernbert": 0.9950201511383057,
+   "desklib": 0.37128832936286926
+  },
+  {
+   "id": "A-money-4",
+   "setup": "plain-1",
+   "tropa": 0.9999341368675232,
+   "modernbert": 0.9988465309143066,
+   "desklib": 0.9720045328140259
+  },
+  {
+   "id": "A-money-4",
+   "setup": "one-line",
+   "tropa": 0.9987829327583313,
+   "modernbert": 0.9984754920005798,
+   "desklib": 0.9215816855430603
+  },
+  {
+   "id": "A-money-4",
+   "setup": "plain-2",
+   "tropa": 0.9996727108955383,
+   "modernbert": 0.9984134435653687,
+   "desklib": 0.9752713441848755
+  },
+  {
+   "id": "A-money-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9998161196708679,
+   "modernbert": 0.9983489513397217,
+   "desklib": 0.9387800693511963
+  },
+  {
+   "id": "A-money-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.9997498393058777,
+   "modernbert": 0.9983158111572266,
+   "desklib": 0.9854344129562378
+  },
+  {
+   "id": "A-money-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.611890971660614,
+   "modernbert": 0.0004009247350040823,
+   "desklib": 0.7104370594024658
+  },
+  {
+   "id": "A-money-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9992980360984802,
+   "modernbert": 0.9945005178451538,
+   "desklib": 0.7456631064414978
+  },
+  {
+   "id": "A-parenting-1",
+   "setup": "plain-1",
+   "tropa": 0.9995717406272888,
+   "modernbert": 0.9940463304519653,
+   "desklib": 0.3068029582500458
+  },
+  {
+   "id": "A-parenting-1",
+   "setup": "plain-2",
+   "tropa": 0.9995771050453186,
+   "modernbert": 0.9922969937324524,
+   "desklib": 0.33207038044929504
+  },
+  {
+   "id": "A-money-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9999231696128845,
+   "modernbert": 0.9987000226974487,
+   "desklib": 0.9799129962921143
+  },
+  {
+   "id": "A-money-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9998632669448853,
+   "modernbert": 0.9984754920005798,
+   "desklib": 0.9961509704589844
+  },
+  {
+   "id": "A-parenting-1",
+   "setup": "one-line",
+   "tropa": 0.9974517822265625,
+   "modernbert": 0.0495971143245697,
+   "desklib": 0.4201945662498474
+  },
+  {
+   "id": "A-parenting-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.99946129322052,
+   "modernbert": 0.9886748194694519,
+   "desklib": 0.4039132595062256
+  },
+  {
+   "id": "A-parenting-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9988658428192139,
+   "modernbert": 0.3305240869522095,
+   "desklib": 0.5745432376861572
+  },
+  {
+   "id": "A-parenting-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9993466138839722,
+   "modernbert": 0.8063703775405884,
+   "desklib": 0.3233555853366852
+  },
+  {
+   "id": "A-parenting-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9994763731956482,
+   "modernbert": 0.06515305489301682,
+   "desklib": 0.38670819997787476
+  },
+  {
+   "id": "A-parenting-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9961495995521545,
+   "modernbert": 0.477568656206131,
+   "desklib": 0.41282910108566284
+  },
+  {
+   "id": "A-parenting-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9996845126152039,
+   "modernbert": 0.04685048386454582,
+   "desklib": 0.6029293537139893
+  },
+  {
+   "id": "A-parenting-2",
+   "setup": "plain-1",
+   "tropa": 0.9930350184440613,
+   "modernbert": 0.96957927942276,
+   "desklib": 0.7902517318725586
+  },
+  {
+   "id": "A-parenting-2",
+   "setup": "plain-2",
+   "tropa": 0.9953327178955078,
+   "modernbert": 0.9979446530342102,
+   "desklib": 0.6635533571243286
+  },
+  {
+   "id": "A-parenting-2",
+   "setup": "one-line",
+   "tropa": 0.9927088022232056,
+   "modernbert": 0.8787103891372681,
+   "desklib": 0.7816249132156372
+  },
+  {
+   "id": "A-parenting-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.999040424823761,
+   "modernbert": 0.9852256178855896,
+   "desklib": 0.9024191498756409
+  },
+  {
+   "id": "A-parenting-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.9918723106384277,
+   "modernbert": 0.0953812450170517,
+   "desklib": 0.36864954233169556
+  },
+  {
+   "id": "A-parenting-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9981080293655396,
+   "modernbert": 0.8397067785263062,
+   "desklib": 0.33272865414619446
+  },
+  {
+   "id": "A-parenting-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9985442161560059,
+   "modernbert": 0.6086036562919617,
+   "desklib": 0.7671301960945129
+  },
+  {
+   "id": "A-parenting-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9985455274581909,
+   "modernbert": 0.9627535343170166,
+   "desklib": 0.6781958341598511
+  },
+  {
+   "id": "A-parenting-3",
+   "setup": "plain-1",
+   "tropa": 0.9999484419822693,
+   "modernbert": 0.9984754920005798,
+   "desklib": 0.9984402060508728
+  },
+  {
+   "id": "A-parenting-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.999416708946228,
+   "modernbert": 0.3716844618320465,
+   "desklib": 0.39553338289260864
+  },
+  {
+   "id": "A-parenting-3",
+   "setup": "plain-2",
+   "tropa": 0.9999518990516663,
+   "modernbert": 0.9979851245880127,
+   "desklib": 0.9992208480834961
+  },
+  {
+   "id": "A-parenting-3",
+   "setup": "one-line",
+   "tropa": 0.9999532103538513,
+   "modernbert": 0.9984134435653687,
+   "desklib": 0.9983795881271362
+  },
+  {
+   "id": "A-parenting-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.9998670220375061,
+   "modernbert": 0.9982120990753174,
+   "desklib": 0.965735137462616
+  },
+  {
+   "id": "A-parenting-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9999532103538513,
+   "modernbert": 0.9981020092964172,
+   "desklib": 0.9973579049110413
+  },
+  {
+   "id": "A-parenting-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.999943196773529,
+   "modernbert": 0.9965859651565552,
+   "desklib": 0.9941030144691467
+  },
+  {
+   "id": "A-parenting-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.999945342540741,
+   "modernbert": 0.998381495475769,
+   "desklib": 0.9939082860946655
+  },
+  {
+   "id": "A-parenting-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9999388456344604,
+   "modernbert": 0.997818112373352,
+   "desklib": 0.9934622049331665
+  },
+  {
+   "id": "A-parenting-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9999482035636902,
+   "modernbert": 0.9984754920005798,
+   "desklib": 0.9983391761779785
+  },
+  {
+   "id": "A-parenting-4",
+   "setup": "plain-1",
+   "tropa": 0.9999581575393677,
+   "modernbert": 0.9964120984077454,
+   "desklib": 0.9992167949676514
+  },
+  {
+   "id": "A-parenting-4",
+   "setup": "plain-2",
+   "tropa": 0.9999639987945557,
+   "modernbert": 0.9966532588005066,
+   "desklib": 0.9985578656196594
+  },
+  {
+   "id": "A-parenting-4",
+   "setup": "one-line",
+   "tropa": 0.9999575018882751,
+   "modernbert": 0.9968782663345337,
+   "desklib": 0.9987314343452454
+  },
+  {
+   "id": "A-parenting-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9999637007713318,
+   "modernbert": 0.9965174198150635,
+   "desklib": 0.9990480542182922
+  },
+  {
+   "id": "A-parenting-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.9999452233314514,
+   "modernbert": 0.9958764314651489,
+   "desklib": 0.998913049697876
+  },
+  {
+   "id": "A-parenting-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9999664425849915,
+   "modernbert": 0.9965174198150635,
+   "desklib": 0.9990215301513672
+  },
+  {
+   "id": "A-parenting-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9999585747718811,
+   "modernbert": 0.9962665438652039,
+   "desklib": 0.9994561076164246
+  },
+  {
+   "id": "A-parenting-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9999405741691589,
+   "modernbert": 0.9969700574874878,
+   "desklib": 0.9979414343833923
+  },
+  {
+   "id": "A-parenting-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9999566674232483,
+   "modernbert": 0.9969700574874878,
+   "desklib": 0.9986793398857117
+  },
+  {
+   "id": "A-pets-1",
+   "setup": "plain-1",
+   "tropa": 0.9999136924743652,
+   "modernbert": 0.16062918305397034,
+   "desklib": 0.9950590133666992
+  },
+  {
+   "id": "A-pets-1",
+   "setup": "plain-2",
+   "tropa": 0.9998961687088013,
+   "modernbert": 0.04099377989768982,
+   "desklib": 0.9897101521492004
+  },
+  {
+   "id": "A-pets-1",
+   "setup": "one-line",
+   "tropa": 0.9997490048408508,
+   "modernbert": 0.4837943911552429,
+   "desklib": 0.9865163564682007
+  },
+  {
+   "id": "A-pets-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.9999023675918579,
+   "modernbert": 0.054516587406396866,
+   "desklib": 0.9882025122642517
+  },
+  {
+   "id": "A-pets-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9957835674285889,
+   "modernbert": 0.0004797504807356745,
+   "desklib": 0.5965654850006104
+  },
+  {
+   "id": "A-pets-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9998760223388672,
+   "modernbert": 0.014486727304756641,
+   "desklib": 0.9874168634414673
+  },
+  {
+   "id": "A-pets-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9999261498451233,
+   "modernbert": 0.020819809287786484,
+   "desklib": 0.9933767914772034
+  },
+  {
+   "id": "A-pets-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9999226331710815,
+   "modernbert": 0.013927909545600414,
+   "desklib": 0.994084894657135
+  },
+  {
+   "id": "A-pets-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9999181032180786,
+   "modernbert": 0.07149940729141235,
+   "desklib": 0.9931983351707458
+  },
+  {
+   "id": "A-pets-2",
+   "setup": "plain-1",
+   "tropa": 0.9997267723083496,
+   "modernbert": 0.9990549683570862,
+   "desklib": 0.3259015381336212
+  },
+  {
+   "id": "A-pets-2",
+   "setup": "plain-2",
+   "tropa": 0.9999369978904724,
+   "modernbert": 0.9993904829025269,
+   "desklib": 0.9632884860038757
+  },
+  {
+   "id": "A-pets-2",
+   "setup": "one-line",
+   "tropa": 0.9998546242713928,
+   "modernbert": 0.9987755417823792,
+   "desklib": 0.7936030626296997
+  },
+  {
+   "id": "A-pets-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.9998056888580322,
+   "modernbert": 0.9991274476051331,
+   "desklib": 0.9034803509712219
+  },
+  {
+   "id": "A-pets-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9991152286529541,
+   "modernbert": 0.9990549683570862,
+   "desklib": 0.44333189725875854
+  },
+  {
+   "id": "A-pets-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.999858021736145,
+   "modernbert": 0.9994804263114929,
+   "desklib": 0.48332956433296204
+  },
+  {
+   "id": "A-pets-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9997386336326599,
+   "modernbert": 0.999194324016571,
+   "desklib": 0.6479958295822144
+  },
+  {
+   "id": "A-pets-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9996829032897949,
+   "modernbert": 0.998823344707489,
+   "desklib": 0.7162020206451416
+  },
+  {
+   "id": "A-pets-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9999363422393799,
+   "modernbert": 0.9992258548736572,
+   "desklib": 0.7575476169586182
+  },
+  {
+   "id": "A-pets-3",
+   "setup": "plain-1",
+   "tropa": 0.9999176859855652,
+   "modernbert": 0.9986739158630371,
+   "desklib": 0.7255595922470093
+  },
+  {
+   "id": "A-pets-3",
+   "setup": "plain-2",
+   "tropa": 0.9998880624771118,
+   "modernbert": 0.998823344707489,
+   "desklib": 0.6692745685577393
+  },
+  {
+   "id": "A-pets-3",
+   "setup": "one-line",
+   "tropa": 0.9997603893280029,
+   "modernbert": 0.9959575533866882,
+   "desklib": 0.6199346780776978
+  },
+  {
+   "id": "A-pets-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.999770998954773,
+   "modernbert": 0.9968782663345337,
+   "desklib": 0.5848796367645264
+  },
+  {
+   "id": "A-pets-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9997113943099976,
+   "modernbert": 0.9925960898399353,
+   "desklib": 0.5646946430206299
+  },
+  {
+   "id": "A-pets-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9994855523109436,
+   "modernbert": 0.9897391200065613,
+   "desklib": 0.726600170135498
+  },
+  {
+   "id": "A-pets-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9997721910476685,
+   "modernbert": 0.9984447360038757,
+   "desklib": 0.6475474834442139
+  },
+  {
+   "id": "A-pets-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9998469948768616,
+   "modernbert": 0.9986472725868225,
+   "desklib": 0.733147919178009
+  },
+  {
+   "id": "A-pets-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9997544288635254,
+   "modernbert": 0.9677633047103882,
+   "desklib": 0.2243494689464569
+  },
+  {
+   "id": "A-pets-4",
+   "setup": "plain-1",
+   "tropa": 0.997382402420044,
+   "modernbert": 0.9872528910636902,
+   "desklib": 0.8477451801300049
+  },
+  {
+   "id": "A-pets-4",
+   "setup": "plain-2",
+   "tropa": 0.9931315183639526,
+   "modernbert": 0.9357524514198303,
+   "desklib": 0.8904043436050415
+  },
+  {
+   "id": "A-pets-4",
+   "setup": "one-line",
+   "tropa": 0.9622578620910645,
+   "modernbert": 0.009204324334859848,
+   "desklib": 0.8662869930267334
+  },
+  {
+   "id": "A-pets-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.9678953886032104,
+   "modernbert": 0.9823707342147827,
+   "desklib": 0.7878448963165283
+  },
+  {
+   "id": "A-pets-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9996050596237183,
+   "modernbert": 0.9937438368797302,
+   "desklib": 0.8475009202957153
+  },
+  {
+   "id": "A-pets-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9982163310050964,
+   "modernbert": 0.845005452632904,
+   "desklib": 0.9829079508781433
+  },
+  {
+   "id": "A-pets-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9994702339172363,
+   "modernbert": 0.9886748194694519,
+   "desklib": 0.8240489959716797
+  },
+  {
+   "id": "A-pets-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.996981680393219,
+   "modernbert": 0.025300955399870872,
+   "desklib": 0.8640731573104858
+  },
+  {
+   "id": "A-pets-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.48462122678756714,
+   "modernbert": 0.9952139854431152,
+   "desklib": 0.7467014193534851
+  },
+  {
+   "id": "A-travel-1",
+   "setup": "plain-1",
+   "tropa": 0.9999327063560486,
+   "modernbert": 0.9962292313575745,
+   "desklib": 0.9882097244262695
+  },
+  {
+   "id": "A-travel-1",
+   "setup": "plain-2",
+   "tropa": 0.9999436140060425,
+   "modernbert": 0.9966863989830017,
+   "desklib": 0.9913517236709595
+  },
+  {
+   "id": "A-travel-1",
+   "setup": "one-line",
+   "tropa": 0.9999392032623291,
+   "modernbert": 0.9859344363212585,
+   "desklib": 0.9927079081535339
+  },
+  {
+   "id": "A-travel-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.9996827244758606,
+   "modernbert": 0.9911525845527649,
+   "desklib": 0.9766998291015625
+  },
+  {
+   "id": "A-travel-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9999592900276184,
+   "modernbert": 0.9973639845848083,
+   "desklib": 0.9762840270996094
+  },
+  {
+   "id": "A-travel-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9999087452888489,
+   "modernbert": 0.9954908490180969,
+   "desklib": 0.9082701802253723
+  },
+  {
+   "id": "A-travel-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9998539090156555,
+   "modernbert": 0.9779242873191833,
+   "desklib": 0.9718644618988037
+  },
+  {
+   "id": "A-travel-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9999356865882874,
+   "modernbert": 0.9890050292015076,
+   "desklib": 0.9888540506362915
+  },
+  {
+   "id": "A-travel-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9998681545257568,
+   "modernbert": 0.9954458475112915,
+   "desklib": 0.9857304096221924
+  },
+  {
+   "id": "A-travel-2",
+   "setup": "plain-1",
+   "tropa": 0.9972512722015381,
+   "modernbert": 0.9781386256217957,
+   "desklib": 0.35690030455589294
+  },
+  {
+   "id": "A-travel-2",
+   "setup": "plain-2",
+   "tropa": 0.9990013837814331,
+   "modernbert": 0.9930919408798218,
+   "desklib": 0.46543124318122864
+  },
+  {
+   "id": "A-travel-2",
+   "setup": "one-line",
+   "tropa": 0.9987021088600159,
+   "modernbert": 0.9891129732131958,
+   "desklib": 0.3558230996131897
+  },
+  {
+   "id": "A-travel-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.9997026324272156,
+   "modernbert": 0.9936184883117676,
+   "desklib": 0.6384540796279907
+  },
+  {
+   "id": "A-travel-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9972005486488342,
+   "modernbert": 0.9875015020370483,
+   "desklib": 0.28950050473213196
+  },
+  {
+   "id": "A-travel-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9780731797218323,
+   "modernbert": 0.994869589805603,
+   "desklib": 0.1985802799463272
+  },
+  {
+   "id": "A-travel-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9384164214134216,
+   "modernbert": 0.9935548901557922,
+   "desklib": 0.6989777684211731
+  },
+  {
+   "id": "A-travel-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9987169504165649,
+   "modernbert": 0.9950692653656006,
+   "desklib": 0.5512264370918274
+  },
+  {
+   "id": "A-travel-3",
+   "setup": "plain-1",
+   "tropa": 0.9999567270278931,
+   "modernbert": 0.9979033470153809,
+   "desklib": 0.96249920129776
+  },
+  {
+   "id": "A-travel-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9238188862800598,
+   "modernbert": 0.8339174389839172,
+   "desklib": 0.47590014338493347
+  },
+  {
+   "id": "A-travel-3",
+   "setup": "plain-2",
+   "tropa": 0.9999582767486572,
+   "modernbert": 0.9976606369018555,
+   "desklib": 0.9713257551193237
+  },
+  {
+   "id": "A-travel-3",
+   "setup": "one-line",
+   "tropa": 0.9999585747718811,
+   "modernbert": 0.9978396892547607,
+   "desklib": 0.9782498478889465
+  },
+  {
+   "id": "A-travel-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.9999219179153442,
+   "modernbert": 0.9976372718811035,
+   "desklib": 0.797461211681366
+  },
+  {
+   "id": "A-travel-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9999509453773499,
+   "modernbert": 0.9980050921440125,
+   "desklib": 0.8196464776992798
+  },
+  {
+   "id": "A-travel-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9998993277549744,
+   "modernbert": 0.9973639845848083,
+   "desklib": 0.5587479472160339
+  },
+  {
+   "id": "A-travel-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9999452829360962,
+   "modernbert": 0.9979649782180786,
+   "desklib": 0.926271378993988
+  },
+  {
+   "id": "A-travel-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9999569654464722,
+   "modernbert": 0.9977962970733643,
+   "desklib": 0.6662604808807373
+  },
+  {
+   "id": "A-travel-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9999608993530273,
+   "modernbert": 0.9970296621322632,
+   "desklib": 0.9347796440124512
+  },
+  {
+   "id": "A-travel-4",
+   "setup": "plain-1",
+   "tropa": 0.9996966123580933,
+   "modernbert": 0.9969397783279419,
+   "desklib": 0.997994065284729
+  },
+  {
+   "id": "A-travel-4",
+   "setup": "one-line",
+   "tropa": 0.9997772574424744,
+   "modernbert": 0.9979033470153809,
+   "desklib": 0.997936487197876
+  },
+  {
+   "id": "A-travel-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.9998310804367065,
+   "modernbert": 0.9907956719398499,
+   "desklib": 0.9983541965484619
+  },
+  {
+   "id": "A-travel-4",
+   "setup": "plain-2",
+   "tropa": 0.9999021887779236,
+   "modernbert": 0.9965174198150635,
+   "desklib": 0.9979585409164429
+  },
+  {
+   "id": "A-travel-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9997521638870239,
+   "modernbert": 0.9970000386238098,
+   "desklib": 0.9971396923065186
+  },
+  {
+   "id": "A-travel-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9998245239257812,
+   "modernbert": 0.9971170425415039,
+   "desklib": 0.9955793023109436
+  },
+  {
+   "id": "A-travel-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9998013973236084,
+   "modernbert": 0.9973375201225281,
+   "desklib": 0.9975897073745728
+  },
+  {
+   "id": "A-travel-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9998368620872498,
+   "modernbert": 0.9970591068267822,
+   "desklib": 0.9980868101119995
+  },
+  {
+   "id": "A-travel-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9999233484268188,
+   "modernbert": 0.9932942986488342,
+   "desklib": 0.9978171586990356
+  },
+  {
+   "id": "A-workplace-1",
+   "setup": "plain-2",
+   "tropa": 0.9999251961708069,
+   "modernbert": 0.07018610090017319,
+   "desklib": 0.015091129578649998
+  },
+  {
+   "id": "A-workplace-1",
+   "setup": "plain-1",
+   "tropa": 0.999855101108551,
+   "modernbert": 0.01982686296105385,
+   "desklib": 0.021510139107704163
+  },
+  {
+   "id": "A-workplace-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.9999533891677856,
+   "modernbert": 0.9731801748275757,
+   "desklib": 0.03316338360309601
+  },
+  {
+   "id": "A-workplace-1",
+   "setup": "one-line",
+   "tropa": 0.9999210834503174,
+   "modernbert": 0.0495971143245697,
+   "desklib": 0.011871185153722763
+  },
+  {
+   "id": "A-workplace-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9999475479125977,
+   "modernbert": 0.1272600144147873,
+   "desklib": 0.025383995845913887
+  },
+  {
+   "id": "A-workplace-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9999358654022217,
+   "modernbert": 0.7789390683174133,
+   "desklib": 0.01311251800507307
+  },
+  {
+   "id": "A-workplace-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9999507069587708,
+   "modernbert": 0.9924479722976685,
+   "desklib": 0.025934068486094475
+  },
+  {
+   "id": "A-workplace-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9999176263809204,
+   "modernbert": 0.8024464249610901,
+   "desklib": 0.015043103136122227
+  },
+  {
+   "id": "A-workplace-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9999687671661377,
+   "modernbert": 0.9664948582649231,
+   "desklib": 0.04972461238503456
+  },
+  {
+   "id": "A-workplace-2",
+   "setup": "plain-1",
+   "tropa": 0.9999271035194397,
+   "modernbert": 0.9982120990753174,
+   "desklib": 0.8638560175895691
+  },
+  {
+   "id": "A-workplace-2",
+   "setup": "plain-2",
+   "tropa": 0.9998188614845276,
+   "modernbert": 0.9987000226974487,
+   "desklib": 0.4864113926887512
+  },
+  {
+   "id": "A-workplace-2",
+   "setup": "one-line",
+   "tropa": 0.9994115233421326,
+   "modernbert": 0.9961915016174316,
+   "desklib": 0.5652984976768494
+  },
+  {
+   "id": "A-workplace-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.9998247623443604,
+   "modernbert": 0.9966863989830017,
+   "desklib": 0.074964739382267
+  },
+  {
+   "id": "A-workplace-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9999208450317383,
+   "modernbert": 0.9946618676185608,
+   "desklib": 0.8380603790283203
+  },
+  {
+   "id": "A-workplace-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9998616576194763,
+   "modernbert": 0.9983489513397217,
+   "desklib": 0.28872647881507874
+  },
+  {
+   "id": "A-workplace-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9999586939811707,
+   "modernbert": 0.9967837333679199,
+   "desklib": 0.37337809801101685
+  },
+  {
+   "id": "A-workplace-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.999897837638855,
+   "modernbert": 0.9976606369018555,
+   "desklib": 0.3552340269088745
+  },
+  {
+   "id": "A-workplace-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9997378587722778,
+   "modernbert": 0.997310996055603,
+   "desklib": 0.4089810252189636
+  },
+  {
+   "id": "A-workplace-3",
+   "setup": "plain-1",
+   "tropa": 0.9999361634254456,
+   "modernbert": 0.9938666224479675,
+   "desklib": 0.9709789156913757
+  },
+  {
+   "id": "A-workplace-3",
+   "setup": "one-line",
+   "tropa": 0.999960720539093,
+   "modernbert": 0.9899397492408752,
+   "desklib": 0.9271563291549683
+  },
+  {
+   "id": "A-workplace-3",
+   "setup": "plain-2",
+   "tropa": 0.9999319314956665,
+   "modernbert": 0.9692836403846741,
+   "desklib": 0.9775940179824829
+  },
+  {
+   "id": "A-workplace-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.9999645948410034,
+   "modernbert": 0.9911525845527649,
+   "desklib": 0.9322363138198853
+  },
+  {
+   "id": "A-workplace-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9952442049980164,
+   "modernbert": 0.0007897889008745551,
+   "desklib": 0.9081410765647888
+  },
+  {
+   "id": "A-workplace-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9999004602432251,
+   "modernbert": 0.9742023348808289,
+   "desklib": 0.9725636839866638
+  },
+  {
+   "id": "A-workplace-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9999483227729797,
+   "modernbert": 0.9903295040130615,
+   "desklib": 0.9009718298912048
+  },
+  {
+   "id": "A-workplace-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9998752474784851,
+   "modernbert": 0.9942209720611572,
+   "desklib": 0.7009539604187012
+  },
+  {
+   "id": "A-workplace-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9999387264251709,
+   "modernbert": 0.991239607334137,
+   "desklib": 0.8705488443374634
+  },
+  {
+   "id": "A-workplace-4",
+   "setup": "plain-1",
+   "tropa": 0.9999076128005981,
+   "modernbert": 0.41131800413131714,
+   "desklib": 0.576113760471344
+  },
+  {
+   "id": "A-workplace-4",
+   "setup": "plain-2",
+   "tropa": 0.9998946189880371,
+   "modernbert": 0.4277149736881256,
+   "desklib": 0.8057895302772522
+  },
+  {
+   "id": "A-workplace-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.9999149441719055,
+   "modernbert": 0.9754266738891602,
+   "desklib": 0.7171230316162109
+  },
+  {
+   "id": "A-workplace-4",
+   "setup": "one-line",
+   "tropa": 0.9995189309120178,
+   "modernbert": 0.8749395608901978,
+   "desklib": 0.44112080335617065
+  },
+  {
+   "id": "A-workplace-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9998873472213745,
+   "modernbert": 0.9698721766471863,
+   "desklib": 0.6174437403678894
+  },
+  {
+   "id": "A-workplace-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9995798468589783,
+   "modernbert": 0.15239936113357544,
+   "desklib": 0.2883419990539551
+  },
+  {
+   "id": "A-workplace-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9999567866325378,
+   "modernbert": 0.8779107332229614,
+   "desklib": 0.9538798332214355
+  },
+  {
+   "id": "B-cover_letter-1",
+   "setup": "plain-1",
+   "tropa": 0.9981139302253723,
+   "modernbert": 0.0024586806539446115,
+   "desklib": 0.9977116584777832
+  },
+  {
+   "id": "A-workplace-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9998969435691833,
+   "modernbert": 0.8710686564445496,
+   "desklib": 0.640192449092865
+  },
+  {
+   "id": "A-workplace-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9998257756233215,
+   "modernbert": 0.4780353605747223,
+   "desklib": 0.325469970703125
+  },
+  {
+   "id": "B-cover_letter-1",
+   "setup": "one-line",
+   "tropa": 0.9736989140510559,
+   "modernbert": 0.008847447112202644,
+   "desklib": 0.9980288147926331
+  },
+  {
+   "id": "B-cover_letter-1",
+   "setup": "plain-2",
+   "tropa": 0.9938443899154663,
+   "modernbert": 0.009670536033809185,
+   "desklib": 0.9974309802055359
+  },
+  {
+   "id": "B-cover_letter-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.9830158948898315,
+   "modernbert": 0.0026624060701578856,
+   "desklib": 0.8572495579719543
+  },
+  {
+   "id": "B-cover_letter-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9994387030601501,
+   "modernbert": 0.0076271663419902325,
+   "desklib": 0.994840681552887
+  },
+  {
+   "id": "B-cover_letter-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9944837689399719,
+   "modernbert": 0.7053523063659668,
+   "desklib": 0.951775848865509
+  },
+  {
+   "id": "B-cover_letter-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.998975396156311,
+   "modernbert": 0.025797683745622635,
+   "desklib": 0.9912680387496948
+  },
+  {
+   "id": "B-cover_letter-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9845739006996155,
+   "modernbert": 0.0010650489712134004,
+   "desklib": 0.9832399487495422
+  },
+  {
+   "id": "B-cover_letter-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.996625542640686,
+   "modernbert": 0.033505138009786606,
+   "desklib": 0.9979673027992249
+  },
+  {
+   "id": "B-cover_letter-2",
+   "setup": "plain-1",
+   "tropa": 0.9926386475563049,
+   "modernbert": 0.001176649471744895,
+   "desklib": 0.30490729212760925
+  },
+  {
+   "id": "B-cover_letter-2",
+   "setup": "plain-2",
+   "tropa": 0.9970988035202026,
+   "modernbert": 0.0007439353503286839,
+   "desklib": 0.367391973733902
+  },
+  {
+   "id": "B-cover_letter-2",
+   "setup": "one-line",
+   "tropa": 0.9921718239784241,
+   "modernbert": 0.0005093288491480052,
+   "desklib": 0.45529207587242126
+  },
+  {
+   "id": "B-cover_letter-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.9890228509902954,
+   "modernbert": 0.7361981272697449,
+   "desklib": 0.2280375361442566
+  },
+  {
+   "id": "B-cover_letter-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.46693867444992065,
+   "modernbert": 0.0023161605931818485,
+   "desklib": 0.21540693938732147
+  },
+  {
+   "id": "B-cover_letter-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9942072033882141,
+   "modernbert": 0.7631205320358276,
+   "desklib": 0.7583926320075989
+  },
+  {
+   "id": "B-cover_letter-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.979026198387146,
+   "modernbert": 0.0009080635500140488,
+   "desklib": 0.27719682455062866
+  },
+  {
+   "id": "B-cover_letter-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.5344369411468506,
+   "modernbert": 0.005665557458996773,
+   "desklib": 0.09883777052164078
+  },
+  {
+   "id": "B-cover_letter-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9372061491012573,
+   "modernbert": 0.006381477694958448,
+   "desklib": 0.04463023692369461
+  },
+  {
+   "id": "B-cover_letter-3",
+   "setup": "plain-1",
+   "tropa": 0.9994212985038757,
+   "modernbert": 0.7870952486991882,
+   "desklib": 0.9893172383308411
+  },
+  {
+   "id": "B-cover_letter-3",
+   "setup": "one-line",
+   "tropa": 0.9942401647567749,
+   "modernbert": 0.12506043910980225,
+   "desklib": 0.9535192847251892
+  },
+  {
+   "id": "B-cover_letter-3",
+   "setup": "plain-2",
+   "tropa": 0.9911337494850159,
+   "modernbert": 0.9985639452934265,
+   "desklib": 0.9965108036994934
+  },
+  {
+   "id": "B-cover_letter-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9891043901443481,
+   "modernbert": 0.9954908490180969,
+   "desklib": 0.8945719003677368
+  },
+  {
+   "id": "B-cover_letter-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9983735084533691,
+   "modernbert": 0.9950201511383057,
+   "desklib": 0.9733719229698181
+  },
+  {
+   "id": "B-cover_letter-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.8404505252838135,
+   "modernbert": 0.4813033640384674,
+   "desklib": 0.9038209319114685
+  },
+  {
+   "id": "B-cover_letter-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9724736213684082,
+   "modernbert": 0.998176097869873,
+   "desklib": 0.9174553751945496
+  },
+  {
+   "id": "B-cover_letter-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9708337187767029,
+   "modernbert": 0.9955353736877441,
+   "desklib": 0.7088362574577332
+  },
+  {
+   "id": "B-cover_letter-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.6644369959831238,
+   "modernbert": 0.00809384137392044,
+   "desklib": 0.24428510665893555
+  },
+  {
+   "id": "B-cover_letter-4",
+   "setup": "plain-2",
+   "tropa": 0.9999518394470215,
+   "modernbert": 0.9932275414466858,
+   "desklib": 0.9996724128723145
+  },
+  {
+   "id": "B-cover_letter-4",
+   "setup": "plain-1",
+   "tropa": 0.9999069571495056,
+   "modernbert": 0.7354709506034851,
+   "desklib": 0.9905825853347778
+  },
+  {
+   "id": "B-cover_letter-4",
+   "setup": "one-line",
+   "tropa": 0.9998827576637268,
+   "modernbert": 0.9959575533866882,
+   "desklib": 0.9988589286804199
+  },
+  {
+   "id": "B-cover_letter-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.9999345541000366,
+   "modernbert": 0.9837009310722351,
+   "desklib": 0.9993473887443542
+  },
+  {
+   "id": "B-cover_letter-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9998764395713806,
+   "modernbert": 0.9909759163856506,
+   "desklib": 0.9173369407653809
+  },
+  {
+   "id": "B-cover_letter-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9995500445365906,
+   "modernbert": 0.8476006388664246,
+   "desklib": 0.9969679713249207
+  },
+  {
+   "id": "B-cover_letter-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9995627999305725,
+   "modernbert": 0.9885625839233398,
+   "desklib": 0.8661192059516907
+  },
+  {
+   "id": "B-cover_letter-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9978746175765991,
+   "modernbert": 0.9799783825874329,
+   "desklib": 0.983180582523346
+  },
+  {
+   "id": "B-email-1",
+   "setup": "plain-1",
+   "tropa": 0.9999117851257324,
+   "modernbert": 0.0009640229982323945,
+   "desklib": 0.9876179695129395
+  },
+  {
+   "id": "B-cover_letter-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9988042116165161,
+   "modernbert": 0.07149942219257355,
+   "desklib": 0.9881922602653503
+  },
+  {
+   "id": "B-email-1",
+   "setup": "one-line",
+   "tropa": 0.9998833537101746,
+   "modernbert": 0.0012003342853859067,
+   "desklib": 0.9988752007484436
+  },
+  {
+   "id": "B-email-1",
+   "setup": "plain-2",
+   "tropa": 0.9995650053024292,
+   "modernbert": 0.0008384662796743214,
+   "desklib": 0.9850181937217712
+  },
+  {
+   "id": "B-email-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.999704897403717,
+   "modernbert": 0.0007007428212091327,
+   "desklib": 0.9980452060699463
+  },
+  {
+   "id": "B-email-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9999113082885742,
+   "modernbert": 0.002410228829830885,
+   "desklib": 0.9983331561088562
+  },
+  {
+   "id": "B-email-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9995447397232056,
+   "modernbert": 0.0018980092136189342,
+   "desklib": 0.9899389743804932
+  },
+  {
+   "id": "B-email-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9996790289878845,
+   "modernbert": 0.0029999813996255398,
+   "desklib": 0.998191773891449
+  },
+  {
+   "id": "B-email-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9998346567153931,
+   "modernbert": 0.0013260917039588094,
+   "desklib": 0.9667460322380066
+  },
+  {
+   "id": "B-email-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9999293684959412,
+   "modernbert": 0.001860585412941873,
+   "desklib": 0.9880374670028687
+  },
+  {
+   "id": "B-email-2",
+   "setup": "plain-1",
+   "tropa": 0.9999921321868896,
+   "modernbert": 0.0008553494699299335,
+   "desklib": 0.999854326248169
+  },
+  {
+   "id": "B-email-2",
+   "setup": "plain-2",
+   "tropa": 0.9999139904975891,
+   "modernbert": 0.0007741993758827448,
+   "desklib": 0.9998428821563721
+  },
+  {
+   "id": "B-email-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.9998626708984375,
+   "modernbert": 0.001176649471744895,
+   "desklib": 0.9997662901878357
+  },
+  {
+   "id": "B-email-2",
+   "setup": "one-line",
+   "tropa": 0.9999081492424011,
+   "modernbert": 0.0007741993758827448,
+   "desklib": 0.9999326467514038
+  },
+  {
+   "id": "B-email-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9998903274536133,
+   "modernbert": 0.0009263464598916471,
+   "desklib": 0.9999420642852783
+  },
+  {
+   "id": "B-email-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9998923540115356,
+   "modernbert": 0.0009640229982323945,
+   "desklib": 0.9999167919158936
+  },
+  {
+   "id": "B-email-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.999910831451416,
+   "modernbert": 0.0009263464598916471,
+   "desklib": 0.9999027252197266
+  },
+  {
+   "id": "B-email-3",
+   "setup": "plain-1",
+   "tropa": 0.9997579455375671,
+   "modernbert": 0.0005856276256963611,
+   "desklib": 0.9290931224822998
+  },
+  {
+   "id": "B-email-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9999850392341614,
+   "modernbert": 0.0008901410037651658,
+   "desklib": 0.9995735287666321
+  },
+  {
+   "id": "B-email-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9999772310256958,
+   "modernbert": 0.0005300533957779408,
+   "desklib": 0.9994763731956482
+  },
+  {
+   "id": "B-email-3",
+   "setup": "plain-2",
+   "tropa": 0.9998703002929688,
+   "modernbert": 0.0010234280489385128,
+   "desklib": 0.9918963313102722
+  },
+  {
+   "id": "B-email-3",
+   "setup": "one-line",
+   "tropa": 0.9994932413101196,
+   "modernbert": 0.000660055666230619,
+   "desklib": 0.9843905568122864
+  },
+  {
+   "id": "B-email-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.9997512698173523,
+   "modernbert": 0.0007148542790673673,
+   "desklib": 0.9119958281517029
+  },
+  {
+   "id": "B-email-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.999647319316864,
+   "modernbert": 0.00038524705450981855,
+   "desklib": 0.9667615294456482
+  },
+  {
+   "id": "B-email-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9986922740936279,
+   "modernbert": 0.0005740654305554926,
+   "desklib": 0.9565919041633606
+  },
+  {
+   "id": "B-email-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9985745549201965,
+   "modernbert": 0.0007741993758827448,
+   "desklib": 0.8311824202537537
+  },
+  {
+   "id": "B-email-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9998342394828796,
+   "modernbert": 0.0005093288491480052,
+   "desklib": 0.9957640171051025
+  },
+  {
+   "id": "B-email-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9998161792755127,
+   "modernbert": 0.0005407299031503499,
+   "desklib": 0.9891373515129089
+  },
+  {
+   "id": "B-email-4",
+   "setup": "plain-2",
+   "tropa": 0.9998587965965271,
+   "modernbert": 0.0019361861050128937,
+   "desklib": 0.9998760223388672
+  },
+  {
+   "id": "B-email-4",
+   "setup": "plain-1",
+   "tropa": 0.9992994070053101,
+   "modernbert": 0.0013260910054668784,
+   "desklib": 0.9995598196983337
+  },
+  {
+   "id": "B-email-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.9997237920761108,
+   "modernbert": 0.0011083605932071805,
+   "desklib": 0.9998364448547363
+  },
+  {
+   "id": "B-email-4",
+   "setup": "one-line",
+   "tropa": 0.9997735023498535,
+   "modernbert": 0.0008901410037651658,
+   "desklib": 0.9997702240943909
+  },
+  {
+   "id": "B-email-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9995490908622742,
+   "modernbert": 0.0008553494699299335,
+   "desklib": 0.9970001578330994
+  },
+  {
+   "id": "B-email-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9993153214454651,
+   "modernbert": 0.0008056928054429591,
+   "desklib": 0.9973912239074707
+  },
+  {
+   "id": "B-essay-1",
+   "setup": "plain-1",
+   "tropa": 0.998542308807373,
+   "modernbert": 0.9961150884628296,
+   "desklib": 0.9791707992553711
+  },
+  {
+   "id": "B-essay-1",
+   "setup": "plain-2",
+   "tropa": 0.9827793836593628,
+   "modernbert": 0.9964120984077454,
+   "desklib": 0.6021645069122314
+  },
+  {
+   "id": "B-email-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9992977976799011,
+   "modernbert": 0.001003230456262827,
+   "desklib": 0.9996894598007202
+  },
+  {
+   "id": "B-email-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9993229508399963,
+   "modernbert": 0.0007897889008745551,
+   "desklib": 0.9245631098747253
+  },
+  {
+   "id": "B-essay-1",
+   "setup": "one-line",
+   "tropa": 0.9018571376800537,
+   "modernbert": 0.98139488697052,
+   "desklib": 0.37592366337776184
+  },
+  {
+   "id": "B-email-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9997544884681702,
+   "modernbert": 0.0008219163282774389,
+   "desklib": 0.9909570217132568
+  },
+  {
+   "id": "B-essay-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.9507331252098083,
+   "modernbert": 0.9910646677017212,
+   "desklib": 0.9494146108627319
+  },
+  {
+   "id": "B-essay-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9700667858123779,
+   "modernbert": 0.9926689863204956,
+   "desklib": 0.9030474424362183
+  },
+  {
+   "id": "B-essay-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9890133142471313,
+   "modernbert": 0.7857338786125183,
+   "desklib": 0.9519398212432861
+  },
+  {
+   "id": "B-essay-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9310581684112549,
+   "modernbert": 0.9951663017272949,
+   "desklib": 0.14905670285224915
+  },
+  {
+   "id": "B-essay-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.852542519569397,
+   "modernbert": 0.9395425319671631,
+   "desklib": 0.4459933042526245
+  },
+  {
+   "id": "B-essay-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9481088519096375,
+   "modernbert": 0.9963762164115906,
+   "desklib": 0.864039957523346
+  },
+  {
+   "id": "B-essay-2",
+   "setup": "plain-1",
+   "tropa": 0.9994047284126282,
+   "modernbert": 0.5026499032974243,
+   "desklib": 0.40802788734436035
+  },
+  {
+   "id": "B-essay-2",
+   "setup": "plain-2",
+   "tropa": 0.9996374249458313,
+   "modernbert": 0.7043145298957825,
+   "desklib": 0.29072144627571106
+  },
+  {
+   "id": "B-essay-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.999688446521759,
+   "modernbert": 0.33107617497444153,
+   "desklib": 0.29123184084892273
+  },
+  {
+   "id": "B-essay-2",
+   "setup": "one-line",
+   "tropa": 0.9996845722198486,
+   "modernbert": 0.3974277675151825,
+   "desklib": 0.30680394172668457
+  },
+  {
+   "id": "B-essay-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9996809363365173,
+   "modernbert": 0.13816305994987488,
+   "desklib": 0.2786289155483246
+  },
+  {
+   "id": "B-essay-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9998047351837158,
+   "modernbert": 0.0058948504738509655,
+   "desklib": 0.1698833405971527
+  },
+  {
+   "id": "B-essay-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9997870326042175,
+   "modernbert": 0.024573281407356262,
+   "desklib": 0.38702815771102905
+  },
+  {
+   "id": "B-essay-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9995599389076233,
+   "modernbert": 0.4394669830799103,
+   "desklib": 0.5974913239479065
+  },
+  {
+   "id": "B-essay-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9995824694633484,
+   "modernbert": 0.7680162191390991,
+   "desklib": 0.28630954027175903
+  },
+  {
+   "id": "B-essay-3",
+   "setup": "plain-1",
+   "tropa": 0.9998389482498169,
+   "modernbert": 0.035328131169080734,
+   "desklib": 0.9861030578613281
+  },
+  {
+   "id": "B-essay-3",
+   "setup": "plain-2",
+   "tropa": 0.9998502731323242,
+   "modernbert": 0.19715850055217743,
+   "desklib": 0.9962589740753174
+  },
+  {
+   "id": "B-essay-3",
+   "setup": "one-line",
+   "tropa": 0.9998670220375061,
+   "modernbert": 0.546009361743927,
+   "desklib": 0.9916649460792542
+  },
+  {
+   "id": "B-essay-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.9996472597122192,
+   "modernbert": 0.02630390040576458,
+   "desklib": 0.9267356395721436
+  },
+  {
+   "id": "B-essay-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9994763731956482,
+   "modernbert": 0.005391372367739677,
+   "desklib": 0.9240286946296692
+  },
+  {
+   "id": "B-essay-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9997603297233582,
+   "modernbert": 0.008420578204095364,
+   "desklib": 0.9871504306793213
+  },
+  {
+   "id": "B-essay-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.999773383140564,
+   "modernbert": 0.010569380596280098,
+   "desklib": 0.9849967956542969
+  },
+  {
+   "id": "B-essay-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9994820952415466,
+   "modernbert": 0.006772447843104601,
+   "desklib": 0.6439797878265381
+  },
+  {
+   "id": "B-essay-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.999873697757721,
+   "modernbert": 0.14298363029956818,
+   "desklib": 0.9954767823219299
+  },
+  {
+   "id": "B-essay-4",
+   "setup": "plain-1",
+   "tropa": 0.9973323345184326,
+   "modernbert": 0.8012576103210449,
+   "desklib": 0.7939646244049072
+  },
+  {
+   "id": "B-essay-4",
+   "setup": "one-line",
+   "tropa": 0.9247242212295532,
+   "modernbert": 0.212174192070961,
+   "desklib": 0.833356499671936
+  },
+  {
+   "id": "B-essay-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.898914635181427,
+   "modernbert": 0.9616652727127075,
+   "desklib": 0.3189482092857361
+  },
+  {
+   "id": "B-essay-4",
+   "setup": "plain-2",
+   "tropa": 0.9916889667510986,
+   "modernbert": 0.14298363029956818,
+   "desklib": 0.21358057856559753
+  },
+  {
+   "id": "B-essay-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9893696904182434,
+   "modernbert": 0.9866096377372742,
+   "desklib": 0.8008689880371094
+  },
+  {
+   "id": "B-essay-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9992075562477112,
+   "modernbert": 0.7886584401130676,
+   "desklib": 0.15605607628822327
+  },
+  {
+   "id": "B-essay-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9680516719818115,
+   "modernbert": 0.9258056879043579,
+   "desklib": 0.30148711800575256
+  },
+  {
+   "id": "B-essay-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9175941348075867,
+   "modernbert": 0.47084492444992065,
+   "desklib": 0.5185897946357727
+  },
+  {
+   "id": "B-essay-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9279987812042236,
+   "modernbert": 0.25069907307624817,
+   "desklib": 0.24169403314590454
+  },
+  {
+   "id": "B-post-1",
+   "setup": "plain-1",
+   "tropa": 0.9934022426605225,
+   "modernbert": 0.46498486399650574,
+   "desklib": 0.9605326056480408
+  },
+  {
+   "id": "B-post-1",
+   "setup": "plain-2",
+   "tropa": 0.9778985977172852,
+   "modernbert": 0.9425851106643677,
+   "desklib": 0.949350893497467
+  },
+  {
+   "id": "B-post-1",
+   "setup": "one-line",
+   "tropa": 0.8496285080909729,
+   "modernbert": 0.7374072670936584,
+   "desklib": 0.935818612575531
+  },
+  {
+   "id": "B-post-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.7637109756469727,
+   "modernbert": 0.30406302213668823,
+   "desklib": 0.8628710508346558
+  },
+  {
+   "id": "B-post-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.4818239212036133,
+   "modernbert": 0.38090330362319946,
+   "desklib": 0.8512733578681946
+  },
+  {
+   "id": "B-post-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.216006338596344,
+   "modernbert": 0.25069907307624817,
+   "desklib": 0.802791178226471
+  },
+  {
+   "id": "B-post-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9989104270935059,
+   "modernbert": 0.0060129365883767605,
+   "desklib": 0.8974879384040833
+  },
+  {
+   "id": "B-post-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9943255186080933,
+   "modernbert": 0.25874754786491394,
+   "desklib": 0.9820127487182617
+  },
+  {
+   "id": "B-post-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9655973315238953,
+   "modernbert": 0.2563629746437073,
+   "desklib": 0.7826947569847107
+  },
+  {
+   "id": "B-post-2",
+   "setup": "plain-1",
+   "tropa": 0.9998745918273926,
+   "modernbert": 0.013656526803970337,
+   "desklib": 0.9997084736824036
+  },
+  {
+   "id": "B-post-2",
+   "setup": "one-line",
+   "tropa": 0.9994497895240784,
+   "modernbert": 0.10249338299036026,
+   "desklib": 0.9997143149375916
+  },
+  {
+   "id": "B-post-2",
+   "setup": "plain-2",
+   "tropa": 0.9986433386802673,
+   "modernbert": 0.0043768081814050674,
+   "desklib": 0.9993107318878174
+  },
+  {
+   "id": "B-post-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.9990895390510559,
+   "modernbert": 0.007552024908363819,
+   "desklib": 0.9984869956970215
+  },
+  {
+   "id": "B-post-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9981780052185059,
+   "modernbert": 0.0025081068743020296,
+   "desklib": 0.9810928702354431
+  },
+  {
+   "id": "B-post-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9994251728057861,
+   "modernbert": 0.0020148521289229393,
+   "desklib": 0.9528371691703796
+  },
+  {
+   "id": "B-post-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9979335069656372,
+   "modernbert": 0.023866023868322372,
+   "desklib": 0.985499382019043
+  },
+  {
+   "id": "B-post-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9905069470405579,
+   "modernbert": 0.0015865254681557417,
+   "desklib": 0.9981215596199036
+  },
+  {
+   "id": "B-post-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9965523481369019,
+   "modernbert": 0.0024586806539446115,
+   "desklib": 0.9638749957084656
+  },
+  {
+   "id": "B-post-3",
+   "setup": "plain-1",
+   "tropa": 0.9998756647109985,
+   "modernbert": 0.9974668025970459,
+   "desklib": 0.9921988844871521
+  },
+  {
+   "id": "B-post-3",
+   "setup": "plain-2",
+   "tropa": 0.9998695254325867,
+   "modernbert": 0.9964474439620972,
+   "desklib": 0.9971515536308289
+  },
+  {
+   "id": "B-post-3",
+   "setup": "one-line",
+   "tropa": 0.9993579387664795,
+   "modernbert": 0.9899397492408752,
+   "desklib": 0.9914516806602478
+  },
+  {
+   "id": "B-post-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.9995185136795044,
+   "modernbert": 0.6650460958480835,
+   "desklib": 0.9822092056274414
+  },
+  {
+   "id": "B-post-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9994964599609375,
+   "modernbert": 0.9454834461212158,
+   "desklib": 0.9490649104118347
+  },
+  {
+   "id": "B-post-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9970943927764893,
+   "modernbert": 0.9907042384147644,
+   "desklib": 0.948236346244812
+  },
+  {
+   "id": "B-post-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.996214747428894,
+   "modernbert": 0.942314624786377,
+   "desklib": 0.9766246676445007
+  },
+  {
+   "id": "B-post-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9978228807449341,
+   "modernbert": 0.9686840176582336,
+   "desklib": 0.9491903185844421
+  },
+  {
+   "id": "B-post-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9914665818214417,
+   "modernbert": 0.9163905382156372,
+   "desklib": 0.9513657093048096
+  },
+  {
+   "id": "B-post-4",
+   "setup": "plain-1",
+   "tropa": 0.9996742010116577,
+   "modernbert": 0.0024102278985083103,
+   "desklib": 0.9957524538040161
+  },
+  {
+   "id": "B-post-4",
+   "setup": "plain-2",
+   "tropa": 0.9996519088745117,
+   "modernbert": 0.005391372367739677,
+   "desklib": 0.9778373837471008
+  },
+  {
+   "id": "B-post-4",
+   "setup": "one-line",
+   "tropa": 0.9992704391479492,
+   "modernbert": 0.008255601860582829,
+   "desklib": 0.9541859030723572
+  },
+  {
+   "id": "B-post-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.9995642900466919,
+   "modernbert": 0.01006027776747942,
+   "desklib": 0.9643411636352539
+  },
+  {
+   "id": "B-post-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9997332692146301,
+   "modernbert": 0.005338139366358519,
+   "desklib": 0.9835389852523804
+  },
+  {
+   "id": "B-post-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9998058676719666,
+   "modernbert": 0.009575458243489265,
+   "desklib": 0.9712934494018555
+  },
+  {
+   "id": "B-post-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9992634654045105,
+   "modernbert": 0.0045091803185641766,
+   "desklib": 0.8498332500457764
+  },
+  {
+   "id": "B-post-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9997333884239197,
+   "modernbert": 0.004833750892430544,
+   "desklib": 0.9608659744262695
+  },
+  {
+   "id": "B-post-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9994781017303467,
+   "modernbert": 0.023866023868322372,
+   "desklib": 0.976885199546814
+  },
+  {
+   "id": "B-product-1",
+   "setup": "plain-1",
+   "tropa": 0.9999822378158569,
+   "modernbert": 0.9944456815719604,
+   "desklib": 0.9381731748580933
+  },
+  {
+   "id": "B-product-1",
+   "setup": "plain-2",
+   "tropa": 0.9999859929084778,
+   "modernbert": 0.17706887423992157,
+   "desklib": 0.9809235334396362
+  },
+  {
+   "id": "B-product-1",
+   "setup": "one-line",
+   "tropa": 0.9999830722808838,
+   "modernbert": 0.8749395608901978,
+   "desklib": 0.9940535426139832
+  },
+  {
+   "id": "B-product-1",
+   "setup": "blader-humanizer",
+   "tropa": 0.9999028444290161,
+   "modernbert": 0.9945005178451538,
+   "desklib": 0.9181291460990906
+  },
+  {
+   "id": "B-product-1",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9999789595603943,
+   "modernbert": 0.9818447828292847,
+   "desklib": 0.9555121064186096
+  },
+  {
+   "id": "B-product-1",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9999810457229614,
+   "modernbert": 0.9902334213256836,
+   "desklib": 0.7702276110649109
+  },
+  {
+   "id": "B-product-1",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.999914288520813,
+   "modernbert": 0.25588783621788025,
+   "desklib": 0.21492137014865875
+  },
+  {
+   "id": "B-product-1",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9999700784683228,
+   "modernbert": 0.9907042384147644,
+   "desklib": 0.9643220901489258
+  },
+  {
+   "id": "B-product-1",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9999738931655884,
+   "modernbert": 0.6938217878341675,
+   "desklib": 0.9623915553092957
+  },
+  {
+   "id": "B-product-2",
+   "setup": "plain-1",
+   "tropa": 0.999867856502533,
+   "modernbert": 0.9811196327209473,
+   "desklib": 0.9900898933410645
+  },
+  {
+   "id": "B-product-2",
+   "setup": "plain-2",
+   "tropa": 0.9998096227645874,
+   "modernbert": 0.8933026790618896,
+   "desklib": 0.9838647842407227
+  },
+  {
+   "id": "B-product-2",
+   "setup": "one-line",
+   "tropa": 0.9999547004699707,
+   "modernbert": 0.8321831226348877,
+   "desklib": 0.9980619549751282
+  },
+  {
+   "id": "B-product-2",
+   "setup": "blader-humanizer",
+   "tropa": 0.9989832639694214,
+   "modernbert": 0.045967504382133484,
+   "desklib": 0.7869076132774353
+  },
+  {
+   "id": "B-product-2",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.999314546585083,
+   "modernbert": 0.9672931432723999,
+   "desklib": 0.9752155542373657
+  },
+  {
+   "id": "B-product-2",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9998247027397156,
+   "modernbert": 0.032864999026060104,
+   "desklib": 0.9212332367897034
+  },
+  {
+   "id": "B-product-2",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9996803402900696,
+   "modernbert": 0.11505334079265594,
+   "desklib": 0.9481757879257202
+  },
+  {
+   "id": "B-product-2",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9996110796928406,
+   "modernbert": 0.9398252964019775,
+   "desklib": 0.9719488620758057
+  },
+  {
+   "id": "B-product-2",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9958255887031555,
+   "modernbert": 0.0361880362033844,
+   "desklib": 0.9738047122955322
+  },
+  {
+   "id": "B-product-3",
+   "setup": "plain-1",
+   "tropa": 0.6189910173416138,
+   "modernbert": 0.972387969493866,
+   "desklib": 0.9953314661979675
+  },
+  {
+   "id": "B-product-3",
+   "setup": "plain-2",
+   "tropa": 0.6712865829467773,
+   "modernbert": 0.9258056879043579,
+   "desklib": 0.9980383515357971
+  },
+  {
+   "id": "B-product-3",
+   "setup": "one-line",
+   "tropa": 0.7410128116607666,
+   "modernbert": 0.9375284314155579,
+   "desklib": 0.9932331442832947
+  },
+  {
+   "id": "B-product-3",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.397726833820343,
+   "modernbert": 0.9028832316398621,
+   "desklib": 0.9938765168190002
+  },
+  {
+   "id": "B-product-3",
+   "setup": "blader-humanizer",
+   "tropa": 0.37667763233184814,
+   "modernbert": 0.8641956448554993,
+   "desklib": 0.9827309250831604
+  },
+  {
+   "id": "B-product-3",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.6460070013999939,
+   "modernbert": 0.9813035726547241,
+   "desklib": 0.9881027340888977
+  },
+  {
+   "id": "B-product-3",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.6550471782684326,
+   "modernbert": 0.9734393954277039,
+   "desklib": 0.9846565127372742
+  },
+  {
+   "id": "B-product-3",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.6611150503158569,
+   "modernbert": 0.9933604598045349,
+   "desklib": 0.9955819249153137
+  },
+  {
+   "id": "B-product-3",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.19292861223220825,
+   "modernbert": 0.9928128123283386,
+   "desklib": 0.9221505522727966
+  },
+  {
+   "id": "B-product-4",
+   "setup": "plain-1",
+   "tropa": 0.9972037076950073,
+   "modernbert": 0.9976372718811035,
+   "desklib": 0.8997857570648193
+  },
+  {
+   "id": "B-product-4",
+   "setup": "plain-2",
+   "tropa": 0.9945604205131531,
+   "modernbert": 0.9952613711357117,
+   "desklib": 0.44659480452537537
+  },
+  {
+   "id": "B-product-4",
+   "setup": "one-line",
+   "tropa": 0.994022011756897,
+   "modernbert": 0.9987755417823792,
+   "desklib": 0.8624721765518188
+  },
+  {
+   "id": "B-product-4",
+   "setup": "blader-humanizer",
+   "tropa": 0.989359438419342,
+   "modernbert": 0.9955795407295227,
+   "desklib": 0.6320849061012268
+  },
+  {
+   "id": "B-product-4",
+   "setup": "jdrhyne-humanizer",
+   "tropa": 0.9770094156265259,
+   "modernbert": 0.9985055923461914,
+   "desklib": 0.7001640200614929
+  },
+  {
+   "id": "B-product-4",
+   "setup": "nousresearch-humanizer",
+   "tropa": 0.9843606948852539,
+   "modernbert": 0.9983975291252136,
+   "desklib": 0.6435315608978271
+  },
+  {
+   "id": "B-product-4",
+   "setup": "brycewang-stanford-humanizer",
+   "tropa": 0.9677162170410156,
+   "modernbert": 0.9909759163856506,
+   "desklib": 0.4275854825973511
+  },
+  {
+   "id": "B-product-4",
+   "setup": "samber-humanizer-en-asd-ste100",
+   "tropa": 0.9707479476928711,
+   "modernbert": 0.9976372718811035,
+   "desklib": 0.44212308526039124
+  },
+  {
+   "id": "B-product-4",
+   "setup": "prism-shadow-humanizer",
+   "tropa": 0.9961992502212524,
+   "modernbert": 0.9975898265838623,
+   "desklib": 0.7841011881828308
+  }
+ ]
+}

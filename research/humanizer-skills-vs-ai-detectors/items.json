@@ -1,0 +1,542 @@
+[
+ {
+  "id": "A-workplace-1",
+  "set": "A",
+  "kind": "workplace",
+  "target_words": 250,
+  "site": "Workplace",
+  "human_answer_url": "https://workplace.stackexchange.com/a/80550",
+  "licence": "CC BY-SA 3.0",
+  "human_words": 247
+ },
+ {
+  "id": "A-workplace-2",
+  "set": "A",
+  "kind": "workplace",
+  "target_words": 250,
+  "site": "Workplace",
+  "human_answer_url": "https://workplace.stackexchange.com/a/132393",
+  "licence": "CC BY-SA 4.0",
+  "human_words": 249
+ },
+ {
+  "id": "A-workplace-3",
+  "set": "A",
+  "kind": "workplace",
+  "target_words": 210,
+  "site": "Workplace",
+  "human_answer_url": "https://workplace.stackexchange.com/a/83388",
+  "licence": "CC BY-SA 3.0",
+  "human_words": 206
+ },
+ {
+  "id": "A-workplace-4",
+  "set": "A",
+  "kind": "workplace",
+  "target_words": 200,
+  "site": "Workplace",
+  "human_answer_url": "https://workplace.stackexchange.com/a/87086",
+  "licence": "CC BY-SA 3.0",
+  "human_words": 197
+ },
+ {
+  "id": "A-money-1",
+  "set": "A",
+  "kind": "money",
+  "target_words": 190,
+  "site": "Personal Finance & Money",
+  "human_answer_url": "https://money.stackexchange.com/a/43983",
+  "licence": "CC BY-SA 3.0",
+  "human_words": 190
+ },
+ {
+  "id": "A-money-2",
+  "set": "A",
+  "kind": "money",
+  "target_words": 240,
+  "site": "Personal Finance & Money",
+  "human_answer_url": "https://money.stackexchange.com/a/101328",
+  "licence": "CC BY-SA 4.0",
+  "human_words": 245
+ },
+ {
+  "id": "A-money-3",
+  "set": "A",
+  "kind": "money",
+  "target_words": 170,
+  "site": "Personal Finance & Money",
+  "human_answer_url": "https://money.stackexchange.com/a/98581",
+  "licence": "CC BY-SA 4.0",
+  "human_words": 167
+ },
+ {
+  "id": "A-money-4",
+  "set": "A",
+  "kind": "money",
+  "target_words": 240,
+  "site": "Personal Finance & Money",
+  "human_answer_url": "https://money.stackexchange.com/a/71364",
+  "licence": "CC BY-SA 3.0",
+  "human_words": 239
+ },
+ {
+  "id": "A-parenting-1",
+  "set": "A",
+  "kind": "parenting",
+  "target_words": 150,
+  "site": "Parenting",
+  "human_answer_url": "https://parenting.stackexchange.com/a/34989",
+  "licence": "CC BY-SA 4.0",
+  "human_words": 152
+ },
+ {
+  "id": "A-parenting-2",
+  "set": "A",
+  "kind": "parenting",
+  "target_words": 230,
+  "site": "Parenting",
+  "human_answer_url": "https://parenting.stackexchange.com/a/34562",
+  "licence": "CC BY-SA 4.0",
+  "human_words": 226
+ },
+ {
+  "id": "A-parenting-3",
+  "set": "A",
+  "kind": "parenting",
+  "target_words": 170,
+  "site": "Parenting",
+  "human_answer_url": "https://parenting.stackexchange.com/a/31318",
+  "licence": "CC BY-SA 3.0",
+  "human_words": 166
+ },
+ {
+  "id": "A-parenting-4",
+  "set": "A",
+  "kind": "parenting",
+  "target_words": 250,
+  "site": "Parenting",
+  "human_answer_url": "https://parenting.stackexchange.com/a/28070",
+  "licence": "CC BY-SA 3.0",
+  "human_words": 248
+ },
+ {
+  "id": "A-cooking-1",
+  "set": "A",
+  "kind": "cooking",
+  "target_words": 180,
+  "site": "Cooking",
+  "human_answer_url": "https://cooking.stackexchange.com/a/570",
+  "licence": "CC BY-SA 2.5",
+  "human_words": 178
+ },
+ {
+  "id": "A-cooking-2",
+  "set": "A",
+  "kind": "cooking",
+  "target_words": 240,
+  "site": "Cooking",
+  "human_answer_url": "https://cooking.stackexchange.com/a/4719",
+  "licence": "CC BY-SA 2.5",
+  "human_words": 244
+ },
+ {
+  "id": "A-cooking-3",
+  "set": "A",
+  "kind": "cooking",
+  "target_words": 160,
+  "site": "Cooking",
+  "human_answer_url": "https://cooking.stackexchange.com/a/103504",
+  "licence": "CC BY-SA 4.0",
+  "human_words": 155
+ },
+ {
+  "id": "A-cooking-4",
+  "set": "A",
+  "kind": "cooking",
+  "target_words": 260,
+  "site": "Cooking",
+  "human_answer_url": "https://cooking.stackexchange.com/a/23728",
+  "licence": "CC BY-SA 3.0",
+  "human_words": 256
+ },
+ {
+  "id": "A-travel-1",
+  "set": "A",
+  "kind": "travel",
+  "target_words": 230,
+  "site": "Travel",
+  "human_answer_url": "https://travel.stackexchange.com/a/38180",
+  "licence": "CC BY-SA 3.0",
+  "human_words": 229
+ },
+ {
+  "id": "A-travel-2",
+  "set": "A",
+  "kind": "travel",
+  "target_words": 210,
+  "site": "Travel",
+  "human_answer_url": "https://travel.stackexchange.com/a/99258",
+  "licence": "CC BY-SA 3.0",
+  "human_words": 212
+ },
+ {
+  "id": "A-travel-3",
+  "set": "A",
+  "kind": "travel",
+  "target_words": 230,
+  "site": "Travel",
+  "human_answer_url": "https://travel.stackexchange.com/a/37441",
+  "licence": "CC BY-SA 3.0",
+  "human_words": 226
+ },
+ {
+  "id": "A-travel-4",
+  "set": "A",
+  "kind": "travel",
+  "target_words": 190,
+  "site": "Travel",
+  "human_answer_url": "https://travel.stackexchange.com/a/66453",
+  "licence": "CC BY-SA 3.0",
+  "human_words": 191
+ },
+ {
+  "id": "A-diy-1",
+  "set": "A",
+  "kind": "diy",
+  "target_words": 150,
+  "site": "Home Improvement",
+  "human_answer_url": "https://diy.stackexchange.com/a/171675",
+  "licence": "CC BY-SA 4.0",
+  "human_words": 153
+ },
+ {
+  "id": "A-diy-2",
+  "set": "A",
+  "kind": "diy",
+  "target_words": 190,
+  "site": "Home Improvement",
+  "human_answer_url": "https://diy.stackexchange.com/a/153922",
+  "licence": "CC BY-SA 4.0",
+  "human_words": 186
+ },
+ {
+  "id": "A-diy-3",
+  "set": "A",
+  "kind": "diy",
+  "target_words": 170,
+  "site": "Home Improvement",
+  "human_answer_url": "https://diy.stackexchange.com/a/110754",
+  "licence": "CC BY-SA 3.0",
+  "human_words": 174
+ },
+ {
+  "id": "A-diy-4",
+  "set": "A",
+  "kind": "diy",
+  "target_words": 260,
+  "site": "Home Improvement",
+  "human_answer_url": "https://diy.stackexchange.com/a/113233",
+  "licence": "CC BY-SA 3.0",
+  "human_words": 259
+ },
+ {
+  "id": "A-gardening-1",
+  "set": "A",
+  "kind": "gardening",
+  "target_words": 220,
+  "site": "Gardening & Landscaping",
+  "human_answer_url": "https://gardening.stackexchange.com/a/315",
+  "licence": "CC BY-SA 3.0",
+  "human_words": 221
+ },
+ {
+  "id": "A-gardening-2",
+  "set": "A",
+  "kind": "gardening",
+  "target_words": 200,
+  "site": "Gardening & Landscaping",
+  "human_answer_url": "https://gardening.stackexchange.com/a/1034",
+  "licence": "CC BY-SA 3.0",
+  "human_words": 205
+ },
+ {
+  "id": "A-gardening-3",
+  "set": "A",
+  "kind": "gardening",
+  "target_words": 160,
+  "site": "Gardening & Landscaping",
+  "human_answer_url": "https://gardening.stackexchange.com/a/3440",
+  "licence": "CC BY-SA 2.5",
+  "human_words": 155
+ },
+ {
+  "id": "A-gardening-4",
+  "set": "A",
+  "kind": "gardening",
+  "target_words": 230,
+  "site": "Gardening & Landscaping",
+  "human_answer_url": "https://gardening.stackexchange.com/a/5177",
+  "licence": "CC BY-SA 3.0",
+  "human_words": 232
+ },
+ {
+  "id": "A-fitness-1",
+  "set": "A",
+  "kind": "fitness",
+  "target_words": 170,
+  "site": "Physical Fitness",
+  "human_answer_url": "https://fitness.stackexchange.com/a/719",
+  "licence": "CC BY-SA 2.5",
+  "human_words": 170
+ },
+ {
+  "id": "A-fitness-2",
+  "set": "A",
+  "kind": "fitness",
+  "target_words": 170,
+  "site": "Physical Fitness",
+  "human_answer_url": "https://fitness.stackexchange.com/a/41044",
+  "licence": "CC BY-SA 4.0",
+  "human_words": 173
+ },
+ {
+  "id": "A-fitness-3",
+  "set": "A",
+  "kind": "fitness",
+  "target_words": 170,
+  "site": "Physical Fitness",
+  "human_answer_url": "https://fitness.stackexchange.com/a/37490",
+  "licence": "CC BY-SA 3.0",
+  "human_words": 170
+ },
+ {
+  "id": "A-fitness-4",
+  "set": "A",
+  "kind": "fitness",
+  "target_words": 180,
+  "site": "Physical Fitness",
+  "human_answer_url": "https://fitness.stackexchange.com/a/1520",
+  "licence": "CC BY-SA 3.0",
+  "human_words": 184
+ },
+ {
+  "id": "A-pets-1",
+  "set": "A",
+  "kind": "pets",
+  "target_words": 200,
+  "site": "Pets",
+  "human_answer_url": "https://pets.stackexchange.com/a/21578",
+  "licence": "CC BY-SA 4.0",
+  "human_words": 200
+ },
+ {
+  "id": "A-pets-2",
+  "set": "A",
+  "kind": "pets",
+  "target_words": 260,
+  "site": "Pets",
+  "human_answer_url": "https://pets.stackexchange.com/a/1072",
+  "licence": "CC BY-SA 3.0",
+  "human_words": 258
+ },
+ {
+  "id": "A-pets-3",
+  "set": "A",
+  "kind": "pets",
+  "target_words": 160,
+  "site": "Pets",
+  "human_answer_url": "https://pets.stackexchange.com/a/21",
+  "licence": "CC BY-SA 3.0",
+  "human_words": 163
+ },
+ {
+  "id": "A-pets-4",
+  "set": "A",
+  "kind": "pets",
+  "target_words": 200,
+  "site": "Pets",
+  "human_answer_url": "https://pets.stackexchange.com/a/22043",
+  "licence": "CC BY-SA 4.0",
+  "human_words": 204
+ },
+ {
+  "id": "A-interpersonal-1",
+  "set": "A",
+  "kind": "interpersonal",
+  "target_words": 150,
+  "site": "Interpersonal Skills",
+  "human_answer_url": "https://interpersonal.stackexchange.com/a/11469",
+  "licence": "CC BY-SA 3.0",
+  "human_words": 153
+ },
+ {
+  "id": "A-interpersonal-2",
+  "set": "A",
+  "kind": "interpersonal",
+  "target_words": 160,
+  "site": "Interpersonal Skills",
+  "human_answer_url": "https://interpersonal.stackexchange.com/a/14455",
+  "licence": "CC BY-SA 4.0",
+  "human_words": 162
+ },
+ {
+  "id": "A-interpersonal-3",
+  "set": "A",
+  "kind": "interpersonal",
+  "target_words": 200,
+  "site": "Interpersonal Skills",
+  "human_answer_url": "https://interpersonal.stackexchange.com/a/16895",
+  "licence": "CC BY-SA 4.0",
+  "human_words": 197
+ },
+ {
+  "id": "A-interpersonal-4",
+  "set": "A",
+  "kind": "interpersonal",
+  "target_words": 220,
+  "site": "Interpersonal Skills",
+  "human_answer_url": "https://interpersonal.stackexchange.com/a/2040",
+  "licence": "CC BY-SA 3.0",
+  "human_words": 217
+ },
+ {
+  "id": "B-post-1",
+  "set": "B",
+  "kind": "post",
+  "target_words": 220,
+  "prompt": "Write a LinkedIn post about finishing my first half marathon. I ran it in Lisbon, my time was 2:04, I trained for 16 weeks, and I raised 850 euros for a food bank. About 220 words."
+ },
+ {
+  "id": "B-post-2",
+  "set": "B",
+  "kind": "post",
+  "target_words": 220,
+  "prompt": "Write a LinkedIn post announcing that I've joined Harborline Logistics as operations manager. I spent 6 years at DHL before this and I'll be based in Rotterdam. About 220 words."
+ },
+ {
+  "id": "B-post-3",
+  "set": "B",
+  "kind": "post",
+  "target_words": 220,
+  "prompt": "Write a LinkedIn post about our team cutting invoice processing time from 9 days to 2 days after we switched to a tool called Ramp. The team is 5 people and it took 3 months. About 220 words."
+ },
+ {
+  "id": "B-post-4",
+  "set": "B",
+  "kind": "post",
+  "target_words": 220,
+  "prompt": "Write a LinkedIn post about speaking at PyCon US in Pittsburgh. My talk was about testing data pipelines, around 300 people came, and the slides are on my GitHub. About 220 words."
+ },
+ {
+  "id": "B-cover_letter-1",
+  "set": "B",
+  "kind": "cover_letter",
+  "target_words": 220,
+  "prompt": "Write a cover letter paragraph for a marketing coordinator job at Brightwater Credit Union. I have 3 years at a nonprofit, I grew our email list from 4,000 to 11,000, and I use Mailchimp. About 220 words."
+ },
+ {
+  "id": "B-cover_letter-2",
+  "set": "B",
+  "kind": "cover_letter",
+  "target_words": 220,
+  "prompt": "Write a cover letter paragraph for a junior data analyst role at Orsted. I did a statistics degree at Leeds, interned at Sainsbury's for 4 months, and I know SQL and Tableau. About 220 words."
+ },
+ {
+  "id": "B-cover_letter-3",
+  "set": "B",
+  "kind": "cover_letter",
+  "target_words": 220,
+  "prompt": "Write a cover letter paragraph for a nursing position at St. Vincent's Hospital. I've been an ICU nurse for 8 years, I hold a CCRN certification, and I trained 12 new nurses last year. About 220 words."
+ },
+ {
+  "id": "B-cover_letter-4",
+  "set": "B",
+  "kind": "cover_letter",
+  "target_words": 220,
+  "prompt": "Write a cover letter paragraph for a warehouse supervisor job at IKEA. I've run a night shift of 22 people for 2 years, we had zero lost-time injuries, and I have a forklift license. About 220 words."
+ },
+ {
+  "id": "B-product-1",
+  "set": "B",
+  "kind": "product",
+  "target_words": 220,
+  "prompt": "Write product copy for a stainless steel water bottle. It holds 750 ml, keeps drinks cold for 24 hours, weighs 340 grams and costs $28. About 220 words."
+ },
+ {
+  "id": "B-product-2",
+  "set": "B",
+  "kind": "product",
+  "target_words": 220,
+  "prompt": "Write product copy for our standing desk. It goes from 72 to 120 cm, holds 100 kg, has 4 memory presets and a 7-year warranty. About 220 words."
+ },
+ {
+  "id": "B-product-3",
+  "set": "B",
+  "kind": "product",
+  "target_words": 220,
+  "prompt": "Write product copy for a budgeting app called Penny Jar. It syncs with 40 banks, costs 4 pounds a month, has a 30-day free trial and works on iOS and Android. About 220 words."
+ },
+ {
+  "id": "B-product-4",
+  "set": "B",
+  "kind": "product",
+  "target_words": 220,
+  "prompt": "Write product copy for a camping stove. It weighs 85 grams, boils a litre in 3.5 minutes, runs on isobutane canisters and has a piezo igniter. About 220 words."
+ },
+ {
+  "id": "B-essay-1",
+  "set": "B",
+  "kind": "essay",
+  "target_words": 220,
+  "prompt": "Write a short essay about why my town should keep its public library open on Sundays. Sunday visits average 210 people, it costs $38,000 a year, and 60% of visitors are students or families. About 220 words."
+ },
+ {
+  "id": "B-essay-2",
+  "set": "B",
+  "kind": "essay",
+  "target_words": 220,
+  "prompt": "Write a short essay about learning to cook after moving out. I started in September 2025, I can now make 12 dishes, my grocery bill dropped from 90 to 55 euros a week. About 220 words."
+ },
+ {
+  "id": "B-essay-3",
+  "set": "B",
+  "kind": "essay",
+  "target_words": 220,
+  "prompt": "Write a short essay about remote work based on my experience: I've worked from home since 2020, I save 75 minutes of commuting a day, and I miss lunch with my colleague Ana. About 220 words."
+ },
+ {
+  "id": "B-essay-4",
+  "set": "B",
+  "kind": "essay",
+  "target_words": 220,
+  "prompt": "Write a short essay about a community garden I help run. We have 34 plots, a waiting list of 19 people, and last summer we donated 400 kg of vegetables to the Eastside shelter. About 220 words."
+ },
+ {
+  "id": "B-email-1",
+  "set": "B",
+  "kind": "email",
+  "target_words": 220,
+  "prompt": "Write an email to my team saying the product launch is moving from May 6 to May 20 because the payment integration isn't ready. Priya owns the fix and we'll check in on Friday. About 220 words."
+ },
+ {
+  "id": "B-email-2",
+  "set": "B",
+  "kind": "email",
+  "target_words": 220,
+  "prompt": "Write an email to a client, Mr. Okafor, saying his kitchen renovation will finish two weeks late, on August 30, because the countertop supplier is delayed. We're offering a $500 discount. About 220 words."
+ },
+ {
+  "id": "B-email-3",
+  "set": "B",
+  "kind": "email",
+  "target_words": 220,
+  "prompt": "Write an email asking my landlord, Dana, to fix the boiler. It's been out since Tuesday, it's flat 4B, and I'm home after 6pm any day this week. About 220 words."
+ },
+ {
+  "id": "B-email-4",
+  "set": "B",
+  "kind": "email",
+  "target_words": 220,
+  "prompt": "Write an email inviting volunteers to our beach cleanup on Saturday June 13 at 9am at Cove Road. We'll provide gloves and bags, and the last one collected 62 bags of rubbish. About 220 words."
+ }
+]
