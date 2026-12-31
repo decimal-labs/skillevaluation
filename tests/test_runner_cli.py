@@ -497,7 +497,8 @@ def _table(with_rate, without_rate, *, tokens_pct=92.0, error_dominated=False, v
 def test_table_says_no_gain_when_every_case_passed_both_ways():
     out = _table(1.0, 1.0)
     assert "Verdict: PASS" in out
-    assert "No gain — every case also passed without the skill, so the model already does this." in out
+    no_gain = "No gain — every case also passed without the skill, so the model already does this."
+    assert no_gain in out
     assert "Loading the skill only adds tokens (+92.0%)." in out
     # It follows the verdict it qualifies.
     assert out.index("Verdict: PASS") < out.index("No gain")

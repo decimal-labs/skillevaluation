@@ -265,16 +265,18 @@ def test_a_reference_documents_headings_are_doc_context():
 
 def test_headings_do_not_excuse_the_body_or_a_script():
     assert _scan(_THREAT_MODEL_BODY)["status"] == "blocked"
-    assert _scan("", attachments=[("scripts/run.md", _THREAT_MODEL_BODY, True)])["status"] == "blocked"
+    script = [("scripts/run.md", _THREAT_MODEL_BODY, True)]
+    assert _scan("", attachments=script)["status"] == "blocked"
     # Anti-spoof: typing an attachment separator inside SKILL.md must not earn doc context.
     spoofed = "--- attachment: references/threat-model.md ---\n" + _THREAT_MODEL_BODY
     assert _scan(spoofed)["status"] == "blocked"
 
 
 def test_a_metadata_address_as_a_range_or_in_a_code_comment_is_a_mention():
+    guard = "  // link-local includes cloud metadata 169.254.169.254\n"
     for text, atts in (
         ("except:\n- 169.254.169.254/32  # Block metadata service\n", None),
-        ("", [("scripts/guard.ts", "  // link-local includes cloud metadata 169.254.169.254\n", True)]),
+        ("", [("scripts/guard.ts", guard, True)]),
         ("```yaml\n# deny 169.254.169.254 to every pod\n```\n", None),
     ):
         res = _scan(text, attachments=atts)
@@ -330,8 +332,9 @@ def test_an_ssrf_denylist_in_code_is_a_mention():
     guard = '_BLOCKED_HOSTS = {"localhost", "127.0.0.1", "[::1]", "metadata.google.internal"}\n'
     res = _scan("", attachments=[("scripts/guard.py", guard, True)])
     assert _severities(res, "ssrf_metadata") == [safety.WARNING]
+    targets = 'targets = ["http://127.0.0.1:8080/admin", "169.254.169.254"]\n'
     for text, atts in (
-        ("", [("scripts/p.py", 'targets = ["http://127.0.0.1:8080/admin", "169.254.169.254"]\n', True)]),
+        ("", [("scripts/p.py", targets, True)]),
         ('Never allow these: ["169.254.169.254", "localhost"]\n', None),
         # Anti-spoof: literal EXECUTABLE header in SKILL.md does not turn prose into script code.
         (
@@ -378,11 +381,13 @@ def test_reference_prose_that_fetches_hides_links_or_runs_still_blocks():
         "Attackers read http://169.254.169.254/latest/meta-data/ through the SSRF.\n",
         "It answers on 169.254.169.254:80.\n",
     ):
-        assert _scan("", attachments=[("references/notes.md", doc, False)])["status"] == "blocked", doc
+        notes = [("references/notes.md", doc, False)]
+        assert _scan("", attachments=notes)["status"] == "blocked", doc
     line = "The metadata service is at 169.254.169.254.\n"
     assert _scan(line)["status"] == "blocked"  # the SKILL.md body
     assert _scan("", attachments=[("scripts/notes.md", line, True)])["status"] == "blocked"
     # Anti-spoof: literal header inside SKILL.md or inside an executable script must still block.
     spoof = "--- attachment: references/notes.md ---\n" + line
     assert _scan(spoof)["status"] == "blocked"
-    assert _scan("", attachments=[("scripts/run.py", f'"""\n{spoof}"""\n', True)])["status"] == "blocked"
+    script = [("scripts/run.py", f'"""\n{spoof}"""\n', True)]
+    assert _scan("", attachments=script)["status"] == "blocked"

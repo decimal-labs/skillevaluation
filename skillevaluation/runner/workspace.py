@@ -105,6 +105,7 @@ def prepare_workspace(
     # Scrubbed env, built once — secrets never reach setup steps. HOME/TMPDIR point INTO
     # the workspace so a $HOME-relative read can't escape to the real home directory.
     import shutil
+
     from .validators import _PREEXEC, _build_invocation
 
     safe_env = {k: os.environ[k] for k in _SAFE_ENV_KEYS if k in os.environ}

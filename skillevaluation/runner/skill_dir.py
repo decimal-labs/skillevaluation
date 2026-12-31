@@ -76,7 +76,8 @@ def _safe_skill_name(name: str) -> str:
         or Path(name).is_absolute()
     ):
         raise SkillDirError(
-            f"unsafe skill name {name!r}: must be a single path segment without separators or control characters"
+            f"unsafe skill name {name!r}: must be a single path segment without separators "
+            "or control characters"
         )
     return name
 

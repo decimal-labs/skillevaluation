@@ -88,6 +88,13 @@ select = ["E", "F", "I", "N", "W", "UP"]
 python_version = "3.10"
 strict = true
 
+# jsonschema brings in rpds-py, whose newest type stubs use syntax from Python 3.12.
+# mypy checks this package as 3.10 code and stops at them.
+[[tool.mypy.overrides]]
+module = "rpds.*"
+follow_imports = "skip"
+follow_imports_for_stubs = true
+
 # DO NOT DELETE — this section is the whole reason the sdist is not a repo dump.
 # Without it hatchling sweeps in EVERY file git does not ignore: maintainer docs,
 # .github/ CI plumbing, the publication-gate allowlist, whatever else is in the

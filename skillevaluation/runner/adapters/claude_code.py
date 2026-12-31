@@ -103,7 +103,8 @@ class ClaudeCodeAdapter(AgentAdapter):
             # colon or quote would otherwise corrupt the frontmatter.
             safe_plain_name = (
                 self.skill_name.isascii()
-                and self.skill_name.lower() not in {"yes", "no", "true", "false", "on", "off", "null"}
+                and self.skill_name.lower()
+                not in {"yes", "no", "true", "false", "on", "off", "null"}
                 and all(ch.isalnum() or ch in "._-" for ch in self.skill_name)
                 and self.skill_name[0].isalnum()
             )

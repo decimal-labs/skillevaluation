@@ -249,7 +249,9 @@ def _no_gain_note(agg: RunAggregate) -> list[str]:
         return []
     if with_rate < 1.0 or without_rate < 1.0:
         return []
-    lines = ["  ⚠ No gain — every case also passed without the skill, so the model already does this."]
+    lines = [
+        "  ⚠ No gain — every case also passed without the skill, so the model already does this."
+    ]
     tokens_pct = agg.tokens.delta_pct if agg.tokens is not None else None
     if tokens_pct is not None and tokens_pct > 0:
         lines.append(f"    Loading the skill only adds tokens ({tokens_pct:+.1f}%).")
