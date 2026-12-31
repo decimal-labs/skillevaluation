@@ -31,7 +31,7 @@ from skillevaluation.parser import EvalYamlParseError, is_trigger_only_case
 from .adapters.base import AdapterError, AgentAdapter
 from .cache import BaselineCache
 from .judge import JudgeCall, suite_needs_llm_judge
-from .orchestrator import SuiteRunResult, run_suite
+from .orchestrator import _MAX_RUNS, SuiteRunResult, run_suite
 from .skill_dir import LoadedSkill, SkillDirError, load_skill_dir
 
 EXIT_OK = 0
@@ -535,6 +535,21 @@ def cmd_validate(args: argparse.Namespace) -> int:
     return EXIT_OK
 
 
+def _clamp_runs_for_cli(runs: int) -> int:
+    """Apply the orchestrator's ``runs`` clamp, but tell the user when it changes their value."""
+    if runs < 1:
+        print(f"  ⚠ --runs {runs} is below 1; using 1 run per case instead.", file=sys.stderr)
+        return 1
+    if runs > _MAX_RUNS:
+        print(
+            f"  ⚠ --runs {runs} exceeds the cap of {_MAX_RUNS}; "
+            f"using {_MAX_RUNS} runs per case instead.",
+            file=sys.stderr,
+        )
+        return _MAX_RUNS
+    return runs
+
+
 def cmd_run(args: argparse.Namespace) -> int:
     try:
         skill = load_skill_dir(_resolve_skill_dir(args.skill_dir))
@@ -561,6 +576,8 @@ def cmd_run(args: argparse.Namespace) -> int:
         elif event == "case_done":
             print(f"    → {detail}", file=sys.stderr)
 
+    runs = _clamp_runs_for_cli(args.runs)
+
     try:
         result = run_suite(
             skill.cases,
@@ -573,7 +590,7 @@ def cmd_run(args: argparse.Namespace) -> int:
             judge_label=judge_label,
             on_progress=progress,
             keep_workspaces=args.keep_workspaces,
-            runs=args.runs,
+            runs=runs,
         )
     except AdapterError as exc:
         print(f"  ✗ {exc}", file=sys.stderr)

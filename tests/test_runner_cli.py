@@ -409,6 +409,37 @@ def test_runs_flag_repeats_cases_and_discloses(skill_dir, tmp_path, capsys, monk
     assert doc["total_cases"] == 3 * len(doc["cases"]) or doc["total_cases"] >= len(doc["cases"])
 
 
+def test_runs_within_cap_runs_without_a_warning(skill_dir, tmp_path, capsys, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    assert main(["run", str(skill_dir), "--adapter", "mock", "--runs", "2"]) == 0
+    assert json.loads((tmp_path / "results.json").read_text())["runs"] == 2
+    assert "--runs" not in capsys.readouterr().err
+
+
+def test_runs_at_cap_of_10_runs_without_a_warning(skill_dir, tmp_path, capsys, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    assert main(["run", str(skill_dir), "--adapter", "mock", "--runs", "10"]) == 0
+    assert json.loads((tmp_path / "results.json").read_text())["runs"] == 10
+    assert "--runs" not in capsys.readouterr().err
+
+
+def test_runs_above_cap_warns_and_is_capped_at_10(skill_dir, tmp_path, capsys, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    assert main(["run", str(skill_dir), "--adapter", "mock", "--runs", "25"]) == 0
+    err = capsys.readouterr().err
+    assert "--runs 25 exceeds the cap of 10" in err
+    assert "using 10 runs per case instead" in err
+    assert json.loads((tmp_path / "results.json").read_text())["runs"] == 10
+
+
+def test_runs_below_one_warns_and_uses_one(skill_dir, tmp_path, capsys, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    assert main(["run", str(skill_dir), "--adapter", "mock", "--runs", "0"]) == 0
+    err = capsys.readouterr().err
+    assert "--runs 0 is below 1; using 1 run per case instead." in err
+    assert json.loads((tmp_path / "results.json").read_text()).get("runs", 1) == 1
+
+
 def test_validate_discloses_trigger_cases(trigger_skill_dir, capsys):
     assert main(["validate", str(trigger_skill_dir)]) == 0
     out = capsys.readouterr().out
