@@ -4,6 +4,9 @@ All notable changes to `skillevaluation` are documented here. Format follows [Ke
 
 ## [Unreleased]
 
+- `skillevaluation run` says so when it changes your `--runs` value: above 10 it runs 10 times per
+  case, below 1 it runs once. Before, it did that without a word.
+
 ## [0.9.2] — 2026-12-10
 
 - The summary says plainly when a skill changed nothing. When every case passed both with and
