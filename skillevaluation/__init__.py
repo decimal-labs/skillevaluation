@@ -20,7 +20,7 @@ Reference runner (install the ``runner`` extra for the LLM-backed parts):
 
 Or from a shell::
 
-    skillevaluation run ./my-skill --model claude-haiku-4-5
+    skillevaluation run ./my-skill --model claude-haiku-5-5
 
 See https://github.com/decimal-labs/skillevaluation for the spec.
 """

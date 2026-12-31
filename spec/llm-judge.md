@@ -91,12 +91,12 @@ Anti-patterns: "The agent did a good job" (no evidence); "I think the agent unde
 
 ## Calibration suite (recommended, not required)
 
-To bound inter-implementation variance, conformant implementations SHOULD test their judge against the calibration set under [`../compatibility-tests/judge/`](../compatibility-tests/judge/) (when populated). Each fixture is:
+To bound inter-implementation variance, conformant implementations SHOULD test their judge against a calibration set. This repository doesn't ship one yet. Each fixture in a set is:
 
 - `input.json` — `{expectation, transcript, prompt, final_output}`
 - `expected.json` — `{passed, reason_keywords: [...]}` (substring matches; not strict text match)
 
-A judge that scores ≥95% agreement with the calibration set on `passed` is considered well-calibrated. This is a quality signal, not a strict conformance gate — the strict conformance bar is the schema and the rubric rules above.
+A judge that scores ≥95% agreement with its calibration set on `passed` is considered well-calibrated. This is a quality signal, not a strict conformance gate — the strict conformance bar is the schema and the rubric rules above.
 
 ## Determinism (recommended)
 

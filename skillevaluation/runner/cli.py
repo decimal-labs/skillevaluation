@@ -3,7 +3,7 @@
 ::
 
     skillevaluation validate ./my-skill
-    skillevaluation run ./my-skill --model claude-haiku-4-5
+    skillevaluation run ./my-skill --model claude-haiku-5-5
     skillevaluation run ./my-skill --adapter mock          # plumbing dry-run
     skillevaluation run ./my-skill --fail-on-verdict fail --min-delta-pts 10
     skillevaluation run ./my-skill --runs 3            # 3 i.i.d. runs per case, MEAN-averaged
@@ -186,7 +186,7 @@ def _build_adapter(args: argparse.Namespace, skill: LoadedSkill) -> AgentAdapter
     if not args.model:
         raise AdapterError(
             "--model is required for the llm adapter "
-            "(e.g. --model claude-haiku-4-5 / gpt-5.2 / gemini-3.5-flash)"
+            "(e.g. --model claude-haiku-5-5 / gpt-5.2 / gemini-3.5-flash)"
         )
     from .adapters.llm import LLMAdapter
 

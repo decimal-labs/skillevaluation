@@ -53,3 +53,5 @@ Thumbs.db
 
 # CLI default run output (scratch — never commit)
 results.json
+# ...but a study's results are part of the study
+!research/**/results.json

@@ -86,11 +86,13 @@ git clone https://github.com/decimal-labs/skillevaluation && cd skillevaluation
 skillevaluation run ./examples/commit-conventions --adapter mock
 ```
 
+Expect `0%` on both sides and `Verdict: FAIL`. No model runs here: the mock adapter fills in placeholder answers, times and token counts, so no case passes. If you see the table and `aggregated 5/5 · errors 0`, the harness works.
+
 Then run it for real — one command, your own API key. Cases go straight to your model provider; nothing is uploaded to DecimalAI unless you pass `--export-url`:
 
 ```bash
 export ANTHROPIC_API_KEY=sk-ant-...   # or OPENAI_API_KEY / GEMINI_API_KEY
-skillevaluation run ./examples/commit-conventions --model claude-haiku-4-5
+skillevaluation run ./examples/commit-conventions --model claude-haiku-5-5
 ```
 
 Each case executes twice — once with the skill loaded, once without — then **both arms are graded with the same assertions**: expectations via an LLM judge, validators in an isolated per-case workspace (scrubbed env, resource limits, `HOME`/`TMPDIR` confined to the workspace; see the security note below). You get the delta table on stdout plus a `results.json` that validates against the packaged [wire schema](https://github.com/decimal-labs/skillevaluation/blob/main/schemas/test-run-result.schema.json) (ships in the wheel — `from skillevaluation.resources import load_schema`). The without-skill arm is cached locally (it doesn't depend on the skill), so re-runs while you iterate on `SKILL.md` cost half.
