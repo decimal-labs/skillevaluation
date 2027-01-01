@@ -88,10 +88,10 @@ skillevaluation run ./examples/commit-conventions --adapter mock
 
 Expect `0%` on both sides and `Verdict: FAIL`. No model runs here: the mock adapter fills in placeholder answers, times and token counts, so no case passes. If you see the table and `aggregated 5/5 · errors 0`, the harness works.
 
-Then run it for real — one command, your own API key. Cases go straight to your model provider; nothing is uploaded to DecimalAI unless you pass `--export-url`:
+Then run it for real — one command, your own API key. Cases go straight to your model provider; nothing is uploaded to DecimalAI unless you pass `--export-url`. For another provider's model, set `OPENAI_API_KEY` or `GEMINI_API_KEY` instead:
 
 ```bash
-export ANTHROPIC_API_KEY=sk-ant-...   # or OPENAI_API_KEY / GEMINI_API_KEY
+export ANTHROPIC_API_KEY=sk-ant-...
 skillevaluation run ./examples/commit-conventions --model claude-haiku-5-5
 ```
 
